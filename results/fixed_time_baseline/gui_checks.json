@@ -1,0 +1,69 @@
+{
+  "balanced": {
+    "seed": 42,
+    "original_schedule_file": "E:\\WebFullStack\\CSC 754\\CSC-754-Project\\backups\\intersection_fixed_trafficLigh.net.xml",
+    "phases": [
+      {
+        "duration": 10.0,
+        "state": "rrrrGrrrrrrrrGrrrr"
+      },
+      {
+        "duration": 3.0,
+        "state": "rrrryrrrrrrrryrrrr"
+      },
+      {
+        "duration": 2.0,
+        "state": "rrrrrrrrrrrrrrrrrr"
+      },
+      {
+        "duration": 30.0,
+        "state": "GGGGgrrrrGGGGgrrrr"
+      },
+      {
+        "duration": 3.0,
+        "state": "yyyyyrrrryyyyyrrrr"
+      },
+      {
+        "duration": 2.0,
+        "state": "rrrrrrrrrrrrrrrrrr"
+      },
+      {
+        "duration": 10.0,
+        "state": "rrrrrrrrGrrrrrrrrG"
+      },
+      {
+        "duration": 3.0,
+        "state": "rrrrrrrryrrrrrrrry"
+      },
+      {
+        "duration": 2.0,
+        "state": "rrrrrrrrrrrrrrrrrr"
+      },
+      {
+        "duration": 30.0,
+        "state": "rrrrrGGGgrrrrrGGGg"
+      },
+      {
+        "duration": 3.0,
+        "state": "rrrrryyyyrrrrryyyy"
+      },
+      {
+        "duration": 2.0,
+        "state": "rrrrrrrrrrrrrrrrrr"
+      }
+    ],
+    "cycle_seconds": 100,
+    "signal_seconds_checked": 100,
+    "independent_queue_samples_checked": 100,
+    "queues_at_100_seconds": [
+      5,
+      5,
+      1,
+      0
+    ],
+    "first_cycle_reward": -5.3,
+    "same_object_reset_passed": true,
+    "first_cycle_repeatability_passed": true,
+    "gui_opened_for_manual_inspection": true
+  }
+}

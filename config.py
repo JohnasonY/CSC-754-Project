@@ -1,12 +1,15 @@
-"""Shared paths and initial settings for the traffic-signal experiment."""
-
+# Shared paths and initial settings for the project
 from pathlib import Path
 
+# Related files absoulte locations
 PROJECT_DIR = Path(__file__).resolve().parent
 NET_FILE = PROJECT_DIR / "models" / "networks" / "intersection_fixed_trafficLight.net.xml"
 ROUTES_DIR = PROJECT_DIR / "models" / "routes"
 MODELS_DIR = PROJECT_DIR / "models"
 RESULTS_DIR = PROJECT_DIR / "results"
+# directory:
+# key: balanced...
+# value: route files location
 SCENARIOS = {
     name: ROUTES_DIR / f"{name}.rou.xml"
     for name in ("balanced", "ns_heavy", "ew_heavy")
@@ -26,8 +29,9 @@ TIMING_PLANS = {
 }
 YELLOW_SECONDS = 3
 ALL_RED_SECONDS = 2
-CYCLE_SECONDS = 100
-QUEUE_THRESHOLDS = (5, 10)  # Low: <5; medium: 5–9; high: >=10.
+CYCLE_SECONDS = 100     # 80 seconds green + 3 * 4 yellow + 2 * 4 all-red
+# Boundaries for each approach's average stopped vehicles over the last cycle.
+QUEUE_THRESHOLDS = (1.5, 2.2)  # Low: <1.5; medium: 1.5–<2.2; high: >=2.2.
 
 LEARNING_RATE = 0.1
 DISCOUNT_FACTOR = 0.95

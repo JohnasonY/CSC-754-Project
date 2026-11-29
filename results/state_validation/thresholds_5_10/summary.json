@@ -1,0 +1,442 @@
+{
+  "thresholds": [
+    5,
+    10
+  ],
+  "approach_order": [
+    "north",
+    "south",
+    "east",
+    "west"
+  ],
+  "action": 0,
+  "seeds": [
+    42
+  ],
+  "review_note": "Initial thresholds only. Review decision-boundary category occupancy and queue percentiles before final training. A category above 80% is a review flag, not an automatic reason to change thresholds. These fixed-time runs do not cover every learned policy.",
+  "scenarios": {
+    "balanced": {
+      "runs": [
+        {
+          "seed": 42,
+          "seconds": 3600,
+          "decisions": 36,
+          "departed": 1200,
+          "arrived": 1190,
+          "vehicles_in_network": 10,
+          "pending_vehicles": 0
+        }
+      ],
+      "average_total_queue": 7.096,
+      "every_second": {
+        "north": {
+          "samples": 3600,
+          "mean": 1.753,
+          "p50": 1.0,
+          "p90": 5.0,
+          "p95": 5.0,
+          "max": 5,
+          "category_percent": {
+            "low": 89.58,
+            "medium": 10.42,
+            "high": 0.0
+          }
+        },
+        "south": {
+          "samples": 3600,
+          "mean": 1.775,
+          "p50": 1.0,
+          "p90": 5.0,
+          "p95": 5.0,
+          "max": 6,
+          "category_percent": {
+            "low": 89.14,
+            "medium": 10.86,
+            "high": 0.0
+          }
+        },
+        "east": {
+          "samples": 3600,
+          "mean": 1.849,
+          "p50": 1.0,
+          "p90": 5.0,
+          "p95": 5.0,
+          "max": 6,
+          "category_percent": {
+            "low": 88.53,
+            "medium": 11.47,
+            "high": 0.0
+          }
+        },
+        "west": {
+          "samples": 3600,
+          "mean": 1.718,
+          "p50": 1.0,
+          "p90": 4.0,
+          "p95": 5.0,
+          "max": 5,
+          "category_percent": {
+            "low": 91.42,
+            "medium": 8.58,
+            "high": 0.0
+          }
+        }
+      },
+      "cycle_end": {
+        "north": {
+          "samples": 36,
+          "mean": 4.556,
+          "p50": 5.0,
+          "p90": 5.0,
+          "p95": 5.0,
+          "max": 5,
+          "category_percent": {
+            "low": 25.0,
+            "medium": 75.0,
+            "high": 0.0
+          }
+        },
+        "south": {
+          "samples": 36,
+          "mean": 4.556,
+          "p50": 5.0,
+          "p90": 5.0,
+          "p95": 5.0,
+          "max": 6,
+          "category_percent": {
+            "low": 27.78,
+            "medium": 72.22,
+            "high": 0.0
+          }
+        },
+        "east": {
+          "samples": 36,
+          "mean": 0.278,
+          "p50": 0.0,
+          "p90": 1.0,
+          "p95": 2.0,
+          "max": 2,
+          "category_percent": {
+            "low": 100.0,
+            "medium": 0.0,
+            "high": 0.0
+          }
+        },
+        "west": {
+          "samples": 36,
+          "mean": 0.111,
+          "p50": 0.0,
+          "p90": 0.5,
+          "p95": 1.0,
+          "max": 1,
+          "category_percent": {
+            "low": 100.0,
+            "medium": 0.0,
+            "high": 0.0
+          }
+        }
+      },
+      "pre_action_state_counts": {
+        "(0, 0, 0, 0)": 9,
+        "(1, 0, 0, 0)": 1,
+        "(1, 1, 0, 0)": 26
+      },
+      "distinct_pre_action_states": 3,
+      "review_flags": [
+        "east: low occupies 100.0% of cycle-end observations",
+        "west: low occupies 100.0% of cycle-end observations"
+      ]
+    },
+    "ns_heavy": {
+      "runs": [
+        {
+          "seed": 42,
+          "seconds": 3600,
+          "decisions": 36,
+          "departed": 1200,
+          "arrived": 1184,
+          "vehicles_in_network": 16,
+          "pending_vehicles": 0
+        }
+      ],
+      "average_total_queue": 6.968,
+      "every_second": {
+        "north": {
+          "samples": 3600,
+          "mean": 2.439,
+          "p50": 2.0,
+          "p90": 6.0,
+          "p95": 6.0,
+          "max": 8,
+          "category_percent": {
+            "low": 71.64,
+            "medium": 28.36,
+            "high": 0.0
+          }
+        },
+        "south": {
+          "samples": 3600,
+          "mean": 2.41,
+          "p50": 2.0,
+          "p90": 6.0,
+          "p95": 6.0,
+          "max": 7,
+          "category_percent": {
+            "low": 71.86,
+            "medium": 28.14,
+            "high": 0.0
+          }
+        },
+        "east": {
+          "samples": 3600,
+          "mean": 1.067,
+          "p50": 1.0,
+          "p90": 3.0,
+          "p95": 3.0,
+          "max": 4,
+          "category_percent": {
+            "low": 100.0,
+            "medium": 0.0,
+            "high": 0.0
+          }
+        },
+        "west": {
+          "samples": 3600,
+          "mean": 1.051,
+          "p50": 1.0,
+          "p90": 3.0,
+          "p95": 3.0,
+          "max": 4,
+          "category_percent": {
+            "low": 100.0,
+            "medium": 0.0,
+            "high": 0.0
+          }
+        }
+      },
+      "cycle_end": {
+        "north": {
+          "samples": 36,
+          "mean": 5.833,
+          "p50": 6.0,
+          "p90": 7.0,
+          "p95": 7.0,
+          "max": 7,
+          "category_percent": {
+            "low": 11.11,
+            "medium": 88.89,
+            "high": 0.0
+          }
+        },
+        "south": {
+          "samples": 36,
+          "mean": 5.778,
+          "p50": 6.0,
+          "p90": 6.5,
+          "p95": 7.0,
+          "max": 7,
+          "category_percent": {
+            "low": 8.33,
+            "medium": 91.67,
+            "high": 0.0
+          }
+        },
+        "east": {
+          "samples": 36,
+          "mean": 0.0,
+          "p50": 0.0,
+          "p90": 0.0,
+          "p95": 0.0,
+          "max": 0,
+          "category_percent": {
+            "low": 100.0,
+            "medium": 0.0,
+            "high": 0.0
+          }
+        },
+        "west": {
+          "samples": 36,
+          "mean": 0.0,
+          "p50": 0.0,
+          "p90": 0.0,
+          "p95": 0.0,
+          "max": 0,
+          "category_percent": {
+            "low": 100.0,
+            "medium": 0.0,
+            "high": 0.0
+          }
+        }
+      },
+      "pre_action_state_counts": {
+        "(0, 0, 0, 0)": 2,
+        "(0, 1, 0, 0)": 3,
+        "(1, 0, 0, 0)": 2,
+        "(1, 1, 0, 0)": 29
+      },
+      "distinct_pre_action_states": 4,
+      "review_flags": [
+        "north: medium occupies 88.89% of cycle-end observations",
+        "south: medium occupies 91.67% of cycle-end observations",
+        "east: low occupies 100.0% of cycle-end observations",
+        "west: low occupies 100.0% of cycle-end observations"
+      ]
+    },
+    "ew_heavy": {
+      "runs": [
+        {
+          "seed": 42,
+          "seconds": 3600,
+          "decisions": 36,
+          "departed": 1200,
+          "arrived": 1191,
+          "vehicles_in_network": 9,
+          "pending_vehicles": 0
+        }
+      ],
+      "average_total_queue": 7.37,
+      "every_second": {
+        "north": {
+          "samples": 3600,
+          "mean": 1.031,
+          "p50": 0.0,
+          "p90": 3.0,
+          "p95": 3.0,
+          "max": 4,
+          "category_percent": {
+            "low": 100.0,
+            "medium": 0.0,
+            "high": 0.0
+          }
+        },
+        "south": {
+          "samples": 3600,
+          "mean": 1.144,
+          "p50": 1.0,
+          "p90": 3.0,
+          "p95": 3.0,
+          "max": 4,
+          "category_percent": {
+            "low": 100.0,
+            "medium": 0.0,
+            "high": 0.0
+          }
+        },
+        "east": {
+          "samples": 3600,
+          "mean": 2.603,
+          "p50": 2.0,
+          "p90": 6.0,
+          "p95": 6.0,
+          "max": 8,
+          "category_percent": {
+            "low": 68.39,
+            "medium": 31.61,
+            "high": 0.0
+          }
+        },
+        "west": {
+          "samples": 3600,
+          "mean": 2.591,
+          "p50": 2.0,
+          "p90": 6.0,
+          "p95": 6.0,
+          "max": 8,
+          "category_percent": {
+            "low": 68.81,
+            "medium": 31.19,
+            "high": 0.0
+          }
+        }
+      },
+      "cycle_end": {
+        "north": {
+          "samples": 36,
+          "mean": 2.5,
+          "p50": 2.5,
+          "p90": 4.0,
+          "p95": 4.0,
+          "max": 4,
+          "category_percent": {
+            "low": 100.0,
+            "medium": 0.0,
+            "high": 0.0
+          }
+        },
+        "south": {
+          "samples": 36,
+          "mean": 2.667,
+          "p50": 2.5,
+          "p90": 4.0,
+          "p95": 4.0,
+          "max": 4,
+          "category_percent": {
+            "low": 100.0,
+            "medium": 0.0,
+            "high": 0.0
+          }
+        },
+        "east": {
+          "samples": 36,
+          "mean": 0.083,
+          "p50": 0.0,
+          "p90": 0.0,
+          "p95": 1.0,
+          "max": 1,
+          "category_percent": {
+            "low": 100.0,
+            "medium": 0.0,
+            "high": 0.0
+          }
+        },
+        "west": {
+          "samples": 36,
+          "mean": 0.139,
+          "p50": 0.0,
+          "p90": 1.0,
+          "p95": 1.0,
+          "max": 1,
+          "category_percent": {
+            "low": 100.0,
+            "medium": 0.0,
+            "high": 0.0
+          }
+        }
+      },
+      "pre_action_state_counts": {
+        "(0, 0, 0, 0)": 36
+      },
+      "distinct_pre_action_states": 1,
+      "review_flags": [
+        "north: low occupies 100.0% of cycle-end observations",
+        "south: low occupies 100.0% of cycle-end observations",
+        "east: low occupies 100.0% of cycle-end observations",
+        "west: low occupies 100.0% of cycle-end observations"
+      ]
+    }
+  },
+  "approach_lanes": {
+    "north": [
+      "E2_0",
+      "E2_1",
+      "E2_2",
+      "E2_3"
+    ],
+    "south": [
+      "-E3_0",
+      "-E3_1",
+      "-E3_2",
+      "-E3_3"
+    ],
+    "east": [
+      "-E1_0",
+      "-E1_1",
+      "-E1_2"
+    ],
+    "west": [
+      "E0_0",
+      "E0_1",
+      "E0_2"
+    ]
+  }
+}
