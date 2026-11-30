@@ -1,0 +1,79 @@
+Pair 1/15 validation_balanced_01 seed=2000 queue: 6.781 -> 6.840; completed: 1191 -> 1188
+Pair 2/15 validation_balanced_02 seed=2001 queue: 6.668 -> 6.991; completed: 1191 -> 1191
+Pair 3/15 validation_balanced_03 seed=2002 queue: 6.985 -> 7.127; completed: 1189 -> 1189
+Pair 4/15 validation_balanced_04 seed=2003 queue: 7.027 -> 7.123; completed: 1190 -> 1189
+Pair 5/15 validation_balanced_05 seed=2004 queue: 6.768 -> 7.150; completed: 1190 -> 1190
+Pair 6/15 validation_ns_heavy_01 seed=2005 queue: 6.951 -> 6.874; completed: 1184 -> 1184
+Pair 7/15 validation_ns_heavy_02 seed=2006 queue: 7.036 -> 6.677; completed: 1183 -> 1186
+Pair 8/15 validation_ns_heavy_03 seed=2007 queue: 7.120 -> 6.766; completed: 1184 -> 1184
+Pair 9/15 validation_ns_heavy_04 seed=2008 queue: 7.122 -> 6.897; completed: 1185 -> 1184
+Pair 10/15 validation_ns_heavy_05 seed=2009 queue: 7.086 -> 6.787; completed: 1185 -> 1187
+Pair 11/15 validation_ew_heavy_01 seed=2010 queue: 7.049 -> 6.813; completed: 1192 -> 1190
+Pair 12/15 validation_ew_heavy_02 seed=2011 queue: 7.332 -> 7.050; completed: 1192 -> 1192
+Pair 13/15 validation_ew_heavy_03 seed=2012 queue: 7.387 -> 7.074; completed: 1192 -> 1184
+Pair 14/15 validation_ew_heavy_04 seed=2013 queue: 7.357 -> 6.900; completed: 1190 -> 1192
+Pair 15/15 validation_ew_heavy_05 seed=2014 queue: 7.267 -> 7.035; completed: 1191 -> 1192
+{
+  "split": "validation",
+  "paired_cases": 15,
+  "scenarios": {
+    "balanced": {
+      "paired_cases": 5,
+      "baseline_mean_queue": 6.845666666666666,
+      "trained_mean_queue": 7.046277777777778,
+      "mean_paired_queue_difference": 0.2006111111111112,
+      "sample_std_paired_queue_difference": 0.14330229530438887,
+      "mean_paired_queue_reduction_percent": -2.9546331338725955,
+      "queue_reduction_range_percent": [
+        -5.63923660989124,
+        -0.8766539674736729
+      ],
+      "queue_improved_cases": 0,
+      "queue_worse_cases": 5,
+      "queue_tied_cases": 0,
+      "baseline_mean_completed_trips": 1190.2,
+      "trained_mean_completed_trips": 1189.4,
+      "baseline_mean_unfinished_demand": 9.8,
+      "trained_mean_unfinished_demand": 10.6
+    },
+    "ns_heavy": {
+      "paired_cases": 5,
+      "baseline_mean_queue": 7.0632222222222225,
+      "trained_mean_queue": 6.800055555555556,
+      "mean_paired_queue_difference": -0.26316666666666694,
+      "sample_std_paired_queue_difference": 0.11742816953354933,
+      "mean_paired_queue_reduction_percent": 3.7171871481116048,
+      "queue_reduction_range_percent": [
+        1.1029411764705945,
+        5.112312976195179
+      ],
+      "queue_improved_cases": 5,
+      "queue_worse_cases": 0,
+      "queue_tied_cases": 0,
+      "baseline_mean_completed_trips": 1184.2,
+      "trained_mean_completed_trips": 1185,
+      "baseline_mean_unfinished_demand": 15.8,
+      "trained_mean_unfinished_demand": 15
+    },
+    "ew_heavy": {
+      "paired_cases": 5,
+      "baseline_mean_queue": 7.278555555555555,
+      "trained_mean_queue": 6.974444444444445,
+      "mean_paired_queue_difference": -0.30411111111111105,
+      "sample_std_paired_queue_difference": 0.09161012566008606,
+      "mean_paired_queue_reduction_percent": 4.1686226181111605,
+      "queue_reduction_range_percent": [
+        3.195474352113751,
+        6.207287143666219
+      ],
+      "queue_improved_cases": 5,
+      "queue_worse_cases": 0,
+      "queue_tied_cases": 0,
+      "baseline_mean_completed_trips": 1191.4,
+      "trained_mean_completed_trips": 1190,
+      "baseline_mean_unfinished_demand": 8.6,
+      "trained_mean_unfinished_demand": 10
+    }
+  },
+  "note": "Small, predeclared deterministic demand variants; descriptive results do not establish statistical significance or broad generalization."
+}

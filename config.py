@@ -37,6 +37,16 @@ LEARNING_RATE = 0.1
 DISCOUNT_FACTOR = 0.95
 EPSILON_START = 1.0
 EPSILON_MIN = 0.05
+# Multiply epsilon once after each completed episode, with EPSILON_MIN as floor.
+# Keep epsilon constant during all decisions within an episode.
 EPSILON_DECAY = 0.99
 TRAINING_EPISODES = 200
-Q_TABLE_FILE = MODELS_DIR / "q_table.npy"
+TRAINING_SEED = 42
+TRAINING_SUMO_SEED_START = 1000
+TRAINING_CSV = RESULTS_DIR / "training.csv"
+TRAINING_SETTINGS_FILE = RESULTS_DIR / "training_settings.json"
+TRAINING_PLOTS_DIR = RESULTS_DIR / "training_plots"
+Q_TABLE_FILE = PROJECT_DIR / "Q-tables" / "q_table.npy"
+EVALUATION_CASES_FILE = PROJECT_DIR / "simulations" / "evaluation_cases.json"
+EVALUATION_Q_TABLE_FILE = PROJECT_DIR / "Q-tables" / "q_table_200_episodes.npy"
+EVALUATION_TRAINING_SETTINGS_FILE = RESULTS_DIR / "training_200_settings.json"

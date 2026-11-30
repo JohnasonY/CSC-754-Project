@@ -1,0 +1,317 @@
+{
+  "status": "complete",
+  "split": "validation",
+  "paired_cases_requested": 15,
+  "paired_cases_completed": 15,
+  "started_at_utc": "2026-11-30T00:23:26.070988+00:00",
+  "manifest_path": "E:\\WebFullStack\\CSC 754\\CSC-754-Project\\simulations\\evaluation_cases.json",
+  "manifest_sha256": "e233e7f7bd4f2810aba42eb190d0dae87a52f6684dca13370020beb93ee3f7fa",
+  "q_table_path": "E:\\WebFullStack\\CSC 754\\CSC-754-Project\\Q-tables\\q_table_200_episodes.npy",
+  "q_table_sha256_before": "133f7ba45103d19f094ee4da9dd1e5ff016404b3d25ff7ce45b4189cc20c5898",
+  "training_settings_sha256": "15ca0d0f2980054f8ded759ed901b465d4926bc2f6a23083c51acdd93aada763",
+  "network_sha256": "6f2ea3d8328cf9619630b19cef470a0239fa943c83e1098939beeb34fd40ca95",
+  "cases": [
+    {
+      "id": "validation_balanced_01",
+      "split": "validation",
+      "scenario": "balanced",
+      "seed": 2000,
+      "route_file": "models/routes/validation/balanced_01.rou.xml",
+      "route_sha256": "5641f0e9f3b2a71d94b4e0222f6d483d9cf3e9d8479a2abaab35f141a0ef8783",
+      "sumo_config": "simulations/validation/balanced_01.sumocfg",
+      "netedit_config": "simulations/validation/balanced_01.netecfg",
+      "expected_vehicles": 1200,
+      "approach_counts_n_s_e_w": [
+        280,
+        320,
+        300,
+        300
+      ]
+    },
+    {
+      "id": "validation_balanced_02",
+      "split": "validation",
+      "scenario": "balanced",
+      "seed": 2001,
+      "route_file": "models/routes/validation/balanced_02.rou.xml",
+      "route_sha256": "8acd05220538e11e9d5e1fd760012dcd008a2e4a5fc1ef4e43d953652a556f2f",
+      "sumo_config": "simulations/validation/balanced_02.sumocfg",
+      "netedit_config": "simulations/validation/balanced_02.netecfg",
+      "expected_vehicles": 1200,
+      "approach_counts_n_s_e_w": [
+        320,
+        280,
+        300,
+        300
+      ]
+    },
+    {
+      "id": "validation_balanced_03",
+      "split": "validation",
+      "scenario": "balanced",
+      "seed": 2002,
+      "route_file": "models/routes/validation/balanced_03.rou.xml",
+      "route_sha256": "15f10eb8d5dbc16a418f01f26a3027ab770cb0539e0e611b291fc6f2d7ce6949",
+      "sumo_config": "simulations/validation/balanced_03.sumocfg",
+      "netedit_config": "simulations/validation/balanced_03.netecfg",
+      "expected_vehicles": 1200,
+      "approach_counts_n_s_e_w": [
+        300,
+        300,
+        280,
+        320
+      ]
+    },
+    {
+      "id": "validation_balanced_04",
+      "split": "validation",
+      "scenario": "balanced",
+      "seed": 2003,
+      "route_file": "models/routes/validation/balanced_04.rou.xml",
+      "route_sha256": "a7d173fe5b32132f91862efb7183aa9ada7e9d0e5002ec128a88382ebce8bd3f",
+      "sumo_config": "simulations/validation/balanced_04.sumocfg",
+      "netedit_config": "simulations/validation/balanced_04.netecfg",
+      "expected_vehicles": 1200,
+      "approach_counts_n_s_e_w": [
+        300,
+        300,
+        320,
+        280
+      ]
+    },
+    {
+      "id": "validation_balanced_05",
+      "split": "validation",
+      "scenario": "balanced",
+      "seed": 2004,
+      "route_file": "models/routes/validation/balanced_05.rou.xml",
+      "route_sha256": "480547eea3c43db065c4ef815b4abec2e9aba10f41accea14d48644f68c46ea2",
+      "sumo_config": "simulations/validation/balanced_05.sumocfg",
+      "netedit_config": "simulations/validation/balanced_05.netecfg",
+      "expected_vehicles": 1200,
+      "approach_counts_n_s_e_w": [
+        280,
+        280,
+        320,
+        320
+      ]
+    },
+    {
+      "id": "validation_ns_heavy_01",
+      "split": "validation",
+      "scenario": "ns_heavy",
+      "seed": 2005,
+      "route_file": "models/routes/validation/ns_heavy_01.rou.xml",
+      "route_sha256": "50c2ebbd5e1dcc858570b5e62d5f5c5d28826f434a460ed0b850526f997ddf00",
+      "sumo_config": "simulations/validation/ns_heavy_01.sumocfg",
+      "netedit_config": "simulations/validation/ns_heavy_01.netecfg",
+      "expected_vehicles": 1200,
+      "approach_counts_n_s_e_w": [
+        400,
+        400,
+        200,
+        200
+      ]
+    },
+    {
+      "id": "validation_ns_heavy_02",
+      "split": "validation",
+      "scenario": "ns_heavy",
+      "seed": 2006,
+      "route_file": "models/routes/validation/ns_heavy_02.rou.xml",
+      "route_sha256": "d77419493a819452db5b13f7eb7253d6a4ce3004bdd5e75994b291bcdb39b45a",
+      "sumo_config": "simulations/validation/ns_heavy_02.sumocfg",
+      "netedit_config": "simulations/validation/ns_heavy_02.netecfg",
+      "expected_vehicles": 1200,
+      "approach_counts_n_s_e_w": [
+        440,
+        400,
+        180,
+        180
+      ]
+    },
+    {
+      "id": "validation_ns_heavy_03",
+      "split": "validation",
+      "scenario": "ns_heavy",
+      "seed": 2007,
+      "route_file": "models/routes/validation/ns_heavy_03.rou.xml",
+      "route_sha256": "5b26fc3a96f3f078c37d376aaa6a378e8c3d445b111c020730c5deab0c99cb15",
+      "sumo_config": "simulations/validation/ns_heavy_03.sumocfg",
+      "netedit_config": "simulations/validation/ns_heavy_03.netecfg",
+      "expected_vehicles": 1200,
+      "approach_counts_n_s_e_w": [
+        400,
+        440,
+        180,
+        180
+      ]
+    },
+    {
+      "id": "validation_ns_heavy_04",
+      "split": "validation",
+      "scenario": "ns_heavy",
+      "seed": 2008,
+      "route_file": "models/routes/validation/ns_heavy_04.rou.xml",
+      "route_sha256": "34b4398d095d7a8ec0cd1e2960ba3cb38e82db05cca441d916e48cdc0ac0512a",
+      "sumo_config": "simulations/validation/ns_heavy_04.sumocfg",
+      "netedit_config": "simulations/validation/ns_heavy_04.netecfg",
+      "expected_vehicles": 1200,
+      "approach_counts_n_s_e_w": [
+        440,
+        440,
+        160,
+        160
+      ]
+    },
+    {
+      "id": "validation_ns_heavy_05",
+      "split": "validation",
+      "scenario": "ns_heavy",
+      "seed": 2009,
+      "route_file": "models/routes/validation/ns_heavy_05.rou.xml",
+      "route_sha256": "058e7acb9329ed3eec69b70c042a74d0c1e72ff63117189605a0b40203b56a52",
+      "sumo_config": "simulations/validation/ns_heavy_05.sumocfg",
+      "netedit_config": "simulations/validation/ns_heavy_05.netecfg",
+      "expected_vehicles": 1200,
+      "approach_counts_n_s_e_w": [
+        460,
+        420,
+        160,
+        160
+      ]
+    },
+    {
+      "id": "validation_ew_heavy_01",
+      "split": "validation",
+      "scenario": "ew_heavy",
+      "seed": 2010,
+      "route_file": "models/routes/validation/ew_heavy_01.rou.xml",
+      "route_sha256": "88903522a4285abe717ae985f44c922e85f332b2c10cbc86c4b8414df54569c0",
+      "sumo_config": "simulations/validation/ew_heavy_01.sumocfg",
+      "netedit_config": "simulations/validation/ew_heavy_01.netecfg",
+      "expected_vehicles": 1200,
+      "approach_counts_n_s_e_w": [
+        200,
+        200,
+        400,
+        400
+      ]
+    },
+    {
+      "id": "validation_ew_heavy_02",
+      "split": "validation",
+      "scenario": "ew_heavy",
+      "seed": 2011,
+      "route_file": "models/routes/validation/ew_heavy_02.rou.xml",
+      "route_sha256": "5534d1f0ca0bf054d97f5ef7dbb3c04e6d9af79c3c81d3e727db8bb3cdf5ded4",
+      "sumo_config": "simulations/validation/ew_heavy_02.sumocfg",
+      "netedit_config": "simulations/validation/ew_heavy_02.netecfg",
+      "expected_vehicles": 1200,
+      "approach_counts_n_s_e_w": [
+        180,
+        180,
+        440,
+        400
+      ]
+    },
+    {
+      "id": "validation_ew_heavy_03",
+      "split": "validation",
+      "scenario": "ew_heavy",
+      "seed": 2012,
+      "route_file": "models/routes/validation/ew_heavy_03.rou.xml",
+      "route_sha256": "1d018eb1ecdd02a6019e6157f8bbd4657c72493e2dcad6aa65a829f8992cd9d2",
+      "sumo_config": "simulations/validation/ew_heavy_03.sumocfg",
+      "netedit_config": "simulations/validation/ew_heavy_03.netecfg",
+      "expected_vehicles": 1200,
+      "approach_counts_n_s_e_w": [
+        180,
+        180,
+        400,
+        440
+      ]
+    },
+    {
+      "id": "validation_ew_heavy_04",
+      "split": "validation",
+      "scenario": "ew_heavy",
+      "seed": 2013,
+      "route_file": "models/routes/validation/ew_heavy_04.rou.xml",
+      "route_sha256": "e9e89b878735ed80859ed3cce8d028096a3c4fe86a4be3b31681d2d28666e484",
+      "sumo_config": "simulations/validation/ew_heavy_04.sumocfg",
+      "netedit_config": "simulations/validation/ew_heavy_04.netecfg",
+      "expected_vehicles": 1200,
+      "approach_counts_n_s_e_w": [
+        160,
+        160,
+        440,
+        440
+      ]
+    },
+    {
+      "id": "validation_ew_heavy_05",
+      "split": "validation",
+      "scenario": "ew_heavy",
+      "seed": 2014,
+      "route_file": "models/routes/validation/ew_heavy_05.rou.xml",
+      "route_sha256": "b5543ad832dd658766efc3f7e9a0ec6ed783905e5639dbb3f482d1308ba1a8ce",
+      "sumo_config": "simulations/validation/ew_heavy_05.sumocfg",
+      "netedit_config": "simulations/validation/ew_heavy_05.netecfg",
+      "expected_vehicles": 1200,
+      "approach_counts_n_s_e_w": [
+        160,
+        160,
+        460,
+        420
+      ]
+    }
+  ],
+  "sumo_version": "Eclipse SUMO sumo 1.28.0\n Build features: Windows-10.0.17763 AMD64 MSVC 19.51.36256.0 Release FMI Proj GUI FMT Intl SWIG Parquet Eigen\n Copyright (C) 2001-2026 German Aerospace Center (DLR) and others; https://sumo.dlr.de\n\nEclipse SUMO sumo 1.28.0 is part of SUMO.\nThis program and the accompanying materials\nare made available under the terms of the Eclipse Public License v2.0\nwhich accompanies this distribution, and is available at\nhttp://www.eclipse.org/legal/epl-v20.html\nThis program may also be made available under the following Secondary\nLicenses when the conditions for such availability set forth in the Eclipse\nPublic License 2.0 are satisfied: GNU General Public License, version 2\nor later which is available at\nhttps://www.gnu.org/licenses/old-licenses/gpl-2.0-standalone.html\nSPDX-License-Identifier: EPL-2.0 OR GPL-2.0-or-later",
+  "episode_seconds": 3600,
+  "cycle_seconds": 100,
+  "simulation_step_seconds": 1,
+  "queue_thresholds": [
+    1.5,
+    2.2
+  ],
+  "timing_plans": {
+    "0": [
+      10,
+      30,
+      10,
+      30
+    ],
+    "1": [
+      10,
+      40,
+      10,
+      20
+    ],
+    "2": [
+      10,
+      20,
+      10,
+      40
+    ]
+  },
+  "initial_conditions": "empty network; time 0; signal phase 0; observation (0,0,0,0)",
+  "gui": false,
+  "epsilon": 0.0,
+  "learning": false,
+  "baseline_policy": "always action 0",
+  "trained_policy": "argmax Q; lowest-index tie rule",
+  "metric_definitions": {
+    "average_queue": "Incoming stopped-vehicle seconds divided by full elapsed episode seconds; same environment as training.",
+    "completed_trips": "SUMO arrivals during the fixed episode.",
+    "not_departed": "Expected demand minus SUMO departures; includes pending insertion vehicles.",
+    "unfinished_demand": "Expected demand minus completed trips; includes not-departed and unfinished departed demand.",
+    "pending_vehicles": "SUMO vehicles currently waiting for insertion; a subset of not_departed.",
+    "queue_difference_trained_minus_baseline": "Negative favors trained controller.",
+    "queue_reduction_percent": "100*(baseline_queue-trained_queue)/baseline_queue; null/blank if baseline is zero."
+  },
+  "interpretation": "Validation may inform tuning. Reserved evaluation is for the fixed final model. Matched seeds control inputs but do not force identical realized trajectories under different actions.",
+  "q_table_sha256_after": "133f7ba45103d19f094ee4da9dd1e5ff016404b3d25ff7ce45b4189cc20c5898",
+  "q_table_unchanged": true,
+  "finished_at_utc": "2026-11-30T00:25:17.497333+00:00"
+}

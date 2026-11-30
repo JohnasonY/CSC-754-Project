@@ -1,0 +1,61 @@
+{
+  "episodes": 600,
+  "continuation_episode": 400,
+  "scenarios": {
+    "balanced": {
+      "episodes": 200,
+      "comparison_window": 10,
+      "first_mean_queue": 7.016583333333333,
+      "last_mean_queue": 6.937833333333334,
+      "first_mean_reward": -252.59699999999998,
+      "last_mean_reward": -249.762,
+      "action_counts": [
+        2426,
+        2278,
+        2496
+      ],
+      "action_shares": [
+        0.33694444444444444,
+        0.3163888888888889,
+        0.3466666666666667
+      ]
+    },
+    "ns_heavy": {
+      "episodes": 200,
+      "comparison_window": 10,
+      "first_mean_queue": 7.133166666666667,
+      "last_mean_queue": 6.969666666666667,
+      "first_mean_reward": -256.794,
+      "last_mean_reward": -250.908,
+      "action_counts": [
+        2311,
+        3512,
+        1377
+      ],
+      "action_shares": [
+        0.3209722222222222,
+        0.48777777777777775,
+        0.19125
+      ]
+    },
+    "ew_heavy": {
+      "episodes": 200,
+      "comparison_window": 10,
+      "first_mean_queue": 7.216861111111111,
+      "last_mean_queue": 6.839916666666666,
+      "first_mean_reward": -259.807,
+      "last_mean_reward": -246.237,
+      "action_counts": [
+        2223,
+        1069,
+        3908
+      ],
+      "action_shares": [
+        0.30875,
+        0.14847222222222223,
+        0.5427777777777778
+      ]
+    }
+  },
+  "interpretation": "Descriptive training diagnostics with exploration and changing policy. No baseline comparison or held-out improvement claim."
+}

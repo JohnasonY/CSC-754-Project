@@ -1,0 +1,64 @@
+{
+  "split": "validation",
+  "paired_cases": 15,
+  "scenarios": {
+    "balanced": {
+      "paired_cases": 5,
+      "baseline_mean_queue": 6.845666666666666,
+      "trained_mean_queue": 7.046277777777778,
+      "mean_paired_queue_difference": 0.2006111111111112,
+      "sample_std_paired_queue_difference": 0.14330229530438887,
+      "mean_paired_queue_reduction_percent": -2.9546331338725955,
+      "queue_reduction_range_percent": [
+        -5.63923660989124,
+        -0.8766539674736729
+      ],
+      "queue_improved_cases": 0,
+      "queue_worse_cases": 5,
+      "queue_tied_cases": 0,
+      "baseline_mean_completed_trips": 1190.2,
+      "trained_mean_completed_trips": 1189.4,
+      "baseline_mean_unfinished_demand": 9.8,
+      "trained_mean_unfinished_demand": 10.6
+    },
+    "ns_heavy": {
+      "paired_cases": 5,
+      "baseline_mean_queue": 7.0632222222222225,
+      "trained_mean_queue": 6.800055555555556,
+      "mean_paired_queue_difference": -0.26316666666666694,
+      "sample_std_paired_queue_difference": 0.11742816953354933,
+      "mean_paired_queue_reduction_percent": 3.7171871481116048,
+      "queue_reduction_range_percent": [
+        1.1029411764705945,
+        5.112312976195179
+      ],
+      "queue_improved_cases": 5,
+      "queue_worse_cases": 0,
+      "queue_tied_cases": 0,
+      "baseline_mean_completed_trips": 1184.2,
+      "trained_mean_completed_trips": 1185,
+      "baseline_mean_unfinished_demand": 15.8,
+      "trained_mean_unfinished_demand": 15
+    },
+    "ew_heavy": {
+      "paired_cases": 5,
+      "baseline_mean_queue": 7.278555555555555,
+      "trained_mean_queue": 6.974444444444445,
+      "mean_paired_queue_difference": -0.30411111111111105,
+      "sample_std_paired_queue_difference": 0.09161012566008606,
+      "mean_paired_queue_reduction_percent": 4.1686226181111605,
+      "queue_reduction_range_percent": [
+        3.195474352113751,
+        6.207287143666219
+      ],
+      "queue_improved_cases": 5,
+      "queue_worse_cases": 0,
+      "queue_tied_cases": 0,
+      "baseline_mean_completed_trips": 1191.4,
+      "trained_mean_completed_trips": 1190,
+      "baseline_mean_unfinished_demand": 8.6,
+      "trained_mean_unfinished_demand": 10
+    }
+  },
+  "note": "Small, predeclared deterministic demand variants; descriptive results do not establish statistical significance or broad generalization."
+}

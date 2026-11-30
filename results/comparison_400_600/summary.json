@@ -1,0 +1,55 @@
+{
+  "split": "validation",
+  "reference_label": "400 episodes",
+  "candidate_label": "600 episodes",
+  "reference_q_table_sha256": "890d2aec58d616b8c0db1fa94e5fd64ef2c9141d392026c39b504c91b8006d06",
+  "candidate_q_table_sha256": "d1936c904ed2fb3a5875e9717d6f9f16eade52783f050a9813eb20588079ddd9",
+  "scenarios": {
+    "balanced": {
+      "paired_cases": 5,
+      "baseline_mean_queue": 6.845666666666666,
+      "reference_mean_queue": 6.8655,
+      "candidate_mean_queue": 7.046277777777778,
+      "mean_paired_queue_difference": 0.1807777777777778,
+      "sample_std_paired_queue_difference": 0.19068229507303766,
+      "queue_improved_cases": 1,
+      "queue_worse_cases": 4,
+      "queue_tied_cases": 0,
+      "reference_mean_completed_trips": 1189,
+      "candidate_mean_completed_trips": 1189.4,
+      "reference_mean_unfinished_demand": 11,
+      "candidate_mean_unfinished_demand": 10.6
+    },
+    "ns_heavy": {
+      "paired_cases": 5,
+      "baseline_mean_queue": 7.0632222222222225,
+      "reference_mean_queue": 6.6418888888888885,
+      "candidate_mean_queue": 6.800055555555556,
+      "mean_paired_queue_difference": 0.1581666666666665,
+      "sample_std_paired_queue_difference": 0.1660941091261814,
+      "queue_improved_cases": 1,
+      "queue_worse_cases": 4,
+      "queue_tied_cases": 0,
+      "reference_mean_completed_trips": 1186.2,
+      "candidate_mean_completed_trips": 1185,
+      "reference_mean_unfinished_demand": 13.8,
+      "candidate_mean_unfinished_demand": 15
+    },
+    "ew_heavy": {
+      "paired_cases": 5,
+      "baseline_mean_queue": 7.278555555555555,
+      "reference_mean_queue": 6.848055555555556,
+      "candidate_mean_queue": 6.974444444444445,
+      "mean_paired_queue_difference": 0.1263888888888891,
+      "sample_std_paired_queue_difference": 0.11464468054723606,
+      "queue_improved_cases": 1,
+      "queue_worse_cases": 4,
+      "queue_tied_cases": 0,
+      "reference_mean_completed_trips": 1191.8,
+      "candidate_mean_completed_trips": 1190,
+      "reference_mean_unfinished_demand": 8.2,
+      "candidate_mean_unfinished_demand": 10
+    }
+  },
+  "note": "Descriptive comparison on matched validation cases; final evaluation remains reserved."
+}

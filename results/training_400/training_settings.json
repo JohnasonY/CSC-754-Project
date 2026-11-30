@@ -1,0 +1,2124 @@
+{
+  "status": "complete",
+  "started_at_utc": "2026-11-30T01:03:58.740641+00:00",
+  "episodes_requested": 400,
+  "episodes_completed": 400,
+  "episodes_previously_completed": 200,
+  "additional_episodes_requested": 200,
+  "agent_seed": 43,
+  "scenario_seed": 42,
+  "rng_resume_mode": "reseeded_legacy",
+  "scenario_selection": "seeded shuffled blocks of all three scenarios",
+  "schedule": [
+    {
+      "episode": 1,
+      "scenario": "ns_heavy",
+      "seed": 1000
+    },
+    {
+      "episode": 2,
+      "scenario": "balanced",
+      "seed": 1001
+    },
+    {
+      "episode": 3,
+      "scenario": "ew_heavy",
+      "seed": 1002
+    },
+    {
+      "episode": 4,
+      "scenario": "ew_heavy",
+      "seed": 1003
+    },
+    {
+      "episode": 5,
+      "scenario": "ns_heavy",
+      "seed": 1004
+    },
+    {
+      "episode": 6,
+      "scenario": "balanced",
+      "seed": 1005
+    },
+    {
+      "episode": 7,
+      "scenario": "ns_heavy",
+      "seed": 1006
+    },
+    {
+      "episode": 8,
+      "scenario": "ew_heavy",
+      "seed": 1007
+    },
+    {
+      "episode": 9,
+      "scenario": "balanced",
+      "seed": 1008
+    },
+    {
+      "episode": 10,
+      "scenario": "ns_heavy",
+      "seed": 1009
+    },
+    {
+      "episode": 11,
+      "scenario": "ew_heavy",
+      "seed": 1010
+    },
+    {
+      "episode": 12,
+      "scenario": "balanced",
+      "seed": 1011
+    },
+    {
+      "episode": 13,
+      "scenario": "ns_heavy",
+      "seed": 1012
+    },
+    {
+      "episode": 14,
+      "scenario": "balanced",
+      "seed": 1013
+    },
+    {
+      "episode": 15,
+      "scenario": "ew_heavy",
+      "seed": 1014
+    },
+    {
+      "episode": 16,
+      "scenario": "balanced",
+      "seed": 1015
+    },
+    {
+      "episode": 17,
+      "scenario": "ns_heavy",
+      "seed": 1016
+    },
+    {
+      "episode": 18,
+      "scenario": "ew_heavy",
+      "seed": 1017
+    },
+    {
+      "episode": 19,
+      "scenario": "ns_heavy",
+      "seed": 1018
+    },
+    {
+      "episode": 20,
+      "scenario": "ew_heavy",
+      "seed": 1019
+    },
+    {
+      "episode": 21,
+      "scenario": "balanced",
+      "seed": 1020
+    },
+    {
+      "episode": 22,
+      "scenario": "ns_heavy",
+      "seed": 1021
+    },
+    {
+      "episode": 23,
+      "scenario": "ew_heavy",
+      "seed": 1022
+    },
+    {
+      "episode": 24,
+      "scenario": "balanced",
+      "seed": 1023
+    },
+    {
+      "episode": 25,
+      "scenario": "ns_heavy",
+      "seed": 1024
+    },
+    {
+      "episode": 26,
+      "scenario": "ew_heavy",
+      "seed": 1025
+    },
+    {
+      "episode": 27,
+      "scenario": "balanced",
+      "seed": 1026
+    },
+    {
+      "episode": 28,
+      "scenario": "ns_heavy",
+      "seed": 1027
+    },
+    {
+      "episode": 29,
+      "scenario": "balanced",
+      "seed": 1028
+    },
+    {
+      "episode": 30,
+      "scenario": "ew_heavy",
+      "seed": 1029
+    },
+    {
+      "episode": 31,
+      "scenario": "balanced",
+      "seed": 1030
+    },
+    {
+      "episode": 32,
+      "scenario": "ns_heavy",
+      "seed": 1031
+    },
+    {
+      "episode": 33,
+      "scenario": "ew_heavy",
+      "seed": 1032
+    },
+    {
+      "episode": 34,
+      "scenario": "ew_heavy",
+      "seed": 1033
+    },
+    {
+      "episode": 35,
+      "scenario": "ns_heavy",
+      "seed": 1034
+    },
+    {
+      "episode": 36,
+      "scenario": "balanced",
+      "seed": 1035
+    },
+    {
+      "episode": 37,
+      "scenario": "balanced",
+      "seed": 1036
+    },
+    {
+      "episode": 38,
+      "scenario": "ns_heavy",
+      "seed": 1037
+    },
+    {
+      "episode": 39,
+      "scenario": "ew_heavy",
+      "seed": 1038
+    },
+    {
+      "episode": 40,
+      "scenario": "ns_heavy",
+      "seed": 1039
+    },
+    {
+      "episode": 41,
+      "scenario": "ew_heavy",
+      "seed": 1040
+    },
+    {
+      "episode": 42,
+      "scenario": "balanced",
+      "seed": 1041
+    },
+    {
+      "episode": 43,
+      "scenario": "balanced",
+      "seed": 1042
+    },
+    {
+      "episode": 44,
+      "scenario": "ns_heavy",
+      "seed": 1043
+    },
+    {
+      "episode": 45,
+      "scenario": "ew_heavy",
+      "seed": 1044
+    },
+    {
+      "episode": 46,
+      "scenario": "balanced",
+      "seed": 1045
+    },
+    {
+      "episode": 47,
+      "scenario": "ew_heavy",
+      "seed": 1046
+    },
+    {
+      "episode": 48,
+      "scenario": "ns_heavy",
+      "seed": 1047
+    },
+    {
+      "episode": 49,
+      "scenario": "ns_heavy",
+      "seed": 1048
+    },
+    {
+      "episode": 50,
+      "scenario": "ew_heavy",
+      "seed": 1049
+    },
+    {
+      "episode": 51,
+      "scenario": "balanced",
+      "seed": 1050
+    },
+    {
+      "episode": 52,
+      "scenario": "ew_heavy",
+      "seed": 1051
+    },
+    {
+      "episode": 53,
+      "scenario": "balanced",
+      "seed": 1052
+    },
+    {
+      "episode": 54,
+      "scenario": "ns_heavy",
+      "seed": 1053
+    },
+    {
+      "episode": 55,
+      "scenario": "ew_heavy",
+      "seed": 1054
+    },
+    {
+      "episode": 56,
+      "scenario": "ns_heavy",
+      "seed": 1055
+    },
+    {
+      "episode": 57,
+      "scenario": "balanced",
+      "seed": 1056
+    },
+    {
+      "episode": 58,
+      "scenario": "ew_heavy",
+      "seed": 1057
+    },
+    {
+      "episode": 59,
+      "scenario": "ns_heavy",
+      "seed": 1058
+    },
+    {
+      "episode": 60,
+      "scenario": "balanced",
+      "seed": 1059
+    },
+    {
+      "episode": 61,
+      "scenario": "balanced",
+      "seed": 1060
+    },
+    {
+      "episode": 62,
+      "scenario": "ew_heavy",
+      "seed": 1061
+    },
+    {
+      "episode": 63,
+      "scenario": "ns_heavy",
+      "seed": 1062
+    },
+    {
+      "episode": 64,
+      "scenario": "ew_heavy",
+      "seed": 1063
+    },
+    {
+      "episode": 65,
+      "scenario": "ns_heavy",
+      "seed": 1064
+    },
+    {
+      "episode": 66,
+      "scenario": "balanced",
+      "seed": 1065
+    },
+    {
+      "episode": 67,
+      "scenario": "ns_heavy",
+      "seed": 1066
+    },
+    {
+      "episode": 68,
+      "scenario": "balanced",
+      "seed": 1067
+    },
+    {
+      "episode": 69,
+      "scenario": "ew_heavy",
+      "seed": 1068
+    },
+    {
+      "episode": 70,
+      "scenario": "ew_heavy",
+      "seed": 1069
+    },
+    {
+      "episode": 71,
+      "scenario": "balanced",
+      "seed": 1070
+    },
+    {
+      "episode": 72,
+      "scenario": "ns_heavy",
+      "seed": 1071
+    },
+    {
+      "episode": 73,
+      "scenario": "balanced",
+      "seed": 1072
+    },
+    {
+      "episode": 74,
+      "scenario": "ns_heavy",
+      "seed": 1073
+    },
+    {
+      "episode": 75,
+      "scenario": "ew_heavy",
+      "seed": 1074
+    },
+    {
+      "episode": 76,
+      "scenario": "balanced",
+      "seed": 1075
+    },
+    {
+      "episode": 77,
+      "scenario": "ns_heavy",
+      "seed": 1076
+    },
+    {
+      "episode": 78,
+      "scenario": "ew_heavy",
+      "seed": 1077
+    },
+    {
+      "episode": 79,
+      "scenario": "ns_heavy",
+      "seed": 1078
+    },
+    {
+      "episode": 80,
+      "scenario": "balanced",
+      "seed": 1079
+    },
+    {
+      "episode": 81,
+      "scenario": "ew_heavy",
+      "seed": 1080
+    },
+    {
+      "episode": 82,
+      "scenario": "ns_heavy",
+      "seed": 1081
+    },
+    {
+      "episode": 83,
+      "scenario": "balanced",
+      "seed": 1082
+    },
+    {
+      "episode": 84,
+      "scenario": "ew_heavy",
+      "seed": 1083
+    },
+    {
+      "episode": 85,
+      "scenario": "ns_heavy",
+      "seed": 1084
+    },
+    {
+      "episode": 86,
+      "scenario": "ew_heavy",
+      "seed": 1085
+    },
+    {
+      "episode": 87,
+      "scenario": "balanced",
+      "seed": 1086
+    },
+    {
+      "episode": 88,
+      "scenario": "ew_heavy",
+      "seed": 1087
+    },
+    {
+      "episode": 89,
+      "scenario": "balanced",
+      "seed": 1088
+    },
+    {
+      "episode": 90,
+      "scenario": "ns_heavy",
+      "seed": 1089
+    },
+    {
+      "episode": 91,
+      "scenario": "ns_heavy",
+      "seed": 1090
+    },
+    {
+      "episode": 92,
+      "scenario": "ew_heavy",
+      "seed": 1091
+    },
+    {
+      "episode": 93,
+      "scenario": "balanced",
+      "seed": 1092
+    },
+    {
+      "episode": 94,
+      "scenario": "balanced",
+      "seed": 1093
+    },
+    {
+      "episode": 95,
+      "scenario": "ew_heavy",
+      "seed": 1094
+    },
+    {
+      "episode": 96,
+      "scenario": "ns_heavy",
+      "seed": 1095
+    },
+    {
+      "episode": 97,
+      "scenario": "balanced",
+      "seed": 1096
+    },
+    {
+      "episode": 98,
+      "scenario": "ew_heavy",
+      "seed": 1097
+    },
+    {
+      "episode": 99,
+      "scenario": "ns_heavy",
+      "seed": 1098
+    },
+    {
+      "episode": 100,
+      "scenario": "ew_heavy",
+      "seed": 1099
+    },
+    {
+      "episode": 101,
+      "scenario": "ns_heavy",
+      "seed": 1100
+    },
+    {
+      "episode": 102,
+      "scenario": "balanced",
+      "seed": 1101
+    },
+    {
+      "episode": 103,
+      "scenario": "ew_heavy",
+      "seed": 1102
+    },
+    {
+      "episode": 104,
+      "scenario": "balanced",
+      "seed": 1103
+    },
+    {
+      "episode": 105,
+      "scenario": "ns_heavy",
+      "seed": 1104
+    },
+    {
+      "episode": 106,
+      "scenario": "balanced",
+      "seed": 1105
+    },
+    {
+      "episode": 107,
+      "scenario": "ns_heavy",
+      "seed": 1106
+    },
+    {
+      "episode": 108,
+      "scenario": "ew_heavy",
+      "seed": 1107
+    },
+    {
+      "episode": 109,
+      "scenario": "ns_heavy",
+      "seed": 1108
+    },
+    {
+      "episode": 110,
+      "scenario": "balanced",
+      "seed": 1109
+    },
+    {
+      "episode": 111,
+      "scenario": "ew_heavy",
+      "seed": 1110
+    },
+    {
+      "episode": 112,
+      "scenario": "ns_heavy",
+      "seed": 1111
+    },
+    {
+      "episode": 113,
+      "scenario": "balanced",
+      "seed": 1112
+    },
+    {
+      "episode": 114,
+      "scenario": "ew_heavy",
+      "seed": 1113
+    },
+    {
+      "episode": 115,
+      "scenario": "ns_heavy",
+      "seed": 1114
+    },
+    {
+      "episode": 116,
+      "scenario": "balanced",
+      "seed": 1115
+    },
+    {
+      "episode": 117,
+      "scenario": "ew_heavy",
+      "seed": 1116
+    },
+    {
+      "episode": 118,
+      "scenario": "ew_heavy",
+      "seed": 1117
+    },
+    {
+      "episode": 119,
+      "scenario": "ns_heavy",
+      "seed": 1118
+    },
+    {
+      "episode": 120,
+      "scenario": "balanced",
+      "seed": 1119
+    },
+    {
+      "episode": 121,
+      "scenario": "balanced",
+      "seed": 1120
+    },
+    {
+      "episode": 122,
+      "scenario": "ew_heavy",
+      "seed": 1121
+    },
+    {
+      "episode": 123,
+      "scenario": "ns_heavy",
+      "seed": 1122
+    },
+    {
+      "episode": 124,
+      "scenario": "ns_heavy",
+      "seed": 1123
+    },
+    {
+      "episode": 125,
+      "scenario": "balanced",
+      "seed": 1124
+    },
+    {
+      "episode": 126,
+      "scenario": "ew_heavy",
+      "seed": 1125
+    },
+    {
+      "episode": 127,
+      "scenario": "balanced",
+      "seed": 1126
+    },
+    {
+      "episode": 128,
+      "scenario": "ns_heavy",
+      "seed": 1127
+    },
+    {
+      "episode": 129,
+      "scenario": "ew_heavy",
+      "seed": 1128
+    },
+    {
+      "episode": 130,
+      "scenario": "ns_heavy",
+      "seed": 1129
+    },
+    {
+      "episode": 131,
+      "scenario": "ew_heavy",
+      "seed": 1130
+    },
+    {
+      "episode": 132,
+      "scenario": "balanced",
+      "seed": 1131
+    },
+    {
+      "episode": 133,
+      "scenario": "ew_heavy",
+      "seed": 1132
+    },
+    {
+      "episode": 134,
+      "scenario": "ns_heavy",
+      "seed": 1133
+    },
+    {
+      "episode": 135,
+      "scenario": "balanced",
+      "seed": 1134
+    },
+    {
+      "episode": 136,
+      "scenario": "balanced",
+      "seed": 1135
+    },
+    {
+      "episode": 137,
+      "scenario": "ew_heavy",
+      "seed": 1136
+    },
+    {
+      "episode": 138,
+      "scenario": "ns_heavy",
+      "seed": 1137
+    },
+    {
+      "episode": 139,
+      "scenario": "ns_heavy",
+      "seed": 1138
+    },
+    {
+      "episode": 140,
+      "scenario": "ew_heavy",
+      "seed": 1139
+    },
+    {
+      "episode": 141,
+      "scenario": "balanced",
+      "seed": 1140
+    },
+    {
+      "episode": 142,
+      "scenario": "balanced",
+      "seed": 1141
+    },
+    {
+      "episode": 143,
+      "scenario": "ns_heavy",
+      "seed": 1142
+    },
+    {
+      "episode": 144,
+      "scenario": "ew_heavy",
+      "seed": 1143
+    },
+    {
+      "episode": 145,
+      "scenario": "ew_heavy",
+      "seed": 1144
+    },
+    {
+      "episode": 146,
+      "scenario": "ns_heavy",
+      "seed": 1145
+    },
+    {
+      "episode": 147,
+      "scenario": "balanced",
+      "seed": 1146
+    },
+    {
+      "episode": 148,
+      "scenario": "balanced",
+      "seed": 1147
+    },
+    {
+      "episode": 149,
+      "scenario": "ew_heavy",
+      "seed": 1148
+    },
+    {
+      "episode": 150,
+      "scenario": "ns_heavy",
+      "seed": 1149
+    },
+    {
+      "episode": 151,
+      "scenario": "ew_heavy",
+      "seed": 1150
+    },
+    {
+      "episode": 152,
+      "scenario": "ns_heavy",
+      "seed": 1151
+    },
+    {
+      "episode": 153,
+      "scenario": "balanced",
+      "seed": 1152
+    },
+    {
+      "episode": 154,
+      "scenario": "ns_heavy",
+      "seed": 1153
+    },
+    {
+      "episode": 155,
+      "scenario": "ew_heavy",
+      "seed": 1154
+    },
+    {
+      "episode": 156,
+      "scenario": "balanced",
+      "seed": 1155
+    },
+    {
+      "episode": 157,
+      "scenario": "balanced",
+      "seed": 1156
+    },
+    {
+      "episode": 158,
+      "scenario": "ns_heavy",
+      "seed": 1157
+    },
+    {
+      "episode": 159,
+      "scenario": "ew_heavy",
+      "seed": 1158
+    },
+    {
+      "episode": 160,
+      "scenario": "balanced",
+      "seed": 1159
+    },
+    {
+      "episode": 161,
+      "scenario": "ns_heavy",
+      "seed": 1160
+    },
+    {
+      "episode": 162,
+      "scenario": "ew_heavy",
+      "seed": 1161
+    },
+    {
+      "episode": 163,
+      "scenario": "balanced",
+      "seed": 1162
+    },
+    {
+      "episode": 164,
+      "scenario": "ns_heavy",
+      "seed": 1163
+    },
+    {
+      "episode": 165,
+      "scenario": "ew_heavy",
+      "seed": 1164
+    },
+    {
+      "episode": 166,
+      "scenario": "ew_heavy",
+      "seed": 1165
+    },
+    {
+      "episode": 167,
+      "scenario": "balanced",
+      "seed": 1166
+    },
+    {
+      "episode": 168,
+      "scenario": "ns_heavy",
+      "seed": 1167
+    },
+    {
+      "episode": 169,
+      "scenario": "ew_heavy",
+      "seed": 1168
+    },
+    {
+      "episode": 170,
+      "scenario": "ns_heavy",
+      "seed": 1169
+    },
+    {
+      "episode": 171,
+      "scenario": "balanced",
+      "seed": 1170
+    },
+    {
+      "episode": 172,
+      "scenario": "ns_heavy",
+      "seed": 1171
+    },
+    {
+      "episode": 173,
+      "scenario": "ew_heavy",
+      "seed": 1172
+    },
+    {
+      "episode": 174,
+      "scenario": "balanced",
+      "seed": 1173
+    },
+    {
+      "episode": 175,
+      "scenario": "ns_heavy",
+      "seed": 1174
+    },
+    {
+      "episode": 176,
+      "scenario": "ew_heavy",
+      "seed": 1175
+    },
+    {
+      "episode": 177,
+      "scenario": "balanced",
+      "seed": 1176
+    },
+    {
+      "episode": 178,
+      "scenario": "ns_heavy",
+      "seed": 1177
+    },
+    {
+      "episode": 179,
+      "scenario": "balanced",
+      "seed": 1178
+    },
+    {
+      "episode": 180,
+      "scenario": "ew_heavy",
+      "seed": 1179
+    },
+    {
+      "episode": 181,
+      "scenario": "balanced",
+      "seed": 1180
+    },
+    {
+      "episode": 182,
+      "scenario": "ns_heavy",
+      "seed": 1181
+    },
+    {
+      "episode": 183,
+      "scenario": "ew_heavy",
+      "seed": 1182
+    },
+    {
+      "episode": 184,
+      "scenario": "ns_heavy",
+      "seed": 1183
+    },
+    {
+      "episode": 185,
+      "scenario": "balanced",
+      "seed": 1184
+    },
+    {
+      "episode": 186,
+      "scenario": "ew_heavy",
+      "seed": 1185
+    },
+    {
+      "episode": 187,
+      "scenario": "balanced",
+      "seed": 1186
+    },
+    {
+      "episode": 188,
+      "scenario": "ew_heavy",
+      "seed": 1187
+    },
+    {
+      "episode": 189,
+      "scenario": "ns_heavy",
+      "seed": 1188
+    },
+    {
+      "episode": 190,
+      "scenario": "balanced",
+      "seed": 1189
+    },
+    {
+      "episode": 191,
+      "scenario": "ns_heavy",
+      "seed": 1190
+    },
+    {
+      "episode": 192,
+      "scenario": "ew_heavy",
+      "seed": 1191
+    },
+    {
+      "episode": 193,
+      "scenario": "balanced",
+      "seed": 1192
+    },
+    {
+      "episode": 194,
+      "scenario": "ns_heavy",
+      "seed": 1193
+    },
+    {
+      "episode": 195,
+      "scenario": "ew_heavy",
+      "seed": 1194
+    },
+    {
+      "episode": 196,
+      "scenario": "ns_heavy",
+      "seed": 1195
+    },
+    {
+      "episode": 197,
+      "scenario": "balanced",
+      "seed": 1196
+    },
+    {
+      "episode": 198,
+      "scenario": "ew_heavy",
+      "seed": 1197
+    },
+    {
+      "episode": 199,
+      "scenario": "ns_heavy",
+      "seed": 1198
+    },
+    {
+      "episode": 200,
+      "scenario": "balanced",
+      "seed": 1199
+    },
+    {
+      "episode": 201,
+      "scenario": "ew_heavy",
+      "seed": 1200
+    },
+    {
+      "episode": 202,
+      "scenario": "balanced",
+      "seed": 1201
+    },
+    {
+      "episode": 203,
+      "scenario": "ns_heavy",
+      "seed": 1202
+    },
+    {
+      "episode": 204,
+      "scenario": "ew_heavy",
+      "seed": 1203
+    },
+    {
+      "episode": 205,
+      "scenario": "balanced",
+      "seed": 1204
+    },
+    {
+      "episode": 206,
+      "scenario": "ns_heavy",
+      "seed": 1205
+    },
+    {
+      "episode": 207,
+      "scenario": "ew_heavy",
+      "seed": 1206
+    },
+    {
+      "episode": 208,
+      "scenario": "ew_heavy",
+      "seed": 1207
+    },
+    {
+      "episode": 209,
+      "scenario": "ns_heavy",
+      "seed": 1208
+    },
+    {
+      "episode": 210,
+      "scenario": "balanced",
+      "seed": 1209
+    },
+    {
+      "episode": 211,
+      "scenario": "ew_heavy",
+      "seed": 1210
+    },
+    {
+      "episode": 212,
+      "scenario": "balanced",
+      "seed": 1211
+    },
+    {
+      "episode": 213,
+      "scenario": "ns_heavy",
+      "seed": 1212
+    },
+    {
+      "episode": 214,
+      "scenario": "ew_heavy",
+      "seed": 1213
+    },
+    {
+      "episode": 215,
+      "scenario": "balanced",
+      "seed": 1214
+    },
+    {
+      "episode": 216,
+      "scenario": "ns_heavy",
+      "seed": 1215
+    },
+    {
+      "episode": 217,
+      "scenario": "balanced",
+      "seed": 1216
+    },
+    {
+      "episode": 218,
+      "scenario": "ns_heavy",
+      "seed": 1217
+    },
+    {
+      "episode": 219,
+      "scenario": "ew_heavy",
+      "seed": 1218
+    },
+    {
+      "episode": 220,
+      "scenario": "ns_heavy",
+      "seed": 1219
+    },
+    {
+      "episode": 221,
+      "scenario": "balanced",
+      "seed": 1220
+    },
+    {
+      "episode": 222,
+      "scenario": "ew_heavy",
+      "seed": 1221
+    },
+    {
+      "episode": 223,
+      "scenario": "ns_heavy",
+      "seed": 1222
+    },
+    {
+      "episode": 224,
+      "scenario": "balanced",
+      "seed": 1223
+    },
+    {
+      "episode": 225,
+      "scenario": "ew_heavy",
+      "seed": 1224
+    },
+    {
+      "episode": 226,
+      "scenario": "balanced",
+      "seed": 1225
+    },
+    {
+      "episode": 227,
+      "scenario": "ns_heavy",
+      "seed": 1226
+    },
+    {
+      "episode": 228,
+      "scenario": "ew_heavy",
+      "seed": 1227
+    },
+    {
+      "episode": 229,
+      "scenario": "ns_heavy",
+      "seed": 1228
+    },
+    {
+      "episode": 230,
+      "scenario": "balanced",
+      "seed": 1229
+    },
+    {
+      "episode": 231,
+      "scenario": "ew_heavy",
+      "seed": 1230
+    },
+    {
+      "episode": 232,
+      "scenario": "ew_heavy",
+      "seed": 1231
+    },
+    {
+      "episode": 233,
+      "scenario": "ns_heavy",
+      "seed": 1232
+    },
+    {
+      "episode": 234,
+      "scenario": "balanced",
+      "seed": 1233
+    },
+    {
+      "episode": 235,
+      "scenario": "ns_heavy",
+      "seed": 1234
+    },
+    {
+      "episode": 236,
+      "scenario": "ew_heavy",
+      "seed": 1235
+    },
+    {
+      "episode": 237,
+      "scenario": "balanced",
+      "seed": 1236
+    },
+    {
+      "episode": 238,
+      "scenario": "balanced",
+      "seed": 1237
+    },
+    {
+      "episode": 239,
+      "scenario": "ns_heavy",
+      "seed": 1238
+    },
+    {
+      "episode": 240,
+      "scenario": "ew_heavy",
+      "seed": 1239
+    },
+    {
+      "episode": 241,
+      "scenario": "ew_heavy",
+      "seed": 1240
+    },
+    {
+      "episode": 242,
+      "scenario": "balanced",
+      "seed": 1241
+    },
+    {
+      "episode": 243,
+      "scenario": "ns_heavy",
+      "seed": 1242
+    },
+    {
+      "episode": 244,
+      "scenario": "ew_heavy",
+      "seed": 1243
+    },
+    {
+      "episode": 245,
+      "scenario": "ns_heavy",
+      "seed": 1244
+    },
+    {
+      "episode": 246,
+      "scenario": "balanced",
+      "seed": 1245
+    },
+    {
+      "episode": 247,
+      "scenario": "ew_heavy",
+      "seed": 1246
+    },
+    {
+      "episode": 248,
+      "scenario": "balanced",
+      "seed": 1247
+    },
+    {
+      "episode": 249,
+      "scenario": "ns_heavy",
+      "seed": 1248
+    },
+    {
+      "episode": 250,
+      "scenario": "ns_heavy",
+      "seed": 1249
+    },
+    {
+      "episode": 251,
+      "scenario": "ew_heavy",
+      "seed": 1250
+    },
+    {
+      "episode": 252,
+      "scenario": "balanced",
+      "seed": 1251
+    },
+    {
+      "episode": 253,
+      "scenario": "ns_heavy",
+      "seed": 1252
+    },
+    {
+      "episode": 254,
+      "scenario": "balanced",
+      "seed": 1253
+    },
+    {
+      "episode": 255,
+      "scenario": "ew_heavy",
+      "seed": 1254
+    },
+    {
+      "episode": 256,
+      "scenario": "ew_heavy",
+      "seed": 1255
+    },
+    {
+      "episode": 257,
+      "scenario": "ns_heavy",
+      "seed": 1256
+    },
+    {
+      "episode": 258,
+      "scenario": "balanced",
+      "seed": 1257
+    },
+    {
+      "episode": 259,
+      "scenario": "ns_heavy",
+      "seed": 1258
+    },
+    {
+      "episode": 260,
+      "scenario": "ew_heavy",
+      "seed": 1259
+    },
+    {
+      "episode": 261,
+      "scenario": "balanced",
+      "seed": 1260
+    },
+    {
+      "episode": 262,
+      "scenario": "ew_heavy",
+      "seed": 1261
+    },
+    {
+      "episode": 263,
+      "scenario": "ns_heavy",
+      "seed": 1262
+    },
+    {
+      "episode": 264,
+      "scenario": "balanced",
+      "seed": 1263
+    },
+    {
+      "episode": 265,
+      "scenario": "ns_heavy",
+      "seed": 1264
+    },
+    {
+      "episode": 266,
+      "scenario": "balanced",
+      "seed": 1265
+    },
+    {
+      "episode": 267,
+      "scenario": "ew_heavy",
+      "seed": 1266
+    },
+    {
+      "episode": 268,
+      "scenario": "balanced",
+      "seed": 1267
+    },
+    {
+      "episode": 269,
+      "scenario": "ew_heavy",
+      "seed": 1268
+    },
+    {
+      "episode": 270,
+      "scenario": "ns_heavy",
+      "seed": 1269
+    },
+    {
+      "episode": 271,
+      "scenario": "ns_heavy",
+      "seed": 1270
+    },
+    {
+      "episode": 272,
+      "scenario": "ew_heavy",
+      "seed": 1271
+    },
+    {
+      "episode": 273,
+      "scenario": "balanced",
+      "seed": 1272
+    },
+    {
+      "episode": 274,
+      "scenario": "balanced",
+      "seed": 1273
+    },
+    {
+      "episode": 275,
+      "scenario": "ns_heavy",
+      "seed": 1274
+    },
+    {
+      "episode": 276,
+      "scenario": "ew_heavy",
+      "seed": 1275
+    },
+    {
+      "episode": 277,
+      "scenario": "balanced",
+      "seed": 1276
+    },
+    {
+      "episode": 278,
+      "scenario": "ew_heavy",
+      "seed": 1277
+    },
+    {
+      "episode": 279,
+      "scenario": "ns_heavy",
+      "seed": 1278
+    },
+    {
+      "episode": 280,
+      "scenario": "balanced",
+      "seed": 1279
+    },
+    {
+      "episode": 281,
+      "scenario": "ew_heavy",
+      "seed": 1280
+    },
+    {
+      "episode": 282,
+      "scenario": "ns_heavy",
+      "seed": 1281
+    },
+    {
+      "episode": 283,
+      "scenario": "ns_heavy",
+      "seed": 1282
+    },
+    {
+      "episode": 284,
+      "scenario": "ew_heavy",
+      "seed": 1283
+    },
+    {
+      "episode": 285,
+      "scenario": "balanced",
+      "seed": 1284
+    },
+    {
+      "episode": 286,
+      "scenario": "ns_heavy",
+      "seed": 1285
+    },
+    {
+      "episode": 287,
+      "scenario": "ew_heavy",
+      "seed": 1286
+    },
+    {
+      "episode": 288,
+      "scenario": "balanced",
+      "seed": 1287
+    },
+    {
+      "episode": 289,
+      "scenario": "ew_heavy",
+      "seed": 1288
+    },
+    {
+      "episode": 290,
+      "scenario": "balanced",
+      "seed": 1289
+    },
+    {
+      "episode": 291,
+      "scenario": "ns_heavy",
+      "seed": 1290
+    },
+    {
+      "episode": 292,
+      "scenario": "ns_heavy",
+      "seed": 1291
+    },
+    {
+      "episode": 293,
+      "scenario": "balanced",
+      "seed": 1292
+    },
+    {
+      "episode": 294,
+      "scenario": "ew_heavy",
+      "seed": 1293
+    },
+    {
+      "episode": 295,
+      "scenario": "ns_heavy",
+      "seed": 1294
+    },
+    {
+      "episode": 296,
+      "scenario": "balanced",
+      "seed": 1295
+    },
+    {
+      "episode": 297,
+      "scenario": "ew_heavy",
+      "seed": 1296
+    },
+    {
+      "episode": 298,
+      "scenario": "ns_heavy",
+      "seed": 1297
+    },
+    {
+      "episode": 299,
+      "scenario": "ew_heavy",
+      "seed": 1298
+    },
+    {
+      "episode": 300,
+      "scenario": "balanced",
+      "seed": 1299
+    },
+    {
+      "episode": 301,
+      "scenario": "ns_heavy",
+      "seed": 1300
+    },
+    {
+      "episode": 302,
+      "scenario": "balanced",
+      "seed": 1301
+    },
+    {
+      "episode": 303,
+      "scenario": "ew_heavy",
+      "seed": 1302
+    },
+    {
+      "episode": 304,
+      "scenario": "ns_heavy",
+      "seed": 1303
+    },
+    {
+      "episode": 305,
+      "scenario": "ew_heavy",
+      "seed": 1304
+    },
+    {
+      "episode": 306,
+      "scenario": "balanced",
+      "seed": 1305
+    },
+    {
+      "episode": 307,
+      "scenario": "ew_heavy",
+      "seed": 1306
+    },
+    {
+      "episode": 308,
+      "scenario": "ns_heavy",
+      "seed": 1307
+    },
+    {
+      "episode": 309,
+      "scenario": "balanced",
+      "seed": 1308
+    },
+    {
+      "episode": 310,
+      "scenario": "ns_heavy",
+      "seed": 1309
+    },
+    {
+      "episode": 311,
+      "scenario": "ew_heavy",
+      "seed": 1310
+    },
+    {
+      "episode": 312,
+      "scenario": "balanced",
+      "seed": 1311
+    },
+    {
+      "episode": 313,
+      "scenario": "balanced",
+      "seed": 1312
+    },
+    {
+      "episode": 314,
+      "scenario": "ew_heavy",
+      "seed": 1313
+    },
+    {
+      "episode": 315,
+      "scenario": "ns_heavy",
+      "seed": 1314
+    },
+    {
+      "episode": 316,
+      "scenario": "ns_heavy",
+      "seed": 1315
+    },
+    {
+      "episode": 317,
+      "scenario": "ew_heavy",
+      "seed": 1316
+    },
+    {
+      "episode": 318,
+      "scenario": "balanced",
+      "seed": 1317
+    },
+    {
+      "episode": 319,
+      "scenario": "balanced",
+      "seed": 1318
+    },
+    {
+      "episode": 320,
+      "scenario": "ns_heavy",
+      "seed": 1319
+    },
+    {
+      "episode": 321,
+      "scenario": "ew_heavy",
+      "seed": 1320
+    },
+    {
+      "episode": 322,
+      "scenario": "ew_heavy",
+      "seed": 1321
+    },
+    {
+      "episode": 323,
+      "scenario": "ns_heavy",
+      "seed": 1322
+    },
+    {
+      "episode": 324,
+      "scenario": "balanced",
+      "seed": 1323
+    },
+    {
+      "episode": 325,
+      "scenario": "ew_heavy",
+      "seed": 1324
+    },
+    {
+      "episode": 326,
+      "scenario": "balanced",
+      "seed": 1325
+    },
+    {
+      "episode": 327,
+      "scenario": "ns_heavy",
+      "seed": 1326
+    },
+    {
+      "episode": 328,
+      "scenario": "ns_heavy",
+      "seed": 1327
+    },
+    {
+      "episode": 329,
+      "scenario": "ew_heavy",
+      "seed": 1328
+    },
+    {
+      "episode": 330,
+      "scenario": "balanced",
+      "seed": 1329
+    },
+    {
+      "episode": 331,
+      "scenario": "balanced",
+      "seed": 1330
+    },
+    {
+      "episode": 332,
+      "scenario": "ns_heavy",
+      "seed": 1331
+    },
+    {
+      "episode": 333,
+      "scenario": "ew_heavy",
+      "seed": 1332
+    },
+    {
+      "episode": 334,
+      "scenario": "balanced",
+      "seed": 1333
+    },
+    {
+      "episode": 335,
+      "scenario": "ew_heavy",
+      "seed": 1334
+    },
+    {
+      "episode": 336,
+      "scenario": "ns_heavy",
+      "seed": 1335
+    },
+    {
+      "episode": 337,
+      "scenario": "balanced",
+      "seed": 1336
+    },
+    {
+      "episode": 338,
+      "scenario": "ew_heavy",
+      "seed": 1337
+    },
+    {
+      "episode": 339,
+      "scenario": "ns_heavy",
+      "seed": 1338
+    },
+    {
+      "episode": 340,
+      "scenario": "ns_heavy",
+      "seed": 1339
+    },
+    {
+      "episode": 341,
+      "scenario": "balanced",
+      "seed": 1340
+    },
+    {
+      "episode": 342,
+      "scenario": "ew_heavy",
+      "seed": 1341
+    },
+    {
+      "episode": 343,
+      "scenario": "ns_heavy",
+      "seed": 1342
+    },
+    {
+      "episode": 344,
+      "scenario": "balanced",
+      "seed": 1343
+    },
+    {
+      "episode": 345,
+      "scenario": "ew_heavy",
+      "seed": 1344
+    },
+    {
+      "episode": 346,
+      "scenario": "ew_heavy",
+      "seed": 1345
+    },
+    {
+      "episode": 347,
+      "scenario": "ns_heavy",
+      "seed": 1346
+    },
+    {
+      "episode": 348,
+      "scenario": "balanced",
+      "seed": 1347
+    },
+    {
+      "episode": 349,
+      "scenario": "balanced",
+      "seed": 1348
+    },
+    {
+      "episode": 350,
+      "scenario": "ns_heavy",
+      "seed": 1349
+    },
+    {
+      "episode": 351,
+      "scenario": "ew_heavy",
+      "seed": 1350
+    },
+    {
+      "episode": 352,
+      "scenario": "ns_heavy",
+      "seed": 1351
+    },
+    {
+      "episode": 353,
+      "scenario": "ew_heavy",
+      "seed": 1352
+    },
+    {
+      "episode": 354,
+      "scenario": "balanced",
+      "seed": 1353
+    },
+    {
+      "episode": 355,
+      "scenario": "ns_heavy",
+      "seed": 1354
+    },
+    {
+      "episode": 356,
+      "scenario": "ew_heavy",
+      "seed": 1355
+    },
+    {
+      "episode": 357,
+      "scenario": "balanced",
+      "seed": 1356
+    },
+    {
+      "episode": 358,
+      "scenario": "balanced",
+      "seed": 1357
+    },
+    {
+      "episode": 359,
+      "scenario": "ns_heavy",
+      "seed": 1358
+    },
+    {
+      "episode": 360,
+      "scenario": "ew_heavy",
+      "seed": 1359
+    },
+    {
+      "episode": 361,
+      "scenario": "ew_heavy",
+      "seed": 1360
+    },
+    {
+      "episode": 362,
+      "scenario": "ns_heavy",
+      "seed": 1361
+    },
+    {
+      "episode": 363,
+      "scenario": "balanced",
+      "seed": 1362
+    },
+    {
+      "episode": 364,
+      "scenario": "ew_heavy",
+      "seed": 1363
+    },
+    {
+      "episode": 365,
+      "scenario": "ns_heavy",
+      "seed": 1364
+    },
+    {
+      "episode": 366,
+      "scenario": "balanced",
+      "seed": 1365
+    },
+    {
+      "episode": 367,
+      "scenario": "ew_heavy",
+      "seed": 1366
+    },
+    {
+      "episode": 368,
+      "scenario": "balanced",
+      "seed": 1367
+    },
+    {
+      "episode": 369,
+      "scenario": "ns_heavy",
+      "seed": 1368
+    },
+    {
+      "episode": 370,
+      "scenario": "ew_heavy",
+      "seed": 1369
+    },
+    {
+      "episode": 371,
+      "scenario": "ns_heavy",
+      "seed": 1370
+    },
+    {
+      "episode": 372,
+      "scenario": "balanced",
+      "seed": 1371
+    },
+    {
+      "episode": 373,
+      "scenario": "ns_heavy",
+      "seed": 1372
+    },
+    {
+      "episode": 374,
+      "scenario": "balanced",
+      "seed": 1373
+    },
+    {
+      "episode": 375,
+      "scenario": "ew_heavy",
+      "seed": 1374
+    },
+    {
+      "episode": 376,
+      "scenario": "ns_heavy",
+      "seed": 1375
+    },
+    {
+      "episode": 377,
+      "scenario": "ew_heavy",
+      "seed": 1376
+    },
+    {
+      "episode": 378,
+      "scenario": "balanced",
+      "seed": 1377
+    },
+    {
+      "episode": 379,
+      "scenario": "ns_heavy",
+      "seed": 1378
+    },
+    {
+      "episode": 380,
+      "scenario": "ew_heavy",
+      "seed": 1379
+    },
+    {
+      "episode": 381,
+      "scenario": "balanced",
+      "seed": 1380
+    },
+    {
+      "episode": 382,
+      "scenario": "ew_heavy",
+      "seed": 1381
+    },
+    {
+      "episode": 383,
+      "scenario": "ns_heavy",
+      "seed": 1382
+    },
+    {
+      "episode": 384,
+      "scenario": "balanced",
+      "seed": 1383
+    },
+    {
+      "episode": 385,
+      "scenario": "balanced",
+      "seed": 1384
+    },
+    {
+      "episode": 386,
+      "scenario": "ew_heavy",
+      "seed": 1385
+    },
+    {
+      "episode": 387,
+      "scenario": "ns_heavy",
+      "seed": 1386
+    },
+    {
+      "episode": 388,
+      "scenario": "ew_heavy",
+      "seed": 1387
+    },
+    {
+      "episode": 389,
+      "scenario": "ns_heavy",
+      "seed": 1388
+    },
+    {
+      "episode": 390,
+      "scenario": "balanced",
+      "seed": 1389
+    },
+    {
+      "episode": 391,
+      "scenario": "ns_heavy",
+      "seed": 1390
+    },
+    {
+      "episode": 392,
+      "scenario": "ew_heavy",
+      "seed": 1391
+    },
+    {
+      "episode": 393,
+      "scenario": "balanced",
+      "seed": 1392
+    },
+    {
+      "episode": 394,
+      "scenario": "ew_heavy",
+      "seed": 1393
+    },
+    {
+      "episode": 395,
+      "scenario": "balanced",
+      "seed": 1394
+    },
+    {
+      "episode": 396,
+      "scenario": "ns_heavy",
+      "seed": 1395
+    },
+    {
+      "episode": 397,
+      "scenario": "balanced",
+      "seed": 1396
+    },
+    {
+      "episode": 398,
+      "scenario": "ew_heavy",
+      "seed": 1397
+    },
+    {
+      "episode": 399,
+      "scenario": "ns_heavy",
+      "seed": 1398
+    },
+    {
+      "episode": 400,
+      "scenario": "balanced",
+      "seed": 1399
+    }
+  ],
+  "inputs": {
+    "network": {
+      "path": "E:\\WebFullStack\\CSC 754\\CSC-754-Project\\models\\networks\\intersection_fixed_trafficLight.net.xml",
+      "sha256": "6f2ea3d8328cf9619630b19cef470a0239fa943c83e1098939beeb34fd40ca95"
+    },
+    "training_demands": {
+      "balanced": {
+        "path": "E:\\WebFullStack\\CSC 754\\CSC-754-Project\\models\\routes\\balanced.rou.xml",
+        "sha256": "7a89c5165bb249773cfb54cf9dda454b4f7e04efd6b2cc36eec774a38c5b7540"
+      },
+      "ns_heavy": {
+        "path": "E:\\WebFullStack\\CSC 754\\CSC-754-Project\\models\\routes\\ns_heavy.rou.xml",
+        "sha256": "e0d56ad0f82c3e21e0c240c84a0f8fd893c1b5888f0517b4980af557087b8dac"
+      },
+      "ew_heavy": {
+        "path": "E:\\WebFullStack\\CSC 754\\CSC-754-Project\\models\\routes\\ew_heavy.rou.xml",
+        "sha256": "c7806af91e548ee6bd819310eafdb8df15333d1335eac927ab409e76c977c3a3"
+      }
+    }
+  },
+  "gui": false,
+  "episode_seconds": 3600,
+  "cycle_seconds": 100,
+  "simulation_step_seconds": 1,
+  "learning_rate": 0.1,
+  "discount_factor": 0.95,
+  "epsilon_start": 1.0,
+  "continuation_epsilon_start": 0.13397967485796175,
+  "epsilon_min": 0.05,
+  "epsilon_decay": 0.99,
+  "queue_thresholds": [
+    1.5,
+    2.2
+  ],
+  "timing_plans": {
+    "0": [
+      10,
+      30,
+      10,
+      30
+    ],
+    "1": [
+      10,
+      40,
+      10,
+      20
+    ],
+    "2": [
+      10,
+      20,
+      10,
+      40
+    ]
+  },
+  "traffic_light_id": "J1",
+  "initial_state": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "initial_conditions": "empty network; phase 0; time 0",
+  "q_table_shape": [
+    81,
+    3
+  ],
+  "q_table_path": "E:\\WebFullStack\\CSC 754\\CSC-754-Project\\Q-tables\\q_table_400_episodes.npy",
+  "python_version": "3.14.1 (tags/v3.14.1:57e0d17, Dec  2 2025, 14:05:07) [MSC v.1944 64 bit (AMD64)]",
+  "numpy_version": "2.5.5",
+  "sumo_version": "Eclipse SUMO sumo 1.28.0\n Build features: Windows-10.0.17763 AMD64 MSVC 19.51.36256.0 Release FMI Proj GUI FMT Intl SWIG Parquet Eigen\n Copyright (C) 2001-2026 German Aerospace Center (DLR) and others; https://sumo.dlr.de\n\nEclipse SUMO sumo 1.28.0 is part of SUMO.\nThis program and the accompanying materials\nare made available under the terms of the Eclipse Public License v2.0\nwhich accompanies this distribution, and is available at\nhttp://www.eclipse.org/legal/epl-v20.html\nThis program may also be made available under the following Secondary\nLicenses when the conditions for such availability set forth in the Eclipse\nPublic License 2.0 are satisfied: GNU General Public License, version 2\nor later which is available at\nhttps://www.gnu.org/licenses/old-licenses/gpl-2.0-standalone.html\nSPDX-License-Identifier: EPL-2.0 OR GPL-2.0-or-later",
+  "metrics": {
+    "episode_reward": "sum of negative mean total stopped incoming vehicles per cycle",
+    "average_queue": "incoming queue vehicle-seconds divided by elapsed episode seconds",
+    "completed_trips": "sum of SUMO arrived vehicles during the episode",
+    "epsilon": "exploration probability used during this episode, before decay",
+    "unfinished_demand": "numbered flow demand minus completed trips at episode end",
+    "not_departed": "numbered flow demand minus departed vehicles; includes pending insertion"
+  },
+  "evaluation_separation": "Training inputs only. Deterministic arrivals require separate held-out demand variants; new seeds alone are insufficient.",
+  "checkpoint_note": "Q-values, epsilon and exploration RNG are checkpointed. Legacy 200-episode checkpoints lack RNG state; that continuation is explicitly reseeded, not an exact uninterrupted replay.",
+  "parent_checkpoint": {
+    "table": {
+      "path": "E:\\WebFullStack\\CSC 754\\CSC-754-Project\\Q-tables\\q_table_200_episodes.npy",
+      "sha256": "133f7ba45103d19f094ee4da9dd1e5ff016404b3d25ff7ce45b4189cc20c5898"
+    },
+    "settings": {
+      "path": "E:\\WebFullStack\\CSC 754\\CSC-754-Project\\results\\training_200_settings.json",
+      "sha256": "15ca0d0f2980054f8ded759ed901b465d4926bc2f6a23083c51acdd93aada763"
+    },
+    "csv": {
+      "path": "E:\\WebFullStack\\CSC 754\\CSC-754-Project\\results\\training.csv",
+      "sha256": "e4ca53326e0550cf521371aa735d33e99b5a7a29634f67d591da1b65e020ff36"
+    },
+    "episodes_completed": 200
+  },
+  "q_table": {
+    "path": "E:\\WebFullStack\\CSC 754\\CSC-754-Project\\Q-tables\\q_table_400_episodes.npy",
+    "sha256": "890d2aec58d616b8c0db1fa94e5fd64ef2c9141d392026c39b504c91b8006d06"
+  },
+  "agent_rng_state": {
+    "bit_generator": "PCG64",
+    "state": {
+      "state": 97879015451529348010086682645897001615,
+      "inc": 25065611243303971628957076795638243391
+    },
+    "has_uint32": 1,
+    "uinteger": 65019517
+  },
+  "epsilon_after_last_episode": 0.05,
+  "finished_at_utc": "2026-11-30T01:15:57.626756+00:00"
+}
