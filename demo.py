@@ -1,67 +1,90 @@
-from __future__ import annotations
+"""Demonstrate five TraCI operations using the balanced traffic scenario."""
 
-import random  # randomly choose routes for vehicles.
-import traci  # allows Python to control a running SUMO simulation
-import sumolib  # read network files and locate the SUMO executable
-from config import NET_FILE
+import sumolib
+import traci
 
-SIM_TIME: int = 999999  # the maximum number of iterations for the simulation
+from config import EPISODE_SECONDS, PROJECT_DIR, TRAFFIC_LIGHT_ID
 
-# Read network and find valid routes
-net: sumolib.net.Net = sumolib.net.readNet(
-    str(NET_FILE)
-)  # a network object containing information about roads, junctions, and connections
-junction: sumolib.net.node.Node = net.getNode("J1")
-routes: list[list[str]] = []
+APPROACH_LANES = {
+    "north": ("E2_0", "E2_1", "E2_2", "E2_3"),
+    "south": ("-E3_0", "-E3_1", "-E3_2", "-E3_3"),
+    "east": ("-E1_0", "-E1_1", "-E1_2"),
+    "west": ("E0_0", "E0_1", "E0_2"),
+}
 
-for edge in junction.getIncoming():
-    for next_edge in edge.getOutgoing():
 
-        # No U-turns
-        if edge.getFromNode() == next_edge.getToNode():
-            continue
+def start(gui=True):
+    """Launch balanced.sumocfg and connect Python to SUMO."""
+    traci.start(
+        [
+            sumolib.checkBinary("sumo-gui" if gui else "sumo"),
+            "-c",
+            str(PROJECT_DIR / "simulations" / "balanced.sumocfg"),
+            "--start",
+            "--no-step-log",
+            "true",
+            *(["--delay", "100", "--quit-on-end", "true"] if gui else []),
+        ]
+    )
 
-        routes.append(
-            [edge.getID(), next_edge.getID()]
-        )  # append([incoming road id, outgoing road id])
 
-print(routes)
+def control(signal_state):
+    """Apply a signal state; Python controls when the next phase begins."""
+    traci.trafficlight.setRedYellowGreenState(TRAFFIC_LIGHT_ID, signal_state)
 
-# Start SUMO-GUI
-traci.start(
-    [sumolib.checkBinary("sumo-gui"), "-n", str(NET_FILE), "--start", "--delay", "100"]
-)
 
-try:
-    # Register routes
-    for i, route in enumerate(routes):
-        traci.route.add(f"route{i}", route)
+def advance():
+    """Advance one simulated second, as configured in balanced.sumocfg."""
+    traci.simulationStep()
 
-    # Run simulation
-    for t in range(SIM_TIME):
 
-        # Generate one vehicle every 3 seconds
-        if t % 3 == 0:
-            route_id: str = (
-                f"route{random.randrange(len(routes))}"  # generate a random route id
+def observe():
+    """Read stopped-vehicle counts for the four incoming approaches."""
+    return {
+        direction: sum(traci.lane.getLastStepHaltingNumber(lane) for lane in lanes)
+        for direction, lanes in APPROACH_LANES.items()
+    }
+
+
+def evaluate():
+    """Count trips completed during the latest simulation step."""
+    return traci.simulation.getArrivedNumber()
+
+
+def main(gui=True):
+    start(gui=gui)
+    try:
+        # Replay the balanced program, including every yellow and all-red phase.
+        phases = traci.trafficlight.getAllProgramLogics(TRAFFIC_LIGHT_ID)[0].phases
+        completed_trips = 0
+        total_queue = 0
+        elapsed = 0
+
+        while elapsed < EPISODE_SECONDS:
+            for phase in phases:
+                control(phase.state)
+                for _ in range(int(phase.duration)):
+                    if elapsed >= EPISODE_SECONDS:
+                        break
+                    advance()
+                    queues = observe()
+                    completed_trips += evaluate()
+                    total_queue += sum(queues.values())
+                    elapsed += 1
+                if elapsed >= EPISODE_SECONDS:
+                    break
+
+            print(
+                f"Time: {elapsed}s | Queues: {queues} | "
+                f"Vehicles: {traci.vehicle.getIDCount()} | "
+                f"Completed trips: {completed_trips}"
             )
 
-            traci.vehicle.add(
-                f"car{t}",  # unique car id
-                route_id,  # the route to instantiate the car
-                departLane="random",  # randomly choose a departure lane
-            )
+        print(f"Average total incoming queue: {total_queue / elapsed:.2f} vehicles")
+        print(f"Completed trips in {elapsed}s: {completed_trips}")
+    finally:
+        traci.close()
 
-        traci.simulationStep()
 
-        # Display traffic light phase
-        phase: int = traci.trafficlight.getPhase("J1")
-
-        print(
-            f"Time: {t + 1}s | "
-            f"Phase: {phase} | "
-            f"Vehicles: {traci.vehicle.getIDCount()}"
-        )
-
-finally:
-    traci.close()
+if __name__ == "__main__":
+    main()
