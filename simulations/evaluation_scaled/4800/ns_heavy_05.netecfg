@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<neteditConfiguration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/neteditConfiguration.xsd">
+    <input>
+        <route-files value="ns_heavy_05.rou.xml" />
+        <sumo-net-file value="../../../models/networks/intersection_fixed_trafficLight.net.xml" />
+    </input>
+    <processing>
+        <offset.disable-normalization value="true" />
+    </processing>
+    <junctions>
+        <no-turnarounds value="true" />
+    </junctions>
+</neteditConfiguration>

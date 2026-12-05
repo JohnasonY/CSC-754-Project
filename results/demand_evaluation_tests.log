@@ -1,0 +1,78 @@
+Wrote 45 case/checkpoint rows to C:\Users\jiaxi\AppData\Local\Packages\OpenAI.Codex_2p2nqsd0c76g0\AC\#!sandbox.{eaf655c7-c109-4367-aa46-eef01bd07ec2}\Temp\tmpzvgq64ll\comparison\paired.csv
+[
+  {
+    "traffic_demand_vehicles_per_hour": 1200,
+    "cases_per_controller": 15,
+    "baseline_average_queue": 7.0,
+    "q_learning_400_average_queue": 7.0,
+    "baseline_average_waiting_time": 14.0,
+    "q_learning_400_average_waiting_time": 14.0,
+    "baseline_longest_waiting_time": 64.0,
+    "q_learning_400_longest_waiting_time": 64.0,
+    "baseline_completed_trips": 107.0,
+    "q_learning_400_completed_trips": 107.0
+  },
+  {
+    "traffic_demand_vehicles_per_hour": 2400,
+    "cases_per_controller": 15,
+    "baseline_average_queue": 7.0,
+    "q_learning_400_average_queue": 7.0,
+    "baseline_average_waiting_time": 14.0,
+    "q_learning_400_average_waiting_time": 14.0,
+    "baseline_longest_waiting_time": 64.0,
+    "q_learning_400_longest_waiting_time": 64.0,
+    "baseline_completed_trips": 107.0,
+    "q_learning_400_completed_trips": 107.0
+  },
+  {
+    "traffic_demand_vehicles_per_hour": 4800,
+    "cases_per_controller": 15,
+    "baseline_average_queue": 7.0,
+    "q_learning_400_average_queue": 7.0,
+    "baseline_average_waiting_time": 14.0,
+    "q_learning_400_average_waiting_time": 14.0,
+    "baseline_longest_waiting_time": 64.0,
+    "q_learning_400_longest_waiting_time": 64.0,
+    "baseline_completed_trips": 107.0,
+    "q_learning_400_completed_trips": 107.0
+  }
+]
+Pair 1/15 validation_balanced_01 seed=2000 queue: 2.000 -> 1.000; completed: 1180 -> 1180
+Pair 2/15 validation_balanced_02 seed=2001 queue: 2.000 -> 1.000; completed: 1180 -> 1180
+Pair 3/15 validation_balanced_03 seed=2002 queue: 2.000 -> 1.000; completed: 1180 -> 1180
+Pair 4/15 validation_balanced_04 seed=2003 queue: 2.000 -> 1.000; completed: 1180 -> 1180
+Pair 5/15 validation_balanced_05 seed=2004 queue: 2.000 -> 1.000; completed: 1180 -> 1180
+Pair 6/15 validation_ns_heavy_01 seed=2005 queue: 2.000 -> 1.000; completed: 1180 -> 1180
+Pair 7/15 validation_ns_heavy_02 seed=2006 queue: 2.000 -> 1.000; completed: 1180 -> 1180
+Pair 8/15 validation_ns_heavy_03 seed=2007 queue: 2.000 -> 1.000; completed: 1180 -> 1180
+Pair 9/15 validation_ns_heavy_04 seed=2008 queue: 2.000 -> 1.000; completed: 1180 -> 1180
+Pair 10/15 validation_ns_heavy_05 seed=2009 queue: 2.000 -> 1.000; completed: 1180 -> 1180
+Pair 11/15 validation_ew_heavy_01 seed=2010 queue: 2.000 -> 1.000; completed: 1180 -> 1180
+Pair 12/15 validation_ew_heavy_02 seed=2011 queue: 2.000 -> 1.000; completed: 1180 -> 1180
+Pair 13/15 validation_ew_heavy_03 seed=2012 queue: 2.000 -> 1.000; completed: 1180 -> 1180
+Pair 14/15 validation_ew_heavy_04 seed=2013 queue: 2.000 -> 1.000; completed: 1180 -> 1180
+Pair 15/15 validation_ew_heavy_05 seed=2014 queue: 2.000 -> 1.000; completed: 1180 -> 1180
+Episode 1/3 ns_heavy seed=1000 reward=-4.00 queue=2.000 epsilon=1.0000 trips=6
+Episode 2/3 balanced seed=1001 reward=-4.00 queue=2.000 epsilon=0.9900 trips=6
+Episode 3/3 ew_heavy seed=1002 reward=-4.00 queue=2.000 epsilon=0.9801 trips=6
+Episode 1/3 ns_heavy seed=1000 reward=-4.00 queue=2.000 epsilon=1.0000 trips=6
+Episode 1/2 ns_heavy seed=1000 reward=-4.00 queue=2.000 epsilon=1.0000 trips=6
+Episode 2/2 balanced seed=1001 reward=-4.00 queue=2.000 epsilon=0.9900 trips=6
+Episode 3/3 ew_heavy seed=1002 reward=-4.00 queue=2.000 epsilon=0.9801 trips=6
+Episode 1/2 ns_heavy seed=1000 reward=-4.00 queue=2.000 epsilon=1.0000 trips=6
+Episode 2/2 balanced seed=1001 reward=-4.00 queue=2.000 epsilon=0.9900 trips=6
+Episode 3/5 ew_heavy seed=1002 reward=-4.00 queue=2.000 epsilon=0.9801 trips=6
+Episode 4/5 ew_heavy seed=1003 reward=-4.00 queue=2.000 epsilon=0.9703 trips=6
+Episode 5/5 ns_heavy seed=1004 reward=-4.00 queue=2.000 epsilon=0.9606 trips=6
+Episode 1/5 ns_heavy seed=1000 reward=-4.00 queue=2.000 epsilon=1.0000 trips=6
+Episode 2/5 balanced seed=1001 reward=-4.00 queue=2.000 epsilon=0.9900 trips=6
+Episode 3/5 ew_heavy seed=1002 reward=-4.00 queue=2.000 epsilon=0.9801 trips=6
+Episode 4/5 ew_heavy seed=1003 reward=-4.00 queue=2.000 epsilon=0.9703 trips=6
+Episode 5/5 ns_heavy seed=1004 reward=-4.00 queue=2.000 epsilon=0.9606 trips=6
+Episode 1/2 ns_heavy seed=1000 reward=-4.00 queue=2.000 epsilon=1.0000 trips=6
+Episode 2/2 balanced seed=1001 reward=-4.00 queue=2.000 epsilon=0.9900 trips=6
+............................
+----------------------------------------------------------------------
+Ran 28 tests in 2.124s
+
+OK

@@ -13,16 +13,17 @@ import numpy as np
 
 from agents.q_learning import QLearningAgent
 import config
-from evaluate import digest, evaluate, load_cases, pair_results, run_controller
+from evaluate import WAIT_FIELDS, digest, evaluate, load_cases, pair_results, run_controller, waiting_metrics
 
 
 class FakeEnvironment:
     resets = []
     closed_count = 0
 
-    def reset(self, route_file, seed, gui=False):
+    def reset(self, route_file, seed, gui=False, tripinfo_output=None):
         self.__class__.resets.append((str(route_file), seed, gui))
         self.steps = 0
+        self.tripinfo_output = tripinfo_output
         return (0, 0, 0, 0)
 
     def step(self, action):
@@ -35,7 +36,12 @@ class FakeEnvironment:
         }
 
     def close(self):
-        self.__class__.closed_count += 1
+        if self.tripinfo_output is not None:
+            Path(self.tripinfo_output).write_text('<tripinfos>' + ''.join(
+                f'<tripinfo id="flow_N_straight.{i}" depart="0" waitingTime="{i % 3}" />'
+                for i in range(1190)) + '</tripinfos>')
+            self.tripinfo_output = None
+            self.__class__.closed_count += 1
 
 
 class EvaluationTests(unittest.TestCase):
@@ -122,14 +128,33 @@ class EvaluationTests(unittest.TestCase):
 
     def test_percentage_and_zero_baseline(self):
         case = {'id': 'test', 'split': 'validation', 'scenario': 'balanced', 'seed': 2000}
-        baseline = {'average_queue': 10, 'completed_trips': 100, 'unfinished_demand': 20}
-        trained = {'average_queue': 8, 'completed_trips': 105, 'unfinished_demand': 15}
+        baseline = {'average_queue': 10, 'completed_trips': 100, 'unfinished_demand': 20,
+                    **dict.fromkeys(WAIT_FIELDS, 0)}
+        trained = {'average_queue': 8, 'completed_trips': 105, 'unfinished_demand': 15,
+                   **dict.fromkeys(WAIT_FIELDS, 0)}
         row = pair_results(case, baseline, trained)
         self.assertEqual(row['queue_reduction_percent'], 20)
         self.assertEqual(row['queue_difference_trained_minus_baseline'], -2)
         self.assertEqual(row['completed_trips_difference'], 5)
         baseline['average_queue'] = 0
         self.assertIsNone(pair_results(case, baseline, trained)['queue_reduction_percent'])
+
+    def test_waiting_time_includes_unfinished_and_zero_wait_vehicles(self):
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / 'trips.xml'
+            path.write_text('''<tripinfos>
+                <tripinfo id="flow_N_straight.0" depart="0" arrival="20" waitingTime="0"/>
+                <tripinfo id="flow_N_straight.1" depart="1" arrival="-1" waitingTime="30"/>
+                <tripinfo id="flow_S_left.0" depart="2" arrival="30" waitingTime="6"/>
+                </tripinfos>''')
+            values = waiting_metrics(path, config.ROUTES_DIR / 'validation/balanced_01.rou.xml', 3)
+            self.assertEqual(values['average_waiting_time'], 12)
+            self.assertEqual(values['average_waiting_time_north'], 15)
+            self.assertEqual(values['average_waiting_time_south'], 6)
+            self.assertIsNone(values['average_waiting_time_east'])
+            self.assertEqual(values['longest_waiting_time'], 30)
+            with self.assertRaisesRegex(ValueError, 'every departed vehicle'):
+                waiting_metrics(path, config.ROUTES_DIR / 'validation/balanced_01.rou.xml', 4)
 
 
 if __name__ == '__main__':

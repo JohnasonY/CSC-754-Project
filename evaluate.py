@@ -8,6 +8,7 @@ import json
 from pathlib import Path
 from statistics import mean, stdev
 import subprocess
+import tempfile
 import xml.etree.ElementTree as ET
 
 import numpy as np
@@ -17,18 +18,24 @@ from agents.q_learning import QLearningAgent
 import config
 from environment.environment import SUMOEnvironment
 
+WAIT_FIELDS = ('average_waiting_time', 'average_waiting_time_north',
+               'average_waiting_time_south', 'average_waiting_time_east',
+               'average_waiting_time_west', 'longest_waiting_time')
+
 RUN_FIELDS = (
     'case_id', 'split', 'scenario', 'seed', 'controller', 'route_file',
     'average_queue', 'episode_reward', 'completed_trips', 'departed',
     'vehicles_in_network', 'pending_vehicles', 'not_departed', 'unfinished_demand',
     'expected_vehicles', 'elapsed_seconds', 'decisions',
     'action_0_count', 'action_1_count', 'action_2_count',
+    *WAIT_FIELDS,
 )
 PAIR_FIELDS = (
     'case_id', 'split', 'scenario', 'seed', 'baseline_average_queue',
     'trained_average_queue', 'queue_difference_trained_minus_baseline',
     'queue_reduction_percent', 'baseline_completed_trips', 'trained_completed_trips',
     'completed_trips_difference', 'baseline_unfinished_demand', 'trained_unfinished_demand',
+    *(f'{controller}_{field}' for controller in ('baseline', 'trained') for field in WAIT_FIELDS),
 )
 
 
@@ -122,13 +129,48 @@ def load_cases(manifest_path, split, training_settings_path):
     return selected, manifest, training
 
 
+def waiting_metrics(tripinfo_path, route_path, expected_departed):
+    """Cumulative stopped time per departed vehicle, including unfinished trips.
+
+    SUMO waitingTime excludes scheduled stops and insertion delay. Vehicles that
+    never departed are excluded; zero-wait departed vehicles are included.
+    """
+    directions = {'N': 'north', 'S': 'south', 'E': 'east', 'W': 'west'}
+    flows = {f.get('id'): directions[f.get('route').split('_')[0]]
+             for f in ET.parse(route_path).getroot().findall('flow')}
+    groups = {direction: [] for direction in directions.values()}
+    seen = set()
+    for trip in ET.parse(tripinfo_path).getroot().findall('tripinfo'):
+        if float(trip.get('depart')) < 0:
+            continue
+        vehicle_id = trip.get('id')
+        flow = vehicle_id.rsplit('.', 1)[0]
+        wait = float(trip.get('waitingTime'))
+        if vehicle_id in seen or flow not in flows or not np.isfinite(wait) or wait < 0:
+            raise ValueError('Invalid or duplicate trip waiting-time record.')
+        seen.add(vehicle_id)
+        groups[flows[flow]].append(wait)
+    values = [value for group in groups.values() for value in group]
+    if len(values) != expected_departed:
+        raise ValueError('Tripinfo must include every departed vehicle, including unfinished trips.')
+    return {
+        'average_waiting_time': mean(values) if values else None,
+        'longest_waiting_time': max(values) if values else None,
+        **{f'average_waiting_time_{direction}': mean(group) if group else None
+           for direction, group in groups.items()},
+    }
+
+
 def run_controller(case, controller, agent):
     """Run a fresh empty SUMO episode; never update the agent."""
     env = SUMOEnvironment()
     actions = [0, 0, 0]
     reward_sum = 0.0
+    temporary = tempfile.TemporaryDirectory()
+    tripinfo_path = Path(temporary.name) / 'tripinfo.xml'
+    route_path = config.PROJECT_DIR / case['route_file']
     try:
-        state = env.reset(config.PROJECT_DIR / case['route_file'], case['seed'], gui=False)
+        state = env.reset(route_path, case['seed'], gui=False, tripinfo_output=tripinfo_path)
         done = False
         while not done:
             action = 0 if controller == 'baseline' else agent.select_action(state, training=False)
@@ -140,6 +182,9 @@ def run_controller(case, controller, agent):
         expected = case['expected_vehicles']
         if not 0 <= info['total_arrived'] <= info['total_departed'] <= expected:
             raise RuntimeError('Invalid demand accounting in the simulation.')
+        # SUMO flushes unfinished trip records when the connection closes.
+        env.close()
+        waits = waiting_metrics(tripinfo_path, route_path, info['total_departed'])
         return {
             'case_id': case['id'], 'split': case['split'], 'scenario': case['scenario'],
             'seed': case['seed'], 'controller': controller, 'route_file': case['route_file'],
@@ -150,9 +195,11 @@ def run_controller(case, controller, agent):
             'unfinished_demand': expected - info['total_arrived'], 'expected_vehicles': expected,
             'elapsed_seconds': info['elapsed_seconds'], 'decisions': info['decisions'],
             **{f'action_{i}_count': count for i, count in enumerate(actions)},
+            **waits,
         }
     finally:
         env.close()
+        temporary.cleanup()
 
 
 def pair_results(case, baseline, trained):
@@ -168,6 +215,9 @@ def pair_results(case, baseline, trained):
         'completed_trips_difference': trained['completed_trips'] - baseline['completed_trips'],
         'baseline_unfinished_demand': baseline['unfinished_demand'],
         'trained_unfinished_demand': trained['unfinished_demand'],
+        **{f'{controller}_{field}': row[field]
+           for controller, row in (('baseline', baseline), ('trained', trained))
+           for field in WAIT_FIELDS},
     }
 
 
@@ -233,6 +283,9 @@ def evaluate(split='validation', manifest_path=config.EVALUATION_CASES_FILE,
         'baseline_policy': 'always action 0', 'trained_policy': 'argmax Q; lowest-index tie rule',
         'metric_definitions': {
             'average_queue': 'Incoming stopped-vehicle seconds divided by full elapsed episode seconds; same environment as training.',
+            'average_waiting_time': 'Mean SUMO tripinfo waitingTime in seconds over all departed vehicles, including unfinished trips and zero-wait vehicles; excludes insertion delay and scheduled stops.',
+            'average_waiting_time_by_direction': 'Same per-vehicle waiting-time mean, grouped by original incoming approach N/S/E/W; not current vehicle location.',
+            'longest_waiting_time': 'Maximum cumulative SUMO tripinfo waitingTime for any departed vehicle through the episode cutoff, including unfinished trips; seconds.',
             'completed_trips': 'SUMO arrivals during the fixed episode.',
             'not_departed': 'Expected demand minus SUMO departures; includes pending insertion vehicles.',
             'unfinished_demand': 'Expected demand minus completed trips; includes not-departed and unfinished departed demand.',

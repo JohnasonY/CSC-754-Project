@@ -1,0 +1,127 @@
+{
+  "design": "Existing blank Simple Light deck, Arial, white background, navy headings, teal emphasis; native editable shapes, tables, diagrams and bars.",
+  "mediaMapping": "Source material image 2 kept on cover; source image 1 and image 3 kept as early and detailed network views on slide 3. Images 4–6 omitted because they are background excerpts or duplicate geometry.",
+  "timedSeconds": 1200,
+  "slides": [
+    [
+      "Adaptive traffic signal timing",
+      60,
+      "cover",
+      "p / p2"
+    ],
+    [
+      "My project question",
+      60,
+      "comparison",
+      "p5"
+    ],
+    [
+      "Steps 1–3: build the intersection",
+      60,
+      "source images",
+      "p6"
+    ],
+    [
+      "Steps 4–6: connect Python to SUMO",
+      60,
+      "interaction diagram",
+      "p6"
+    ],
+    [
+      "One agent learns three traffic patterns",
+      75,
+      "scenario comparison",
+      "p6"
+    ],
+    [
+      "State: give the agent a small traffic summary",
+      75,
+      "editable table",
+      "p6"
+    ],
+    [
+      "A useful fix: measure the whole cycle",
+      80,
+      "before/after explanation",
+      "p5"
+    ],
+    [
+      "Action: choose one of three timing plans",
+      70,
+      "editable table",
+      "p6"
+    ],
+    [
+      "Reward: smaller queues earn a better score",
+      65,
+      "worked example",
+      "p6"
+    ],
+    [
+      "Step 7: learn which action works better",
+      85,
+      "Q-table example",
+      "p6"
+    ],
+    [
+      "Explore first, then use what was learned",
+      65,
+      "epsilon schedule",
+      "p6"
+    ],
+    [
+      "Step 8: train, save, and continue",
+      65,
+      "training timeline",
+      "p6"
+    ],
+    [
+      "What did the agent do during training?",
+      65,
+      "action-share chart",
+      "p6"
+    ],
+    [
+      "Step 9: make the comparison fair",
+      80,
+      "paired validation diagram",
+      "p6"
+    ],
+    [
+      "The 400-episode model helps heavy traffic",
+      65,
+      "queue chart",
+      "p6"
+    ],
+    [
+      "Check completed trips as well as queues",
+      75,
+      "native table",
+      "p6"
+    ],
+    [
+      "More training did not improve validation",
+      60,
+      "checkpoint table",
+      "p6"
+    ],
+    [
+      "What I learned and what comes next",
+      35,
+      "closing",
+      "p5"
+    ],
+    [
+      "Project sources",
+      0,
+      "appendix",
+      "p4"
+    ],
+    [
+      "Q-learning update: the technical detail",
+      0,
+      "appendix",
+      "p6"
+    ]
+  ]
+}

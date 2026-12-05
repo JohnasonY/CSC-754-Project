@@ -1,0 +1,52 @@
+{
+  "checkpoint_episodes": 400,
+  "checkpoint_sha256": "890d2aec58d616b8c0db1fa94e5fd64ef2c9141d392026c39b504c91b8006d06",
+  "demands_vehicles_per_hour": [
+    1200,
+    2400,
+    4800
+  ],
+  "cases_per_demand": 15,
+  "planned_simulations": 90,
+  "learning": false,
+  "epsilon": 0,
+  "baseline": "always action 0; existing fixed-time timing plan",
+  "duration_seconds": 3600,
+  "warmup_seconds": 0,
+  "initial_network": "empty",
+  "aggregation": "Equal-case means for queue, per-vehicle waiting time and completed trips; maximum across all cases for longest waiting time.",
+  "waiting_population": "Departed vehicles, including unfinished trips through cutoff; excludes insertion delay and vehicles never inserted.",
+  "traffic": "Stationary synthetic numbered flows from reserved evaluation files, scaled 1x/2x/4x; same seeds 3000-3014 across levels and controllers.",
+  "manifests": {
+    "1200": {
+      "path": "E:\\WebFullStack\\CSC 754\\CSC-754-Project\\simulations\\evaluation_cases.json",
+      "sha256": "e233e7f7bd4f2810aba42eb190d0dae87a52f6684dca13370020beb93ee3f7fa"
+    },
+    "2400": {
+      "path": "E:\\WebFullStack\\CSC 754\\CSC-754-Project\\simulations\\evaluation_scaled\\2400\\evaluation_cases.json",
+      "sha256": "3f69e61358208f7c8022a5a3c886cc6920abedb5f813813d28811c56b418413f"
+    },
+    "4800": {
+      "path": "E:\\WebFullStack\\CSC 754\\CSC-754-Project\\simulations\\evaluation_scaled\\4800\\evaluation_cases.json",
+      "sha256": "39af4d41e92a91908042cc813effcff2d07a78d300f987446ddbf3e5efa79312"
+    }
+  },
+  "runtime_diagnostics": {
+    "log_file": "E:\\WebFullStack\\CSC 754\\CSC-754-Project\\results\\evaluation_demand_400_run.log",
+    "warnings_by_demand": {
+      "1200": {
+        "teleport_events": 0,
+        "emergency_braking_warnings": 0
+      },
+      "2400": {
+        "teleport_events": 0,
+        "emergency_braking_warnings": 0
+      },
+      "4800": {
+        "teleport_events": 135,
+        "emergency_braking_warnings": 7
+      }
+    },
+    "interpretation": "SUMO default automatic teleport recovery remained enabled. High-demand completed trips and waiting times include its effects; do not interpret that row as congestion without simulator recovery."
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "presentation": {
+    "id": "1wP5JL9Bo3z0z_827h-wGXo7AXONkNVIBxq1ZgGLAq_s",
+    "title": "CSC754 Project Presentation Test",
+    "revisionId": "fziWU1qkml_8dw",
+    "slideCount": 20
+  },
+  "snapshotSha256": "f8d34fbe993dc0a0be751a21c5953d4bf82142ef99e218f2810bd42a41a174d2",
+  "summary": {
+    "totalIssues": 0,
+    "reportedIssues": 0,
+    "truncated": false,
+    "bySeverity": {},
+    "byCode": {}
+  },
+  "issues": []
+}

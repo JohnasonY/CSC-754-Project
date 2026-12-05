@@ -1,0 +1,300 @@
+Description: One of the factors contributing to traffic congestion is the use of fixed-time traffic light cycles, which do not adapt to changes in traffic volume. By AI to dynamically adjust traffic light timing based on real-time traffic conditions, we may be able to reduce traffic congestion and shorten vehicle waiting and travel times
+
+Scope: Develop two systems and compare traffic behaviors
+One is a traditional traffic light system that changes signals at predefined time intervals
+Another uses AI to dynamically adjust signal timing based on traffic conditions
+
+M&S goals:
+Develop a reinforcement learning based signal controller to optimize signal timing
+At least two traffic control systems using the same road intersection and vehicle generation model 
+Compare the performance of both systems, such as the number of waiting vehicles, individual vehicle waiting times, average waiting time, etc.
+
+
+
+Relevant paper:
+A Deep Reinforcement Learning Network for Traffic Light Cycle Control
+State, action, and reward: Represent current traffic, define which green durations the agent may change, and reward reductions in cumulative vehicle waiting time.
+Deep Q-network (DQN): A neural network estimates the long-term value of each timing action; the controller chooses the action with the highest estimated value.
+Advanced DQN components: Understand double Q-learning, dueling networks, and prioritized replay. For this project, implement a basic DQN first and treat these as optional improvements.
+SUMO control loop: Read traffic observations, apply a timing action, advance the simulation, and collect the next state and reward. Compare average waiting time against fixed-time control.
+
+Adaptive Traffic Signal Control: Deep Reinforcement Learning Algorithm with Experience Replay and Target Network
+Experience replay: Store state–action–reward–next-state transitions and train on sampled batches to reduce correlations between consecutive traffic observations.
+Target network: Keep a separate, periodically updated Q-network for training targets so learning is more stable.
+Exploration versus exploitation: Use an epsilon-greedy policy during training to try alternative actions; use a fixed evaluation policy when comparing controllers.
+Baseline experiments: Compare RL with fixed-time control under identical demand scenarios. Longest-queue-first is a useful optional third controller for separating the benefit of adaptation from the benefit of learning.
+
+Deep Reinforcement Learning-Based Traffic Signal Control Using High-Resolution Event-Based Data
+Observation design: Distinguish information available from detectors from complete simulator information. Event-based observations record when vehicles activate and leave a detector.
+Actuated versus fixed-time control: Actuated control responds to vehicle detections without RL, while fixed-time control follows a preset schedule.
+Credible fixed-time baseline: Understand cycle length and green splits. Webster’s method is one option for selecting reasonable baseline timings instead of choosing an intentionally weak schedule.
+Multiple performance measures: Track delay, queue length, throughput, and stops. Define each metric consistently and check that an apparent improvement in delay does not hide fewer completed trips.
+
+A Reinforcement Learning Approach for Intelligent Traffic Signal Control at Urban Intersections
+Traffic-state representation: Vehicle position, direction, and speed help describe approaching demand. Choose an observation format that your simulator can produce consistently.
+Signal phases as actions: A phase specifies which movements receive green together. Define valid phases and enforce minimum green and yellow/all-red transition rules outside the learning policy.
+Vehicle-generation scenarios: Test balanced traffic, major/minor road imbalances, different turning proportions, and demand that changes over time.
+Generalization: Train on one set of traffic episodes and evaluate on unseen arrival schedules or demand levels to check whether the controller learned a useful policy.
+
+IntelliLight: A Reinforcement Learning Approach for Intelligent Traffic Light Control
+Phase-aware decisions: Include the current signal phase in the state so the agent can interpret queues in relation to which movements are currently served.
+Keep-or-switch actions: Deciding whether to retain or change the current phase is an alternative to directly selecting green durations; choose one action design clearly for your project.
+Reward design: Decide how waiting, queues, and other objectives contribute to the reward. If combining terms, consider their units and scales so one term does not dominate accidentally.
+Policy interpretation: Plot phase changes alongside lane queues and arrivals to explain the learned behavior, rather than presenting only a training-reward curve.
+
+Reinforcement Learning for True Adaptive Traffic Signal Control
+Markov decision process (MDP): Model the intersection using states, actions, rewards, and transitions. The state should contain enough information to support the next control decision.
+Q-learning update: Learn Q(s,a) from the immediate reward plus a discounted estimate of future value; understand the roles of learning rate and discount factor.
+Tabular RL as a starting point: Discretize queue lengths and signal phases into a small state space. A Q-table can be a manageable first controller before introducing a neural network.
+Delayed consequences: A green extension may help one approach while increasing another approach’s wait. Optimize performance over time rather than only the immediate queue.
+
+Using a Deep Reinforcement Learning Agent for Traffic Signal Control
+Spatial traffic encoding: Represent the intersection with cells describing vehicle occupancy and speed; understand the trade-off between detailed observations and a larger model.
+Learning inside a traffic simulator: The agent must repeatedly observe, act, and receive rewards across many episodes before its performance can be evaluated.
+Delay, queues, and travel time: Treat these as distinct outcomes. Travel time covers the whole trip, while stopped waiting time and delay relative to free-flow travel require separate definitions.
+Interpret comparison claims carefully: This paper highlights comparison with a shallower neural-network controller. Your project still needs its own direct fixed-time comparison.
+
+Traffic Signal Timing via Deep Reinforcement Learning
+Function approximation: A neural network approximates Q-values when traffic states are too numerous or continuous for a practical lookup table.
+Training samples: Learn from observed traffic states, control actions, and resulting performance; the simulator supplies these interactions.
+Deep RL versus conventional RL: Understand what the neural network adds and why greater model complexity also increases training and tuning requirements.
+Variability across runs: Repeat experiments with multiple seeds and summarize delay, stopped vehicles, and queue lengths using means and variability, rather than relying on one successful run.
+
+PressLight: Learning Max Pressure Control to Coordinate Traffic Signals in Arterial Network
+Traffic pressure: Understand the imbalance between upstream queues and downstream queues or occupancy for a movement; serving a long incoming queue may be unhelpful if its exit is blocked.
+Pressure-based reward: Pressure provides a traffic-engineering motivation for choosing a reward instead of combining arbitrary congestion measures.
+Network coordination: Neighboring signals affect each other through departing vehicles and downstream congestion. Multi-intersection control is an optional extension beyond your initial single-intersection scope.
+Applicability to your model: For one intersection with uncongested exits, downstream pressure contains less information. Start with waiting-time or queue-based rewards and use pressure only if the road model supports it.
+
+An Experimental Review of Reinforcement Learning Algorithms for Adaptive Traffic Signal Control
+Algorithm selection: Compare RL methods by their state/action requirements, training cost, and stability. Choose a controller simple enough to implement and evaluate within the course timeline.
+Single-agent versus multi-agent RL: One controlled intersection usually needs one agent; multiple interacting agents introduce coordination and changing-environment problems.
+Fair experimental design for this project: Reuse the same road geometry, vehicle model, arrival schedules, routes, and paired random seeds for both controllers; keep training and evaluation episodes separate.
+Reporting for this project: Record per-vehicle waiting times, mean and high-percentile waiting time, queue lengths over time, throughput, and unfinished vehicles. Define warm-up, run duration, and treatment of vehicles still waiting at the end.
+
+
+
+Tech & Tool: SUMO + Python
+
+
+State: North–south queue category, east–west queue category, current green phase, and elapsed-green category. Use a few queue categories such as empty, short, medium, and long.
+Actions: Keep the current green or request a switch.
+Decision interval: Every 5 simulation seconds.
+Reward: Negative total queued-vehicle seconds during that interval. This encourages the agent to reduce both queue size and waiting duration.
+Constraints: Enforce minimum and maximum green durations and fixed yellow/all-red transitions in the simulation code. Both controllers must follow the same transition rules.
+Training: Use epsilon-greedy exploration, then freeze the learned Q-table for evaluation.
+
+
+
+Project question:
+Under which traffic-demand conditions does reinforcement learning reduce vehicle waiting time compared with fixed-time signal control?
+
+
+Balanced demand: Similar arrival rates from all directions.
+Unbalanced demand: More vehicles arrive north–south than east–west.
+Changing demand: The dominant direction changes partway through the episode.
+
+Needed Results:
+Mean waiting time per vehicle.
+95th-percentile waiting time, to reveal vehicles that wait unusually long.
+Queue length over time.
+Completed trips and vehicles remaining at the end.
+Mean travel time as a secondary measure.
+
+3 main figures:
+average waiting time by scenario, a waiting-time distribution, and queue length over time.
+
+
+
+
+Days
+Work
+Concrete checkpoint
+1–2
+Learn the SUMO traffic-light tutorial; build the intersection and vehicle routes.
+Vehicles cross correctly and signals have no conflicting greens.
+3–4
+Implement fixed-time control and metric collection. Check a few individual vehicle records manually.
+One command runs an episode and saves valid results.
+5–6
+Implement the state, actions, reward, and Q-learning update.
+Training runs end to end and saves a Q-table.
+7–8
+Train and debug using a small set of demand scenarios. Tune a few reasonable fixed-time schedules on development data.
+Both controllers are ready for evaluation.
+9–10
+Freeze controller settings and run paired experiments on unseen arrival schedules.
+Complete results for every scenario and seed.
+11–12
+Produce plots and write methodology, results, and limitations.
+A complete report draft.
+13–14
+Prepare the demonstration, verify reproducibility, and fix remaining issues.
+Final report, code, plots, and demo.
+
+
+https://gitee.com/desny/traffic_light_rl_basic/blob/master/weights/weights_20221020.pth
+Updated project procedure: SUMO + tabular Q-learning
+Updated November 27, 2026. This procedure is the current implementation plan. It supersedes the earlier keep-or-switch actions, 5-second decisions, and DQN implementation suggestions above. The literature notes remain useful background. The initial project compares the existing fixed-time schedule with a tabular Q-learning controller at one intersection.
+Step 1 — Confirm the project setup
+The folders and starter files are already created in CSC-754-Project. The existing network files are in networks/, and the original demonstration is now demo.py. config.py contains starting settings. environment.py, q_learning.py, train.py, and evaluate.py are scaffolds and still need implementation. Install SUMO and the Python dependencies in requirements.txt, then run demo.py to confirm the intersection opens and vehicles move. The demo currently generates vehicles in Python; change it to use the route files in Step 2 when integrating the experiment.
+Step 2 — Create traffic scenarios in NETEDIT
+Open networks/intersection_fixed_trafficLight.net.xml in NETEDIT. In Demand mode, create valid routes through the intersection and add vehicles or flows over those routes. Save the demand files as routes/balanced.rou.xml, routes/ns_heavy.rou.xml, and routes/ew_heavy.rou.xml. No generate_routes.py is needed.
+Use similar arrivals from all approaches for balanced demand; increase the north/south share for ns_heavy and the east/west share for ew_heavy. Keep total demand, vehicle types, turning proportions, and demand duration comparable so the directional split is the main change. Start with a 3,600-second episode. Check each file in SUMO for valid routes, sensible queues, and successful departures. Routes alone do not generate traffic; include vehicles or flows.
+Step 3 — Define the baseline and three timing plans
+Keep the existing phase order: N/S protected left, N/S normal green, E/W protected left, E/W normal green. Every green is followed by 3 seconds of yellow and 2 seconds of all-red. Both protected-left greens remain 10 seconds.
+Action 0, balanced: N/S normal green 30 seconds; E/W normal green 30 seconds.
+Action 1, favor N/S: N/S normal green 40 seconds; E/W normal green 20 seconds.
+Action 2, favor E/W: N/S normal green 20 seconds; E/W normal green 40 seconds.
+Every plan totals 100 seconds: 20 seconds of protected-left green, 60 seconds of normal green, and 20 seconds of yellow/all-red. The fixed-time baseline always uses action 0, regardless of queues. This matches the existing XML schedule; it is a reference controller, not a claim that 30/30 is optimal for every scenario. Q-learning selects one plan at each cycle boundary. Keep the phase states and order identical between controllers.
+Step 4 — Implement the shared SUMO environment
+In environment.py, implement reset(route_file, seed, gui=False), step(action), and close(). Load the same network and chosen demand file for either controller. Explicitly configure a 1-second simulation step, reset all counters between episodes, and begin decisions at the same phase boundary.
+Make step(action) execute one complete 100-second cycle, advancing SUMO and measuring queues every second. Return next_state, reward, done, and diagnostic metrics only after the cycle completes. Ensure manual phase control does not accidentally allow SUMO's automatic schedule to override selected durations. Preserve every yellow and all-red interval. A 3,600-second episode contains 36 complete decisions.
+Step 5 — Implement the state, reward, and next state
+Map incoming lanes to north, south, east, and west using the network geometry; do not infer compass direction from edge IDs. Sum stopped vehicles across the lanes of each approach. Encode each approach as low (0–4 vehicles), medium (5–9), or high (10 or more). The state is the four-category tuple (north, south, east, west), giving 3^4 = 81 states. Check these initial thresholds against observed queues before final training.
+Reward = negative average total stopped-vehicle count over the completed cycle: r = −(sum of total queue at each of the 100 seconds)/100. Smaller queues give higher rewards. The next state is the four-category observation at the end of that cycle. Use the state observed before the selected action in the learning transition. Current phase is omitted because all decisions occur at the same phase boundary; the discretized queues remain an approximate, partial representation of traffic.
+Step 6 — Implement and check the fixed-time baseline
+Run the shared environment with action 0 for every cycle. Confirm the 100-second cycle, 30/30 normal greens, protected-left phases, and clearances match the original schedule. Run all three scenarios and save queue measurements and vehicle outcomes. Check that the queue totals agree with a short GUI inspection and that resetting produces a clean new episode. Finish this baseline before training so simulation errors are easier to isolate.
+Step 7 — Implement tabular Q-learning
+In q_learning.py, create a Q-table with 81 states and 3 actions, initially zero. Implement epsilon-greedy action selection, a reproducible tie-breaking rule, the Q-value update, and saving/loading models/q_table.npy. No neural network, target network, experience replay, or PyTorch is required.
+For a nonterminal transition, use Q(s,a) ← Q(s,a) + α[r + γ max Q(s′,a′) − Q(s,a)]. For the final transition of a finite episode, use r as the target without a future-state term. Starting settings in config.py are α = 0.1, γ = 0.95, epsilon = 1.0, minimum epsilon = 0.05, and decay factor = 0.99. Apply epsilon decay once per episode and document that convention.
+Step 8 — Train and save the agent
+In train.py, choose a training scenario for each episode and update the same Q-table across all scenarios. Start with 200 episodes, run without the GUI, and record scenario, seed, episode reward, average queue, epsilon, and completed trips in results/training.csv. Save the Q-table and experiment settings. Inspect learning curves and action frequencies; more training may be needed, and improvement is not guaranteed.
+Step 9 — Evaluate on separate traffic cases
+In evaluate.py, load the saved table, disable exploration, and freeze all learning. Compare the baseline and trained controller using the same demand file, seed, run duration, initial conditions, and metric definitions for each paired evaluation. Use several evaluation cases per scenario, such as five to ten runs initially.
+Keep evaluation cases separate from tuning and training. With explicitly randomized flows, reserve evaluation seeds. With deterministic arrivals, new seeds alone do not create new arrival schedules; create additional NETEDIT demand variants and reserve them for evaluation. A seed in a filename does not configure SUMO. Changing demand partway through an episode is an optional additional scenario after the three initial cases work.
+Step 10 — Analyze results and prepare the report
+Record mean and 95th-percentile per-vehicle stopped waiting time, queue length over time, average queue, completed trips, vehicles still in the network, and vehicles waiting to enter at the end. Include travel time as a secondary measure. Define waiting time separately from travel time, and do not repeatedly sum an already cumulative waiting-time counter. Label metrics computed only for completed trips and report unfinished demand alongside them.
+Use the same measurement window for both controllers. Initially measure the full 3,600-second episode from an empty network and state that assumption; if adding a warm-up or a drain period, define and apply it consistently. Report per-scenario means and variability across runs, not only the best result.
+Create three main figures in results/plots/: mean waiting time by scenario, a waiting-time distribution, and queue length over time. Add a training-reward curve and a timing-plan trace if useful. Explain where the agent helps, where it does not, and the limitations of coarse queue states and once-per-cycle adaptation. Prepare a GUI demo using the same saved demand cases and a frozen trained table.
+Completion checklist
+The three NETEDIT demand scenarios load successfully; the shared environment completes valid cycles; the fixed-time baseline is verified; the Q-table trains and reloads; evaluation uses separate cases without learning; results include unfinished demand; figures and README explain how to reproduce the experiment.
+
+
+
+E/W-heavy produced (0, 0, 0, 0) at every decision, even though east/west queues reached eight during cycles.
+With your thresholds, 0 means 0–4 stopped vehicles, so (0, 0, 0, 0) means “all four approaches currently have small queues.” It does not mean every approach has zero vehicles.
+limitation: different traffic conditions during a cycle can produce the same state at its end 
+
+
+Issue: East/west queues have mostly cleared by the observation boundary 
+
+
+keep decisions every 100 seconds, but represent the queues experienced during the preceding cycle instead of only the queues remaining at its end. 
+
+1. Record four queues each second
+You already collect samples in (north, south, east, west) order:
+queue_samples = [
+    (north_queue, south_queue, east_queue, west_queue),
+    # ...100 samples total
+]
+2. Calculate an average for each approach
+At the end of the cycle:
+average_queues = tuple(
+    sum(sample[i] for sample in queue_samples) / 100
+    for i in range(4)
+)
+For example, east could reach eight stopped vehicles while its light is red, then clear before the cycle ends. Its final queue might be zero, but its cycle average could be 2.6. That average preserves evidence of the earlier waiting.
+3. Categorize those averages
+We would still return four categories and retain 81 possible states.
+However, (3, 6) should not automatically carry over: averages are generally smaller than peak queues. Your existing baseline results show these per-approach averages:
+Scenario
+North
+South
+East
+West
+Balanced
+1.75
+1.78
+1.85
+1.72
+N/S-heavy
+2.44
+2.41
+1.07
+1.05
+E/W-heavy
+1.03
+1.14
+2.60
+2.59
+These are whole-run averages, so they suggest a scale for thresholds; we must inspect the individual cycle averages before selecting cutoffs.
+For illustration, with candidate thresholds (1.5, 2.2):
+Example cycle averages
+Encoded state
+(1.8, 1.8, 1.8, 1.7)
+(1, 1, 1, 1)
+(2.4, 2.4, 1.1, 1.1)
+(2, 2, 0, 0)
+(1.0, 1.1, 2.6, 2.6)
+(0, 0, 2, 2)
+Those examples show the intended distinction. They are not measured cycle-state results or validated thresholds.
+4. Preserve the timing of the learning transition
+The sequence would be:
+state = env.reset(route_file, seed)
+
+while not done:
+    action = agent.choose_action(state)
+
+    # Execute this action for 100 seconds.
+    # next_state categorizes averages from those completed 100 seconds.
+    next_state, reward, done, info = env.step(action)
+
+    agent.update(state, action, reward, next_state, done)
+    state = next_state
+The action uses information from the previous completed cycle. We must never calculate the current cycle’s averages first and then pretend they were available when selecting its action.
+For the first action, there is no previous cycle. I’d use (0, 0, 0, 0) for the initially empty network and document that initialization.
+5. Keep the reward unchanged
+reward = -sum(average_queues)
+This is mathematically equivalent to your existing negative average total queue over 100 seconds. Only the state representation changes.
+6. Validate before training
+
+
+
+
+Episode 1: epsilon = 1.0
+  Reset the environment
+  Run 36 steps, selecting actions and updating Q-values
+  The final step returns done=True
+  Decay epsilon: 1.0 × 0.99 = 0.99
+
+Episode 2: epsilon = 0.99
+  Reset the environment, keeping the learned Q-table
+  Run another 36 steps
+  Decay epsilon: 0.99 × 0.99 = 0.9801
+
+
+RL concepts applied in the current project
+Implementation summary — November 29, 2026. The project controls one SUMO intersection using a single tabular Q-learning agent. This section describes the implemented system and takes precedence over earlier proposed state definitions, thresholds, actions, and DQN suggestions.
+Core reinforcement learning concepts
+Agent–environment interaction: One traffic-signal agent interacts with SUMO through TraCI: observe the state, select a timing plan, execute a cycle, receive a reward and next state, then update the agent. SUMO supplies the traffic dynamics.
+MDP-style problem formulation and partial observability: The control problem is expressed using states, actions, rewards, transitions, and episode termination. The four queue categories are an approximate observation: they omit vehicle positions, speeds, demand context, and remaining episode time, so they do not guarantee the Markov property.
+State representation and discretization: The state is (north, south, east, west). Each approach uses its average stopped-vehicle count over the preceding completed 100-second cycle: low = below 1.5, medium = 1.5 to below 2.2, high = at least 2.2. Encoding these as 0, 1, and 2 gives 3^4 = 81 possible states. The row index is 27*north + 9*south + 3*east + west.
+Temporal aggregation and observation timing: The environment samples queues once per second, then averages all 100 samples for the next observation. An action uses only the preceding cycle’s information. Every decision occurs at the same phase boundary, so current phase is omitted. Reset returns (0, 0, 0, 0) for an empty network without a warm-up.
+Discrete action space with constrained control: There are three full-cycle timing plans. In the order N/S protected left, N/S normal, E/W protected left, E/W normal, their green durations are action 0: (10, 30, 10, 30), action 1: (10, 40, 10, 20), and action 2: (10, 20, 10, 40) seconds. The environment retains the phase order and each 3-second yellow plus 2-second all-red interval. Every action lasts exactly 100 seconds.
+Reward design and congestion minimization: The reward is the negative cycle-average total incoming stopped-vehicle count: r = −(sum of total queue at each second)/100 = −sum(average_queues). It is dense feedback after each cycle; smaller queues produce a higher reward, closer to zero. Its unit is vehicles, and it is distinct from per-vehicle waiting time or a change in queue relative to the previous cycle.
+Episodic learning and transitions: Each episode lasts 3,600 simulated seconds and contains 36 decisions. Training uses transitions (s, a, r, s′, done), with an update after every cycle. SUMO and its counters reset between episodes, while the learned Q-table remains available across episodes.
+Model-free, value-based tabular Q-learning: The agent learns action values directly from simulator experience without estimating a transition model. Q(s,a) is stored in an 81 × 3 table containing 243 values, initially zero; no neural function approximator is used. With nonpositive rewards, zero initialization is optimistic relative to negative returns, but it is not evidence of adequate exploration.
+Bellman optimality target, temporal-difference learning, and bootstrapping: For a nonterminal transition, target = r + γ max_a′ Q(s′,a′), TD error = target − Q(s,a), and Q(s,a) ← Q(s,a) + α × TD error. The agent updates one entry immediately using the observed reward and its current estimate of future value, rather than waiting for the full episode return.
+Learning rate: The constant learning rate α = 0.1 determines how much each new TD target changes the current Q-value.
+Discounted return and delayed consequences: The discount factor γ = 0.95 applies per 100-second decision. Learning accounts for future queue costs as well as the immediate cycle, because favoring one direction can affect queues in later cycles. The logged episode reward is the undiscounted sum of 36 rewards, equal to −36 × episode average queue for the fixed episode duration.
+Off-policy learning: Training follows an exploratory epsilon-greedy behavior policy, while the Q-learning target uses the maximum next-state value. This learns toward a greedy target policy even when the action that generated experience was exploratory.
+Exploration versus exploitation with epsilon-greedy selection: During training, probability epsilon selects a uniformly random action from all three plans; otherwise the agent selects argmax Q(s,a). The random branch can also select the greedy action. Greedy ties choose the lowest action index, so an all-zero row chooses action 0 when acting greedily.
+Exploration scheduling: Epsilon starts at 1.0, stays constant within an episode, and becomes max(0.05, epsilon × 0.99) once after that episode’s final update. It is approximately 0.134 after 200 episodes and reaches the 0.05 floor by 400 episodes. The nonzero floor preserves some training exploration.
+Terminal-state handling: For done=True, including the final cycle at the 3,600-second limit, the update target is r alone. The implementation treats that limit as the end of the finite task and does not bootstrap beyond it. This is a modeling choice; remaining episode time is not included in the state.
+Policy extraction and frozen greedy inference: The learned control policy is π(s) = argmax_a Q(s,a). Evaluation sets epsilon to zero, calls select_action(training=False), makes the table read-only, and performs no Q-value updates or epsilon decay. It checks that the table and saved file remain unchanged.
+RL training and evaluation practices applied
+Shared learning across demand scenarios: One persistent agent learns across balanced, ns_heavy, and ew_heavy traffic. The schedule shuffles blocks containing all three scenarios, giving broad exposure across those training conditions. The scenario name is not an input to the policy; the same queue-state representation and Q-table serve all scenarios.
+Learning diagnostics and policy interpretation: Training records episode reward, average queue, epsilon, completed trips, unfinished demand, and counts of each action. Plots show raw and smoothed learning curves and action frequencies by scenario. These describe training behavior and do not by themselves establish improvement over fixed-time control.
+Model persistence, checkpointing, and continued training: Q-tables are saved and reloaded, and experiments continue from 200 to 400 to 600 total episodes. Training settings preserve epsilon and, in newer checkpoints, exploration RNG state. The legacy 200-to-400 continuation explicitly reseeds exploration; the 400-to-600 continuation restores its saved RNG state.
+Training, validation, and final-test separation: Training uses separate demands and seeds. Validation contains 15 independent demand variants, five per scenario, with SUMO seeds 2000–2014. Another 15 cases with seeds 3000–3014 are reserved for final evaluation. New seeds alone do not create new planned arrivals for deterministic flows, so separate demand variants are also supplied.
+Paired baseline comparison and reproducibility: The fixed-time baseline always selects action 0. Each baseline/RL pair uses the same demand, explicit SUMO seed, network, duration, initial conditions, and metric definitions. The project records input/model hashes and software settings. Paired seeds control experimental inputs but do not force identical trajectories under different actions.
+Validation-based checkpoint selection and generalization assessment: Frozen 200-, 400-, and 600-episode models are compared on matched validation cases. The 400-episode model has lower scenario mean queue than the 600-episode model in all three scenarios, supporting it as the candidate for final assessment. Balanced traffic still slightly favors fixed-time control. More training does not guarantee better validation performance; these nearby demand variants do not establish broad generalization or statistical significance. Final evaluation remains unrun in the recorded results.
+Reward alignment and multiple evaluation measures: Evaluation reports average incoming queue together with completed trips and unfinished demand, including vehicles that have not departed. This checks whether queue reductions coincide with poorer trip completion. The implemented summary metric is stopped-vehicle count; mean/95th-percentile per-vehicle waiting time and mean travel time from the earlier plan are not established by these queue results.
+Concepts discussed earlier but not implemented
+The current project does not implement DQN, neural networks, experience replay, target networks, Double Q-learning/Double DQN, dueling networks, prioritized replay, actor–critic methods, policy gradients, multi-agent coordination, pressure-based control, keep-or-switch actions, or 5-second decisions. Those earlier literature notes and proposals should not be listed as concepts applied in the implemented controller.
+Implementation references
+Core algorithm: agents/q_learning.py — QLearningAgent.state_index(), select_action(), update(), and decay_epsilon(). State, actions, reward, and episodes: config.py and environment/environment.py — SUMOEnvironment.reset(), step(), and _state().
+Training and checkpoint continuation: train.py — make_schedule(), run_episode(), and train(). Frozen comparisons and data separation: evaluate.py and simulations/evaluation_cases.json. Diagnostics: plot_training.py, plot_evaluation.py, and compare_checkpoints.py. Recorded model comparisons: results/comparison_200_400/summary.json and results/comparison_400_600/summary.json. Source locators refer to the local CSC-754-Project implementation.
+
+

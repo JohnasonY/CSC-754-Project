@@ -84,7 +84,6 @@ previous training outputs; rerun the plot command afterward.
 .\.venv\Scripts\python.exe plot_training.py --csv results/training_400/training.csv --output-dir results/training_400/plots
 .\.venv\Scripts\python.exe evaluate.py --split validation --q-table Q-tables/q_table_400_episodes.npy --training-settings results/training_400/training_settings.json --output-dir results/validation_400
 .\.venv\Scripts\python.exe plot_evaluation.py --results-dir results/validation_400
-.\.venv\Scripts\python.exe compare_checkpoints.py
 ```
 
 `--episodes 400` means a total target of 400, so this runs only episodes
@@ -110,8 +109,9 @@ the parent experiment and whether exploration RNG was restored or reseeded.
 
 Compare both frozen versions using the same validation cases. Choose a model
 based on those results; final evaluation cases remain reserved.
-`compare_checkpoints.py` writes `results/comparison_200_400/paired.csv`,
-`summary.json`, and `comparison.png`. It checks matched cases, environment,
+The earlier two-checkpoint outputs remain in `results/comparison_200_400/`.
+The current `compare_checkpoints.py` compares all three checkpoints using the
+five metrics described below. It checks matched cases, environment,
 metric definitions, software version, and baseline results before comparing.
 
 The continuation to 400 episodes completed (14,400 total decisions). The same
@@ -138,7 +138,6 @@ further analysis; final evaluation traffic remains unrun.
 .\.venv\Scripts\python.exe plot_training.py --csv results/training_600/training.csv --output-dir results/training_600/plots
 .\.venv\Scripts\python.exe evaluate.py --split validation --q-table Q-tables/q_table_600_episodes.npy --training-settings results/training_600/training_settings.json --output-dir results/validation_600
 .\.venv\Scripts\python.exe plot_evaluation.py --results-dir results/validation_600
-.\.venv\Scripts\python.exe compare_checkpoints.py --reference-dir results/validation_400 --candidate-dir results/validation_600 --reference-label "400 episodes" --candidate-label "600 episodes" --output-dir results/comparison_400_600
 ```
 
 This runs only episodes 401-600, using SUMO seeds 1400-1599 and the same
@@ -240,6 +239,90 @@ do not create new planned arrival schedules. The supplied demand variants and
 reserved seeds address that separation. Validation cases may inform tuning;
 final evaluation cases must not. Training plots do not establish an improvement
 over baseline, and more training may or may not help.
+
+### Compare 200, 400, and 600 episodes on five metrics
+
+```powershell
+# First run: collect waiting times with frozen policies, then export CSV.
+.\.venv\Scripts\python.exe compare_checkpoints.py --rerun
+# Export again from collected results (choose a fresh output directory).
+.\.venv\Scripts\python.exe compare_checkpoints.py --output-dir results/comparison_200_400_600_export
+```
+
+`--rerun` runs 15 matched validation pairs per checkpoint (90 simulations,
+including fixed-time baselines). It does not train or use final evaluation cases.
+Results go to `results/validation_200_metrics/`, `validation_400_metrics/`, and
+`validation_600_metrics/`. Existing results are protected; use `--dir-200`,
+`--dir-400`, and `--dir-600` to supply fresh directories for another run.
+Legacy validation CSVs lack waiting times and cannot supply those measurements.
+
+The comparison directory defaults to `results/comparison_200_400_600/`.
+The comparison script writes only `paired.csv`, with 45 rows: one row per
+validation case and training checkpoint (15 cases times three checkpoints).
+Columns identify `case_id`, `scenario`, `seed`, and `training_episodes`, followed
+by the checkpoint values for:
+
+- `average_queue`: time-average total stopped incoming vehicles across N/S/E/W
+  (a sum across approaches, not divided by four).
+- `average_waiting_time`: average cumulative SUMO waiting time per departed vehicle, in seconds.
+- `average_waiting_time_north`, `_south`, `_east`, `_west`: the same average by original approach.
+- `longest_waiting_time`: maximum cumulative vehicle waiting time in that case, in seconds.
+- `completed_trips`: vehicles completing trips during the 3600-second simulation.
+
+Waiting time is measured in seconds and includes zero-wait vehicles and departed
+vehicles still in the network at the cutoff. It excludes insertion delay,
+scheduled stops, and vehicles that never departed. SUMO tripinfo output with
+unfinished trips enabled supplies these values; temporary XML is deleted after
+aggregation. Empty populations have undefined waiting times, and comparison
+rejects missing values rather than replacing them with zero.
+Each row keeps the individual case measurements; cases are not averaged
+together. No PNG or comparison summary JSON is generated. The per-checkpoint
+validation directories retain their evaluation metadata for input matching.
+
+### Final demand evaluation: baseline versus 400 episodes
+
+```powershell
+.\.venv\Scripts\python.exe evaluate_demand.py --prepare-only
+.\.venv\Scripts\python.exe evaluate_demand.py
+```
+
+The existing 15 reserved evaluation cases supply the 1200 vehicles/hour runs.
+Separate copies in `simulations/evaluation_scaled/2400/` and `4800/` multiply
+every flow count by 2 or 4. Routes, vehicle type, directional and turning shares,
+one-hour duration, and seeds 3000-3014 are preserved. Each level uses the same
+15 seeds, paired between the baseline (always action 0) and frozen greedy
+400-episode Q-table. There are 90 simulations, starting empty with no warm-up,
+using the existing environment and signal timing plans. These are stationary
+synthetic demands, not measured NYC traffic. The original evaluation inputs
+are not changed. Final results must not be used to retune this selected model.
+
+Outputs are under `results/evaluation_demand_400/`:
+
+- `demand_comparison.csv`: three demand rows, with separate baseline and
+  `q_learning_400` columns for average queue, average waiting time, longest wait,
+  and completed trips. Queue, waiting time and completed trips are equal-case
+  means across 15 runs; longest wait is the maximum over all 15 runs.
+- `case_results.csv`: all 90 individual controller/case runs, including
+  directional waiting times, departed vehicles, pending insertion vehicles,
+  not-departed vehicles and unfinished demand.
+- `1200/`, `2400/`, `4800/`: per-level raw CSVs and frozen-model metadata.
+- `protocol.json`: demand scaling, source hashes, model hash and aggregation rules.
+
+Waiting times include departed unfinished vehicles at 3600 seconds, but exclude
+insertion delay and vehicles that never entered. Review not-departed and
+unfinished demand when comparing the heavier demands. Queue is the time-average
+sum of stopped vehicles on all incoming approaches. No PNGs are produced.
+Existing outputs are protected; use `--output-dir` for a separate experiment.
+`--export-only` builds the two CSVs from completed per-level results when those
+two output CSVs do not already exist. `--prepare-only` runs no traffic.
+
+The completed run had no teleport or emergency-braking warnings at 1200 or
+2400 vehicles/hour. At 4800, SUMO reported 135 automatic teleport recovery
+events and seven emergency-braking warnings across the 30 simulations.
+The high-demand measurements include this simulator recovery behavior; they
+do not describe congestion with teleporting disabled. The run log and
+`protocol.json` retain these diagnostics. Original evaluation inputs and the
+400-episode Q-table remained unchanged.
 
 ## Project files
 

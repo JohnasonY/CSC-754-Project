@@ -1,0 +1,4 @@
+"Training episodes","Average queue (vehicles)","Average waiting time (s)","Average waiting time N, S, E, W (s)","Longest waiting time (s)","Mean completed trips per simulation"
+"200","6.956","20.969","20.567, 20.491, 22.439, 22.308","77.000","1188.933"
+"400","6.785","20.460","20.745, 20.557, 21.982, 21.950","78.000","1189.000"
+"600","6.940","20.919","21.465, 21.312, 21.788, 21.657","78.000","1188.133"

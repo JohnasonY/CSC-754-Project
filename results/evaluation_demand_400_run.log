@@ -1,0 +1,363 @@
+Evaluating 1200 vehicles/hour: 15 paired cases
+Pair 1/15 evaluation_balanced_01 seed=3000 queue: 7.100 -> 7.145; completed: 1190 -> 1189
+Pair 2/15 evaluation_balanced_02 seed=3001 queue: 6.969 -> 7.129; completed: 1191 -> 1191
+Pair 3/15 evaluation_balanced_03 seed=3002 queue: 6.876 -> 6.854; completed: 1190 -> 1190
+Pair 4/15 evaluation_balanced_04 seed=3003 queue: 6.992 -> 7.017; completed: 1189 -> 1190
+Pair 5/15 evaluation_balanced_05 seed=3004 queue: 6.849 -> 7.035; completed: 1190 -> 1191
+Pair 6/15 evaluation_ns_heavy_01 seed=3005 queue: 7.064 -> 6.927; completed: 1184 -> 1184
+Pair 7/15 evaluation_ns_heavy_02 seed=3006 queue: 7.028 -> 6.746; completed: 1185 -> 1186
+Pair 8/15 evaluation_ns_heavy_03 seed=3007 queue: 7.022 -> 6.760; completed: 1185 -> 1186
+Pair 9/15 evaluation_ns_heavy_04 seed=3008 queue: 6.935 -> 6.814; completed: 1184 -> 1184
+Pair 10/15 evaluation_ns_heavy_05 seed=3009 queue: 6.955 -> 6.682; completed: 1185 -> 1185
+Pair 11/15 evaluation_ew_heavy_01 seed=3010 queue: 7.187 -> 6.969; completed: 1191 -> 1190
+Pair 12/15 evaluation_ew_heavy_02 seed=3011 queue: 7.394 -> 6.826; completed: 1192 -> 1192
+Pair 13/15 evaluation_ew_heavy_03 seed=3012 queue: 7.279 -> 6.949; completed: 1191 -> 1192
+Pair 14/15 evaluation_ew_heavy_04 seed=3013 queue: 7.183 -> 7.170; completed: 1192 -> 1191
+Pair 15/15 evaluation_ew_heavy_05 seed=3014 queue: 7.341 -> 6.961; completed: 1191 -> 1191
+Evaluating 2400 vehicles/hour: 15 paired cases
+Pair 1/15 evaluation_balanced_01_2400 seed=3000 queue: 14.823 -> 15.121; completed: 2373 -> 2371
+Pair 2/15 evaluation_balanced_02_2400 seed=3001 queue: 14.928 -> 15.167; completed: 2374 -> 2370
+Pair 3/15 evaluation_balanced_03_2400 seed=3002 queue: 14.632 -> 14.534; completed: 2372 -> 2369
+Pair 4/15 evaluation_balanced_04_2400 seed=3003 queue: 14.732 -> 14.925; completed: 2373 -> 2368
+Pair 5/15 evaluation_balanced_05_2400 seed=3004 queue: 14.761 -> 15.481; completed: 2373 -> 2368
+Pair 6/15 evaluation_ns_heavy_01_2400 seed=3005 queue: 14.742 -> 15.322; completed: 2367 -> 2364
+Pair 7/15 evaluation_ns_heavy_02_2400 seed=3006 queue: 14.483 -> 14.936; completed: 2366 -> 2363
+Pair 8/15 evaluation_ns_heavy_03_2400 seed=3007 queue: 14.714 -> 14.261; completed: 2365 -> 2365
+Pair 9/15 evaluation_ns_heavy_04_2400 seed=3008 queue: 14.529 -> 15.262; completed: 2367 -> 2367
+Pair 10/15 evaluation_ns_heavy_05_2400 seed=3009 queue: 14.556 -> 14.829; completed: 2367 -> 2366
+Pair 11/15 evaluation_ew_heavy_01_2400 seed=3010 queue: 15.393 -> 14.107; completed: 2369 -> 2372
+Pair 12/15 evaluation_ew_heavy_02_2400 seed=3011 queue: 15.414 -> 16.129; completed: 2370 -> 2371
+Pair 13/15 evaluation_ew_heavy_03_2400 seed=3012 queue: 15.584 -> 17.186; completed: 2372 -> 2372
+Pair 14/15 evaluation_ew_heavy_04_2400 seed=3013 queue: 15.269 -> 14.411; completed: 2372 -> 2370
+Pair 15/15 evaluation_ew_heavy_05_2400 seed=3014 queue: 15.554 -> 19.890; completed: 2373 -> 2355
+Evaluating 4800 vehicles/hour: 15 paired cases
+Pair 1/15 evaluation_balanced_01_4800 seed=3000 queue: 50.496 -> 68.235; completed: 4635 -> 4579
+Warning: Vehicle 'flow_N_left.96' performs emergency braking on lane ':J1_4_0' with decel=9.00, wished=4.50, severity=1.00, time=1710.00.
+Pair 2/15 evaluation_balanced_02_4800 seed=3001 queue: 49.528 -> 69.076; completed: 4642 -> 4577
+Pair 3/15 evaluation_balanced_03_4800 seed=3002 queue: 59.541 -> 42.197; completed: 4399 -> 4712
+Warning: Vehicle 'flow_N_left.14' performs emergency braking on lane ':J1_4_0' with decel=9.00, wished=4.50, severity=1.00, time=309.00.
+Warning: Teleporting vehicle 'flow_E_left.104'; waited too long (yield), lane=':J1_8_0', time=2402.00.
+Warning: Vehicle 'flow_E_left.104' ends teleporting on edge 'E3', time=2402.00.
+Warning: Teleporting vehicle 'flow_W_left.97'; waited too long (yield), lane=':J1_17_0', time=2403.00.
+Warning: Vehicle 'flow_W_left.97' ends teleporting on edge '-E2', time=2403.00.
+Warning: Teleporting vehicle 'flow_S_left.102'; waited too long (yield), lane=':J1_13_0', time=2406.00.
+Warning: Vehicle 'flow_S_left.102' ends teleporting on edge '-E0', time=2406.00.
+Pair 4/15 evaluation_balanced_04_4800 seed=3003 queue: 86.970 -> 69.064; completed: 4524 -> 4637
+Pair 5/15 evaluation_balanced_05_4800 seed=3004 queue: 33.081 -> 89.579; completed: 4723 -> 4573
+Pair 6/15 evaluation_ns_heavy_01_4800 seed=3005 queue: 40.156 -> 111.485; completed: 4708 -> 4055
+Pair 7/15 evaluation_ns_heavy_02_4800 seed=3006 queue: 49.126 -> 121.453; completed: 4678 -> 3873
+Pair 8/15 evaluation_ns_heavy_03_4800 seed=3007 queue: 73.872 -> 122.836; completed: 4610 -> 3945
+Pair 9/15 evaluation_ns_heavy_04_4800 seed=3008 queue: 40.702 -> 111.001; completed: 4701 -> 3982
+Pair 10/15 evaluation_ns_heavy_05_4800 seed=3009 queue: 51.826 -> 122.755; completed: 4671 -> 3817
+Warning: Teleporting vehicle 'flow_W_left.11'; waited too long (yield), lane=':J1_17_0', time=503.00.
+Warning: Teleporting vehicle 'flow_E_left.11'; waited too long (yield), lane=':J1_8_0', time=503.00.
+Warning: Vehicle 'flow_W_left.11' ends teleporting on edge '-E2', time=503.00.
+Warning: Vehicle 'flow_E_left.11' ends teleporting on edge 'E3', time=503.00.
+Warning: Teleporting vehicle 'flow_S_left.5'; waited too long (yield), lane=':J1_13_0', time=506.00.
+Warning: Vehicle 'flow_S_left.5' ends teleporting on edge '-E0', time=506.00.
+Warning: Teleporting vehicle 'flow_E_left.87'; waited too long (yield), lane=':J1_8_0', time=2003.00.
+Warning: Vehicle 'flow_E_left.87' ends teleporting on edge 'E3', time=2003.00.
+Warning: Teleporting vehicle 'flow_S_left.60'; waited too long (yield), lane=':J1_13_0', time=2004.00.
+Warning: Vehicle 'flow_S_left.60' ends teleporting on edge '-E0', time=2004.00.
+Warning: Teleporting vehicle 'flow_W_left.88'; waited too long (yield), lane=':J1_17_0', time=2005.00.
+Warning: Vehicle 'flow_W_left.88' ends teleporting on edge '-E2', time=2005.00.
+Warning: Teleporting vehicle 'flow_S_straight.281'; waited too long (jam), lane='-E3_2', time=2016.00.
+Warning: Teleporting vehicle 'flow_N_straight.230'; waited too long (jam), lane='E2_2', time=2016.00.
+Warning: Vehicle 'flow_N_straight.230' ends teleporting on edge 'E3', time=2016.00.
+Warning: Vehicle 'flow_S_straight.281' ends teleporting on edge '-E2', time=2016.00.
+Warning: Teleporting vehicle 'flow_N_straight.229'; waited too long (jam), lane='E2_1', time=2017.00.
+Warning: Teleporting vehicle 'flow_S_straight.280'; waited too long (jam), lane='-E3_1', time=2017.00.
+Warning: Vehicle 'flow_N_straight.229' ends teleporting on edge 'E3', time=2017.00.
+Warning: Vehicle 'flow_S_straight.280' ends teleporting on edge '-E2', time=2017.00.
+Warning: Teleporting vehicle 'flow_S_straight.279'; waited too long (jam), lane='-E3_0', time=2018.00.
+Warning: Vehicle 'flow_S_straight.279' ends teleporting on edge '-E2', time=2018.00.
+Warning: Teleporting vehicle 'flow_N_straight.231'; waited too long (jam), lane='E2_0', time=2020.00.
+Warning: Vehicle 'flow_N_straight.231' ends teleporting on edge 'E3', time=2020.00.
+Warning: Teleporting vehicle 'flow_W_straight.317'; waited too long (jam), lane='E0_0', time=2066.00.
+Warning: Teleporting vehicle 'flow_E_straight.322'; waited too long (jam), lane='-E1_0', time=2066.00.
+Warning: Vehicle 'flow_W_straight.317' ends teleporting on edge 'E1', time=2066.00.
+Warning: Vehicle 'flow_E_straight.322' ends teleporting on edge '-E0', time=2066.00.
+Warning: Teleporting vehicle 'flow_W_straight.324'; waited too long (jam), lane='E0_1', time=2067.00.
+Warning: Teleporting vehicle 'flow_E_straight.331'; waited too long (jam), lane='-E1_1', time=2067.00.
+Warning: Vehicle 'flow_W_straight.324' ends teleporting on edge 'E1', time=2067.00.
+Warning: Vehicle 'flow_E_straight.331' ends teleporting on edge '-E0', time=2067.00.
+Warning: Teleporting vehicle 'flow_E_left.88'; waited too long (yield), lane=':J1_8_0', time=2307.00.
+Warning: Vehicle 'flow_E_left.88' ends teleporting on edge 'E3', time=2307.00.
+Warning: Teleporting vehicle 'flow_S_left.61'; waited too long (yield), lane=':J1_13_0', time=2308.00.
+Warning: Vehicle 'flow_S_left.61' ends teleporting on edge '-E0', time=2308.00.
+Warning: Teleporting vehicle 'flow_W_left.89'; waited too long (yield), lane=':J1_17_0', time=2311.00.
+Warning: Vehicle 'flow_W_left.89' ends teleporting on edge '-E2', time=2311.00.
+Warning: Teleporting vehicle 'flow_N_straight.233'; waited too long (jam), lane='E2_2', time=2321.00.
+Warning: Vehicle 'flow_N_straight.233' ends teleporting on edge 'E3', time=2321.00.
+Warning: Teleporting vehicle 'flow_N_straight.232'; waited too long (jam), lane='E2_1', time=2322.00.
+Warning: Vehicle 'flow_N_straight.232' ends teleporting on edge 'E3', time=2322.00.
+Warning: Teleporting vehicle 'flow_N_straight.236'; waited too long (jam), lane='E2_0', time=2328.00.
+Warning: Vehicle 'flow_N_straight.236' ends teleporting on edge 'E3', time=2328.00.
+Warning: Teleporting vehicle 'flow_W_straight.326'; waited too long (jam), lane='E0_1', time=2371.00.
+Warning: Vehicle 'flow_W_straight.326' ends teleporting on edge 'E1', time=2371.00.
+Warning: Teleporting vehicle 'flow_E_straight.332'; waited too long (jam), lane='-E1_1', time=2372.00.
+Warning: Vehicle 'flow_E_straight.332' ends teleporting on edge '-E0', time=2372.00.
+Warning: Teleporting vehicle 'flow_E_straight.325'; waited too long (jam), lane='-E1_0', time=2373.00.
+Warning: Vehicle 'flow_E_straight.325' ends teleporting on edge '-E0', time=2373.00.
+Warning: Teleporting vehicle 'flow_W_straight.322'; waited too long (jam), lane='E0_0', time=2374.00.
+Warning: Vehicle 'flow_W_straight.322' ends teleporting on edge 'E1', time=2374.00.
+Warning: Teleporting vehicle 'flow_W_left.90'; waited too long (yield), lane=':J1_17_0', time=2615.00.
+Warning: Vehicle 'flow_W_left.90' ends teleporting on edge '-E2', time=2615.00.
+Warning: Teleporting vehicle 'flow_S_left.63'; waited too long (yield), lane=':J1_13_0', time=2622.00.
+Warning: Vehicle 'flow_S_left.63' ends teleporting on edge '-E0', time=2622.00.
+Warning: Teleporting vehicle 'flow_N_straight.235'; waited too long (jam), lane='E2_2', time=2626.00.
+Warning: Vehicle 'flow_N_straight.235' ends teleporting on edge 'E3', time=2626.00.
+Warning: Teleporting vehicle 'flow_N_straight.234'; waited too long (jam), lane='E2_1', time=2627.00.
+Warning: Vehicle 'flow_N_straight.234' ends teleporting on edge 'E3', time=2627.00.
+Warning: Teleporting vehicle 'flow_N_straight.241'; waited too long (jam), lane='E2_0', time=2636.00.
+Warning: Vehicle 'flow_N_straight.241' ends teleporting on edge 'E3', time=2636.00.
+Warning: Teleporting vehicle 'flow_N_left.52'; waited too long (yield), lane=':J1_4_0', time=2654.00.
+Warning: Vehicle 'flow_N_left.52' ends teleporting on edge 'E1', time=2654.00.
+Warning: Teleporting vehicle 'flow_E_left.90'; waited too long (yield), lane=':J1_8_0', time=2656.00.
+Warning: Vehicle 'flow_E_left.90' ends teleporting on edge 'E3', time=2656.00.
+Warning: Teleporting vehicle 'flow_W_straight.327'; waited too long (jam), lane='E0_1', time=2675.00.
+Warning: Vehicle 'flow_W_straight.327' ends teleporting on edge 'E1', time=2675.00.
+Warning: Teleporting vehicle 'flow_E_straight.334'; waited too long (jam), lane='-E1_1', time=2677.00.
+Warning: Vehicle 'flow_E_straight.334' ends teleporting on edge '-E0', time=2677.00.
+Warning: Teleporting vehicle 'flow_W_straight.325'; waited too long (jam), lane='E0_0', time=2681.00.
+Warning: Teleporting vehicle 'flow_E_straight.328'; waited too long (jam), lane='-E1_0', time=2681.00.
+Warning: Vehicle 'flow_W_straight.325' ends teleporting on edge 'E1', time=2681.00.
+Warning: Vehicle 'flow_E_straight.328' ends teleporting on edge '-E0', time=2681.00.
+Warning: Teleporting vehicle 'flow_S_straight.322'; waited too long (jam), lane='-E3_2', time=2716.00.
+Warning: Teleporting vehicle 'flow_S_straight.320'; waited too long (jam), lane='-E3_0', time=2716.00.
+Warning: Vehicle 'flow_S_straight.320' ends teleporting on edge '-E2', time=2716.00.
+Warning: Vehicle 'flow_S_straight.322' ends teleporting on edge '-E2', time=2716.00.
+Warning: Teleporting vehicle 'flow_S_straight.316'; waited too long (jam), lane='-E3_1', time=2717.00.
+Warning: Vehicle 'flow_S_straight.316' ends teleporting on edge '-E2', time=2717.00.
+Warning: Teleporting vehicle 'flow_S_left.64'; waited too long (yield), lane=':J1_13_0', time=2926.00.
+Warning: Vehicle 'flow_S_left.64' ends teleporting on edge '-E0', time=2926.00.
+Warning: Teleporting vehicle 'flow_N_straight.238'; waited too long (jam), lane='E2_2', time=2931.00.
+Warning: Vehicle 'flow_N_straight.238' ends teleporting on edge 'E3', time=2931.00.
+Warning: Teleporting vehicle 'flow_N_straight.237'; waited too long (jam), lane='E2_1', time=2933.00.
+Warning: Vehicle 'flow_N_straight.237' ends teleporting on edge 'E3', time=2933.00.
+Warning: Teleporting vehicle 'flow_N_straight.245'; waited too long (jam), lane='E2_0', time=2943.00.
+Warning: Vehicle 'flow_N_straight.245' ends teleporting on edge 'E3', time=2943.00.
+Warning: Teleporting vehicle 'flow_N_left.53'; waited too long (yield), lane=':J1_4_0', time=2960.00.
+Warning: Vehicle 'flow_N_left.53' ends teleporting on edge 'E1', time=2960.00.
+Warning: Teleporting vehicle 'flow_E_left.91'; waited too long (yield), lane=':J1_8_0', time=2962.00.
+Warning: Vehicle 'flow_E_left.91' ends teleporting on edge 'E3', time=2962.00.
+Warning: Teleporting vehicle 'flow_E_straight.336'; waited too long (jam), lane='-E1_1', time=2983.00.
+Warning: Vehicle 'flow_E_straight.336' ends teleporting on edge '-E0', time=2983.00.
+Warning: Teleporting vehicle 'flow_E_straight.330'; waited too long (jam), lane='-E1_0', time=2986.00.
+Warning: Vehicle 'flow_E_straight.330' ends teleporting on edge '-E0', time=2986.00.
+Warning: Vehicle 'flow_S_left.29' performs emergency braking on lane ':J1_13_0' with decel=9.00, wished=4.50, severity=1.00, time=807.00.
+Warning: Teleporting vehicle 'flow_W_left.75'; waited too long (yield), lane=':J1_17_0', time=1503.00.
+Warning: Teleporting vehicle 'flow_E_left.72'; waited too long (yield), lane=':J1_8_0', time=1503.00.
+Warning: Vehicle 'flow_W_left.75' ends teleporting on edge '-E2', time=1503.00.
+Warning: Vehicle 'flow_E_left.72' ends teleporting on edge 'E3', time=1503.00.
+Warning: Teleporting vehicle 'flow_S_left.42'; waited too long (yield), lane=':J1_13_0', time=1506.00.
+Warning: Vehicle 'flow_S_left.42' ends teleporting on edge '-E0', time=1506.00.
+Warning: Vehicle 'flow_N_left.48' performs emergency braking on lane ':J1_4_0' with decel=9.00, wished=4.50, severity=1.00, time=1711.00.
+Warning: Vehicle 'flow_S_left.117' performs emergency braking on lane ':J1_13_0' with decel=9.00, wished=4.50, severity=1.00, time=3207.00.
+Pair 11/15 evaluation_ew_heavy_01_4800 seed=3010 queue: 198.093 -> 107.513; completed: 2760 -> 4021
+Warning: Teleporting vehicle 'flow_W_left.5'; waited too long (yield), lane=':J1_17_0', time=403.00.
+Warning: Teleporting vehicle 'flow_E_left.5'; waited too long (yield), lane=':J1_8_0', time=403.00.
+Warning: Vehicle 'flow_W_left.5' ends teleporting on edge '-E2', time=403.00.
+Warning: Vehicle 'flow_E_left.5' ends teleporting on edge 'E3', time=403.00.
+Warning: Teleporting vehicle 'flow_S_left.1'; waited too long (yield), lane=':J1_13_0', time=406.00.
+Warning: Vehicle 'flow_S_left.1' ends teleporting on edge '-E0', time=406.00.
+Warning: Teleporting vehicle 'flow_W_left.36'; waited too long (yield), lane=':J1_17_0', time=1202.00.
+Warning: Vehicle 'flow_W_left.36' ends teleporting on edge '-E2', time=1202.00.
+Warning: Teleporting vehicle 'flow_E_left.36'; waited too long (yield), lane=':J1_8_0', time=1203.00.
+Warning: Vehicle 'flow_E_left.36' ends teleporting on edge 'E3', time=1203.00.
+Warning: Teleporting vehicle 'flow_S_left.25'; waited too long (yield), lane=':J1_13_0', time=1205.00.
+Warning: Vehicle 'flow_S_left.25' ends teleporting on edge '-E0', time=1205.00.
+Warning: Teleporting vehicle 'flow_W_left.49'; waited too long (yield), lane=':J1_17_0', time=1702.00.
+Warning: Vehicle 'flow_W_left.49' ends teleporting on edge '-E2', time=1702.00.
+Warning: Teleporting vehicle 'flow_E_left.48'; waited too long (yield), lane=':J1_8_0', time=1703.00.
+Warning: Vehicle 'flow_E_left.48' ends teleporting on edge 'E3', time=1703.00.
+Warning: Teleporting vehicle 'flow_S_left.34'; waited too long (yield), lane=':J1_13_0', time=1706.00.
+Warning: Vehicle 'flow_S_left.34' ends teleporting on edge '-E0', time=1706.00.
+Warning: Teleporting vehicle 'flow_E_left.60'; waited too long (yield), lane=':J1_8_0', time=2202.00.
+Warning: Vehicle 'flow_E_left.60' ends teleporting on edge 'E3', time=2202.00.
+Warning: Teleporting vehicle 'flow_W_left.62'; waited too long (yield), lane=':J1_17_0', time=2203.00.
+Warning: Vehicle 'flow_W_left.62' ends teleporting on edge '-E2', time=2203.00.
+Warning: Teleporting vehicle 'flow_S_left.43'; waited too long (yield), lane=':J1_13_0', time=2206.00.
+Warning: Vehicle 'flow_S_left.43' ends teleporting on edge '-E0', time=2206.00.
+Warning: Teleporting vehicle 'flow_E_left.95'; waited too long (yield), lane=':J1_8_0', time=3103.00.
+Warning: Vehicle 'flow_E_left.95' ends teleporting on edge 'E3', time=3103.00.
+Warning: Teleporting vehicle 'flow_S_left.82'; waited too long (yield), lane=':J1_13_0', time=3105.00.
+Warning: Vehicle 'flow_S_left.82' ends teleporting on edge '-E0', time=3105.00.
+Warning: Teleporting vehicle 'flow_W_left.102'; waited too long (yield), lane=':J1_17_0', time=3106.00.
+Warning: Vehicle 'flow_W_left.102' ends teleporting on edge '-E2', time=3106.00.
+Warning: Teleporting vehicle 'flow_E_left.10'; waited too long (yield), lane=':J1_8_0', time=502.00.
+Warning: Vehicle 'flow_E_left.10' ends teleporting on edge 'E3', time=502.00.
+Warning: Teleporting vehicle 'flow_W_left.11'; waited too long (yield), lane=':J1_17_0', time=503.00.
+Warning: Vehicle 'flow_W_left.11' ends teleporting on edge '-E2', time=503.00.
+Warning: Teleporting vehicle 'flow_S_left.4'; waited too long (yield), lane=':J1_13_0', time=504.00.
+Warning: Vehicle 'flow_S_left.4' ends teleporting on edge '-E0', time=504.00.
+Warning: Vehicle 'flow_N_left.16' performs emergency braking on lane ':J1_4_0' with decel=9.00, wished=4.50, severity=1.00, time=709.00.
+Warning: Teleporting vehicle 'flow_W_left.72'; waited too long (yield), lane=':J1_17_0', time=1803.00.
+Warning: Teleporting vehicle 'flow_E_left.72'; waited too long (yield), lane=':J1_8_0', time=1803.00.
+Warning: Vehicle 'flow_W_left.72' ends teleporting on edge '-E2', time=1803.00.
+Warning: Vehicle 'flow_E_left.72' ends teleporting on edge 'E3', time=1803.00.
+Warning: Teleporting vehicle 'flow_S_left.43'; waited too long (yield), lane=':J1_13_0', time=1805.00.
+Warning: Vehicle 'flow_S_left.43' ends teleporting on edge '-E0', time=1805.00.
+Warning: Teleporting vehicle 'flow_W_left.161'; waited too long (yield), lane=':J1_17_0', time=3502.00.
+Warning: Vehicle 'flow_W_left.161' ends teleporting on edge '-E2', time=3502.00.
+Warning: Teleporting vehicle 'flow_E_left.159'; waited too long (yield), lane=':J1_8_0', time=3504.00.
+Warning: Vehicle 'flow_E_left.159' ends teleporting on edge 'E3', time=3504.00.
+Warning: Teleporting vehicle 'flow_S_left.94'; waited too long (yield), lane=':J1_13_0', time=3505.00.
+Warning: Vehicle 'flow_S_left.94' ends teleporting on edge '-E0', time=3505.00.
+Warning: Teleporting vehicle 'flow_S_straight.437'; waited too long (jam), lane='-E3_0', time=3516.00.
+Warning: Vehicle 'flow_S_straight.437' ends teleporting on edge '-E2', time=3516.00.
+Warning: Teleporting vehicle 'flow_N_straight.391'; waited too long (jam), lane='E2_2', time=3517.00.
+Warning: Teleporting vehicle 'flow_N_straight.389'; waited too long (jam), lane='E2_1', time=3517.00.
+Warning: Teleporting vehicle 'flow_S_straight.439'; waited too long (jam), lane='-E3_2', time=3517.00.
+Warning: Teleporting vehicle 'flow_N_straight.390'; waited too long (jam), lane='E2_0', time=3517.00.
+Warning: Vehicle 'flow_N_straight.389' ends teleporting on edge 'E3', time=3517.00.
+Warning: Vehicle 'flow_N_straight.390' ends teleporting on edge 'E3', time=3517.00.
+Warning: Vehicle 'flow_S_straight.439' ends teleporting on edge '-E2', time=3517.00.
+Warning: Vehicle 'flow_N_straight.391' ends teleporting on edge 'E3', time=3517.00.
+Warning: Teleporting vehicle 'flow_S_straight.438'; waited too long (jam), lane='-E3_1', time=3518.00.
+Warning: Vehicle 'flow_S_straight.438' ends teleporting on edge '-E2', time=3518.00.
+Warning: Teleporting vehicle 'flow_E_straight.799'; waited too long (jam), lane='-E1_1', time=3556.00.
+Warning: Vehicle 'flow_E_straight.799' ends teleporting on edge '-E0', time=3556.00.
+Warning: Teleporting vehicle 'flow_W_straight.807'; waited too long (jam), lane='E0_1', time=3557.00.
+Warning: Teleporting vehicle 'flow_E_straight.793'; waited too long (jam), lane='-E1_0', time=3557.00.
+Warning: Vehicle 'flow_W_straight.807' ends teleporting on edge 'E1', time=3557.00.
+Warning: Vehicle 'flow_E_straight.793' ends teleporting on edge '-E0', time=3557.00.
+Warning: Teleporting vehicle 'flow_W_straight.800'; waited too long (jam), lane='E0_0', time=3560.00.
+Warning: Vehicle 'flow_W_straight.800' ends teleporting on edge 'E1', time=3560.00.
+Pair 12/15 evaluation_ew_heavy_02_4800 seed=3011 queue: 158.222 -> 132.429; completed: 2748 -> 3461
+Warning: Teleporting vehicle 'flow_W_left.78'; waited too long (yield), lane=':J1_17_0', time=1503.00.
+Warning: Teleporting vehicle 'flow_E_left.73'; waited too long (yield), lane=':J1_8_0', time=1503.00.
+Warning: Vehicle 'flow_E_left.73' ends teleporting on edge 'E3', time=1503.00.
+Warning: Vehicle 'flow_W_left.78' ends teleporting on edge '-E2', time=1503.00.
+Warning: Teleporting vehicle 'flow_S_left.31'; waited too long (yield), lane=':J1_13_0', time=1506.00.
+Warning: Vehicle 'flow_S_left.31' ends teleporting on edge '-E0', time=1506.00.
+Warning: Teleporting vehicle 'flow_W_left.54'; waited too long (yield), lane=':J1_17_0', time=1203.00.
+Warning: Teleporting vehicle 'flow_E_left.54'; waited too long (yield), lane=':J1_8_0', time=1203.00.
+Warning: Vehicle 'flow_E_left.54' ends teleporting on edge 'E3', time=1203.00.
+Warning: Vehicle 'flow_W_left.54' ends teleporting on edge '-E2', time=1203.00.
+Warning: Teleporting vehicle 'flow_S_left.22'; waited too long (yield), lane=':J1_13_0', time=1207.00.
+Warning: Vehicle 'flow_S_left.22' ends teleporting on edge '-E0', time=1207.00.
+Warning: Teleporting vehicle 'flow_E_left.99'; waited too long (yield), lane=':J1_8_0', time=2202.00.
+Warning: Vehicle 'flow_E_left.99' ends teleporting on edge 'E3', time=2202.00.
+Warning: Teleporting vehicle 'flow_W_left.98'; waited too long (yield), lane=':J1_17_0', time=2204.00.
+Warning: Vehicle 'flow_W_left.98' ends teleporting on edge '-E2', time=2204.00.
+Warning: Teleporting vehicle 'flow_S_left.49'; waited too long (yield), lane=':J1_13_0', time=2206.00.
+Warning: Vehicle 'flow_S_left.49' ends teleporting on edge '-E0', time=2206.00.
+Warning: Teleporting vehicle 'flow_E_left.124'; waited too long (yield), lane=':J1_8_0', time=2902.00.
+Warning: Vehicle 'flow_E_left.124' ends teleporting on edge 'E3', time=2902.00.
+Warning: Teleporting vehicle 'flow_W_left.123'; waited too long (yield), lane=':J1_17_0', time=2903.00.
+Warning: Vehicle 'flow_W_left.123' ends teleporting on edge '-E2', time=2903.00.
+Warning: Teleporting vehicle 'flow_S_left.66'; waited too long (yield), lane=':J1_13_0', time=2907.00.
+Warning: Vehicle 'flow_S_left.66' ends teleporting on edge '-E0', time=2907.00.
+Warning: Teleporting vehicle 'flow_E_left.142'; waited too long (yield), lane=':J1_8_0', time=3502.00.
+Warning: Vehicle 'flow_E_left.142' ends teleporting on edge 'E3', time=3502.00.
+Warning: Teleporting vehicle 'flow_W_left.141'; waited too long (yield), lane=':J1_17_0', time=3503.00.
+Warning: Vehicle 'flow_W_left.141' ends teleporting on edge '-E2', time=3503.00.
+Warning: Teleporting vehicle 'flow_S_left.79'; waited too long (yield), lane=':J1_13_0', time=3506.00.
+Warning: Vehicle 'flow_S_left.79' ends teleporting on edge '-E0', time=3506.00.
+Pair 13/15 evaluation_ew_heavy_03_4800 seed=3012 queue: 99.824 -> 133.864; completed: 3433 -> 3162
+Warning: Teleporting vehicle 'flow_E_left.88'; waited too long (yield), lane=':J1_8_0', time=1702.00.
+Warning: Vehicle 'flow_E_left.88' ends teleporting on edge 'E3', time=1702.00.
+Warning: Teleporting vehicle 'flow_W_left.89'; waited too long (yield), lane=':J1_17_0', time=1704.00.
+Warning: Vehicle 'flow_W_left.89' ends teleporting on edge '-E2', time=1704.00.
+Warning: Teleporting vehicle 'flow_S_left.40'; waited too long (yield), lane=':J1_13_0', time=1705.00.
+Warning: Vehicle 'flow_S_left.40' ends teleporting on edge '-E0', time=1705.00.
+Warning: Teleporting vehicle 'flow_S_straight.228'; waited too long (yield), lane='-E3_0', time=2136.00.
+Warning: Vehicle 'flow_S_straight.228' ends teleporting on edge '-E2', time=2136.00.
+Warning: Teleporting vehicle 'flow_E_left.99'; waited too long (yield), lane=':J1_8_0', time=2202.00.
+Warning: Vehicle 'flow_E_left.99' ends teleporting on edge 'E3', time=2202.00.
+Warning: Teleporting vehicle 'flow_W_left.101'; waited too long (yield), lane=':J1_17_0', time=2203.00.
+Warning: Vehicle 'flow_W_left.101' ends teleporting on edge '-E2', time=2203.00.
+Warning: Teleporting vehicle 'flow_S_left.47'; waited too long (yield), lane=':J1_13_0', time=2206.00.
+Warning: Vehicle 'flow_S_left.47' ends teleporting on edge '-E0', time=2206.00.
+Warning: Teleporting vehicle 'flow_E_left.105'; waited too long (yield), lane=':J1_8_0', time=2602.00.
+Warning: Vehicle 'flow_E_left.105' ends teleporting on edge 'E3', time=2602.00.
+Warning: Teleporting vehicle 'flow_W_left.107'; waited too long (yield), lane=':J1_17_0', time=2604.00.
+Warning: Vehicle 'flow_W_left.107' ends teleporting on edge '-E2', time=2604.00.
+Warning: Teleporting vehicle 'flow_S_left.50'; waited too long (yield), lane=':J1_13_0', time=2606.00.
+Warning: Vehicle 'flow_S_left.50' ends teleporting on edge '-E0', time=2606.00.
+Pair 14/15 evaluation_ew_heavy_04_4800 seed=3013 queue: 78.469 -> 158.584; completed: 3925 -> 3723
+Warning: Teleporting vehicle 'flow_W_left.31'; waited too long (yield), lane=':J1_17_0', time=803.00.
+Warning: Vehicle 'flow_W_left.31' ends teleporting on edge '-E2', time=803.00.
+Warning: Teleporting vehicle 'flow_E_left.29'; waited too long (yield), lane=':J1_8_0', time=804.00.
+Warning: Teleporting vehicle 'flow_N_left.13'; waited too long (yield), lane=':J1_4_0', time=804.00.
+Warning: Vehicle 'flow_E_left.29' ends teleporting on edge 'E3', time=804.00.
+Warning: Vehicle 'flow_N_left.13' ends teleporting on edge 'E1', time=804.00.
+Warning: Teleporting vehicle 'flow_S_left.12'; waited too long (yield), lane=':J1_13_0', time=806.00.
+Warning: Vehicle 'flow_S_left.12' ends teleporting on edge '-E0', time=806.00.
+Warning: Teleporting vehicle 'flow_W_left.81'; waited too long (yield), lane=':J1_17_0', time=1903.00.
+Warning: Teleporting vehicle 'flow_E_left.80'; waited too long (yield), lane=':J1_8_0', time=1903.00.
+Warning: Vehicle 'flow_E_left.80' ends teleporting on edge 'E3', time=1903.00.
+Warning: Vehicle 'flow_W_left.81' ends teleporting on edge '-E2', time=1903.00.
+Warning: Teleporting vehicle 'flow_S_left.41'; waited too long (yield), lane=':J1_13_0', time=1906.00.
+Warning: Vehicle 'flow_S_left.41' ends teleporting on edge '-E0', time=1906.00.
+Warning: Teleporting vehicle 'flow_W_left.112'; waited too long (yield), lane=':J1_17_0', time=2704.00.
+Warning: Teleporting vehicle 'flow_E_left.111'; waited too long (yield), lane=':J1_8_0', time=2704.00.
+Warning: Vehicle 'flow_E_left.111' ends teleporting on edge 'E3', time=2704.00.
+Warning: Vehicle 'flow_W_left.112' ends teleporting on edge '-E2', time=2704.00.
+Warning: Teleporting vehicle 'flow_S_left.63'; waited too long (yield), lane=':J1_13_0', time=2706.00.
+Warning: Vehicle 'flow_S_left.63' ends teleporting on edge '-E0', time=2706.00.
+Warning: Teleporting vehicle 'flow_W_left.143'; waited too long (yield), lane=':J1_17_0', time=3502.00.
+Warning: Vehicle 'flow_W_left.143' ends teleporting on edge '-E2', time=3502.00.
+Warning: Teleporting vehicle 'flow_E_left.144'; waited too long (yield), lane=':J1_8_0', time=3503.00.
+Warning: Vehicle 'flow_E_left.144' ends teleporting on edge 'E3', time=3503.00.
+Warning: Teleporting vehicle 'flow_S_left.84'; waited too long (yield), lane=':J1_13_0', time=3505.00.
+Warning: Vehicle 'flow_S_left.84' ends teleporting on edge '-E0', time=3505.00.
+Warning: Teleporting vehicle 'flow_W_left.23'; waited too long (yield), lane=':J1_17_0', time=702.00.
+Warning: Teleporting vehicle 'flow_E_left.24'; waited too long (yield), lane=':J1_8_0', time=702.00.
+Warning: Vehicle 'flow_E_left.24' ends teleporting on edge 'E3', time=702.00.
+Warning: Vehicle 'flow_W_left.23' ends teleporting on edge '-E2', time=702.00.
+Warning: Teleporting vehicle 'flow_S_left.9'; waited too long (yield), lane=':J1_13_0', time=704.00.
+Warning: Vehicle 'flow_S_left.9' ends teleporting on edge '-E0', time=704.00.
+Warning: Teleporting vehicle 'flow_W_left.39'; waited too long (yield), lane=':J1_17_0', time=1303.00.
+Warning: Teleporting vehicle 'flow_E_left.41'; waited too long (yield), lane=':J1_8_0', time=1303.00.
+Warning: Vehicle 'flow_W_left.39' ends teleporting on edge '-E2', time=1303.00.
+Warning: Vehicle 'flow_E_left.41' ends teleporting on edge 'E3', time=1303.00.
+Warning: Teleporting vehicle 'flow_S_left.23'; waited too long (yield), lane=':J1_13_0', time=1305.00.
+Warning: Vehicle 'flow_S_left.23' ends teleporting on edge '-E0', time=1305.00.
+Warning: Vehicle 'flow_S_left.53' performs emergency braking on lane ':J1_13_0' with decel=9.00, wished=4.50, severity=1.00, time=2005.00.
+Warning: Teleporting vehicle 'flow_E_left.94'; waited too long (yield), lane=':J1_8_0', time=2503.00.
+Warning: Vehicle 'flow_E_left.94' ends teleporting on edge 'E3', time=2503.00.
+Warning: Teleporting vehicle 'flow_W_left.91'; waited too long (yield), lane=':J1_17_0', time=2504.00.
+Warning: Vehicle 'flow_W_left.91' ends teleporting on edge '-E2', time=2504.00.
+Warning: Teleporting vehicle 'flow_S_left.57'; waited too long (yield), lane=':J1_13_0', time=2505.00.
+Warning: Vehicle 'flow_S_left.57' ends teleporting on edge '-E0', time=2505.00.
+Pair 15/15 evaluation_ew_heavy_05_4800 seed=3014 queue: 139.407 -> 135.427; completed: 2898 -> 3654
+[
+  {
+    "traffic_demand_vehicles_per_hour": 1200,
+    "cases_per_controller": 15,
+    "baseline_average_queue": 7.078388888888889,
+    "q_learning_400_average_queue": 6.932277777777778,
+    "baseline_average_waiting_time": 21.332833333333333,
+    "q_learning_400_average_waiting_time": 20.900333333333332,
+    "baseline_longest_waiting_time": 68.0,
+    "q_learning_400_longest_waiting_time": 78.0,
+    "baseline_completed_trips": 1188.6666666666667,
+    "q_learning_400_completed_trips": 1188.8
+  },
+  {
+    "traffic_demand_vehicles_per_hour": 2400,
+    "cases_per_controller": 15,
+    "baseline_average_queue": 14.941,
+    "q_learning_400_average_queue": 15.437333333333333,
+    "baseline_average_waiting_time": 22.765694444444446,
+    "q_learning_400_average_waiting_time": 23.544194444444443,
+    "baseline_longest_waiting_time": 68.0,
+    "q_learning_400_longest_waiting_time": 110.0,
+    "baseline_completed_trips": 2370.2,
+    "q_learning_400_completed_trips": 2367.4
+  },
+  {
+    "traffic_demand_vehicles_per_hour": 4800,
+    "cases_per_controller": 15,
+    "baseline_average_queue": 80.62087037037037,
+    "q_learning_400_average_queue": 106.3665,
+    "baseline_average_waiting_time": 79.51738062783278,
+    "q_learning_400_average_waiting_time": 94.97436888319663,
+    "baseline_longest_waiting_time": 1502.0,
+    "q_learning_400_longest_waiting_time": 1001.0,
+    "baseline_completed_trips": 4137.0,
+    "q_learning_400_completed_trips": 4051.4
+  }
+]

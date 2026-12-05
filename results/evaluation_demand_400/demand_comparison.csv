@@ -1,0 +1,4 @@
+traffic_demand_vehicles_per_hour,cases_per_controller,baseline_average_queue,q_learning_400_average_queue,baseline_average_waiting_time,q_learning_400_average_waiting_time,baseline_longest_waiting_time,q_learning_400_longest_waiting_time,baseline_completed_trips,q_learning_400_completed_trips
+1200,15,7.078388888888889,6.932277777777778,21.332833333333333,20.900333333333332,68.0,78.0,1188.6666666666667,1188.8
+2400,15,14.941,15.437333333333333,22.765694444444446,23.544194444444443,68.0,110.0,2370.2,2367.4
+4800,15,80.62087037037037,106.3665,79.51738062783278,94.97436888319663,1502.0,1001.0,4137.0,4051.4

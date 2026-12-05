@@ -31,7 +31,7 @@ class SUMOEnvironment:
             "west": ("E0_0", "E0_1", "E0_2"),
         }
 
-    def reset(self, route_file, seed, gui=False):
+    def reset(self, route_file, seed, gui=False, tripinfo_output=None):
         """Start an episode with the chosen demand and seed; return the initial state.
 
         Set gui=True to display SUMO's graphical interface.
@@ -47,6 +47,8 @@ class SUMOEnvironment:
             "--step-length", str(SIMULATION_STEP_SECONDS),
             "--start",
             "--no-step-log", "true",
+            *(["--tripinfo-output", str(tripinfo_output),
+               "--tripinfo-output.write-unfinished", "true"] if tripinfo_output else []),
             # Let close/reset finish without SUMO-GUI's termination dialog.
             *(["--quit-on-end", "true"] if gui else []),
         ])
