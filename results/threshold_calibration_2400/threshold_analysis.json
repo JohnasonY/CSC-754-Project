@@ -1,0 +1,58 @@
+{
+  "status": "complete",
+  "thresholds": {
+    "legacy": [
+      1.5,
+      2.2
+    ],
+    "candidate": [
+      1.5,
+      3.0,
+      5.0
+    ],
+    "middle_3_25": [
+      1.5,
+      3.25,
+      5.0
+    ],
+    "middle_3_5": [
+      1.5,
+      3.5,
+      5.0
+    ],
+    "middle_3_75": [
+      1.5,
+      3.75,
+      5.0
+    ],
+    "recommended": [
+      1.5,
+      3.5,
+      5.5
+    ],
+    "upper_6": [
+      1.5,
+      3.5,
+      6.0
+    ],
+    "five_levels": [
+      1.5,
+      2.2,
+      3.5,
+      5.5
+    ]
+  },
+  "sources_sha256": {
+    "results\\state_validation\\cycles.csv": "56ba7d1fb9079c8902a7c86dd535565be7b4e6865c6f3ad3cc24dc409eadacf3",
+    "results\\threshold_calibration_2400\\cycles.csv": "3b0d7b84fcb4fc34574f1b6e6250e41388bef39c26a85f0e11dc858b07336bfd",
+    "results\\demand_screening_3000_3600\\cycles.csv": "80cf7f47900dafc1ca8320554f08c72585cc4ab8e1bb8e36d38e92bc496ce07f",
+    "results\\demand_screening_3000_3600\\ew_followup\\cycles.csv": "512544e0284b699a00e58ea0f944311ccd5cb6c65e34590d67073180de789cbe"
+  },
+  "cycles": 2448,
+  "script_sha256": "610d1573ecd1d9d913462c02c0fca4b72670aab45317f985a7c9af36bc13db03",
+  "direction_metric": "For cycles with absolute NS-minus-EW per-approach average queue >=0.5 vehicles, compare sign of that difference before and after encoding. Ties after encoding lose the directional sign. This is an information-retention diagnostic, not an optimal-action label.",
+  "weighting": "Each summary is separate by demand and pattern. Initial low-demand traces use one seed per plan, medium three per plan, high three per plan plus five extra EW-favoring seeds. Do not interpret pooled rows as equally sampled demand levels.",
+  "limitations": "Threshold selection uses development traces with deterministic planned arrivals and fixed timing plans. No switching-policy trajectories, new learned-policy performance, held-out final evaluation or proof of optimal thresholds.",
+  "active_configuration_changed": false,
+  "training_started": false
+}

@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='utf-8'?>
+<configuration>
+    <input>
+        <net-file value="../../../models/networks/intersection_fixed_trafficLight.net.xml" />
+        <route-files value="3600_ew_heavy_02.rou.xml" />
+    </input>
+    <time>
+        <begin value="0" />
+        <end value="3600" />
+        <step-length value="1" />
+    </time>
+    <random_number>
+        <seed value="5041" />
+    </random_number>
+    <processing>
+        <time-to-teleport value="-1" />
+    </processing>
+</configuration>

@@ -1,0 +1,52 @@
+{
+  "status": "complete",
+  "started_at_utc": "2026-12-16T01:05:17.206944+00:00",
+  "thresholds": [
+    1.5,
+    3.5,
+    5.5
+  ],
+  "q_shape": [
+    256,
+    3
+  ],
+  "episodes_requested": 360,
+  "episodes_completed": 360,
+  "learning_rate": 0.1,
+  "discount_factor": 0.95,
+  "epsilon_start": 1.0,
+  "epsilon_min": 0.05,
+  "epsilon_decay": 0.99,
+  "selection": "Lowest mean validation average_queue over all 18 equally weighted cases; tie: highest completed trips; then earlier episode.",
+  "protected_inputs": {
+    "E:\\WebFullStack\\CSC 754\\CSC-754-Project\\models\\networks\\intersection_fixed_trafficLight.net.xml": "6f2ea3d8328cf9619630b19cef470a0239fa943c83e1098939beeb34fd40ca95",
+    "E:\\WebFullStack\\CSC 754\\CSC-754-Project\\config.py": "9e81bd8dda94a7ff1ddf3c22b31f15e23be16b066e070031effeb97fe40de168",
+    "E:\\WebFullStack\\CSC 754\\CSC-754-Project\\models\\routes\\balanced.rou.xml": "7a89c5165bb249773cfb54cf9dda454b4f7e04efd6b2cc36eec774a38c5b7540",
+    "E:\\WebFullStack\\CSC 754\\CSC-754-Project\\models\\routes\\ns_heavy.rou.xml": "e0d56ad0f82c3e21e0c240c84a0f8fd893c1b5888f0517b4980af557087b8dac",
+    "E:\\WebFullStack\\CSC 754\\CSC-754-Project\\models\\routes\\ew_heavy.rou.xml": "c7806af91e548ee6bd819310eafdb8df15333d1335eac927ab409e76c977c3a3",
+    "E:\\WebFullStack\\CSC 754\\CSC-754-Project\\Q-tables\\q_table.npy": "133f7ba45103d19f094ee4da9dd1e5ff016404b3d25ff7ce45b4189cc20c5898",
+    "E:\\WebFullStack\\CSC 754\\CSC-754-Project\\Q-tables\\q_table_200_episodes.npy": "133f7ba45103d19f094ee4da9dd1e5ff016404b3d25ff7ce45b4189cc20c5898",
+    "E:\\WebFullStack\\CSC 754\\CSC-754-Project\\Q-tables\\q_table_400_episodes.npy": "890d2aec58d616b8c0db1fa94e5fd64ef2c9141d392026c39b504c91b8006d06",
+    "E:\\WebFullStack\\CSC 754\\CSC-754-Project\\Q-tables\\q_table_600_episodes.npy": "d1936c904ed2fb3a5875e9717d6f9f16eade52783f050a9813eb20588079ddd9"
+  },
+  "manifest_sha256": "8a065ccbc79d4cbbffc1e8c4dd51af91048860221e69e6d56d5c23fe4b756018",
+  "script_sha256": "8cfdff88c5de482a219accdc7e136cfdb6a515b8b792cb449befa4352272047e",
+  "training_seed": 20261215,
+  "sumo_version": [
+    22,
+    "SUMO 1.28.0"
+  ],
+  "waiting_definition": "Per-departed-vehicle cumulative stopped time, including unfinished trips; excludes insertion delay. Overall is vehicle-weighted across approaches.",
+  "queue_definition": "Mean total stopped incoming vehicles sampled each second over the full hour.",
+  "max_wait_definition": "Maximum cumulative stopped time of any departed vehicle, including unfinished trips.",
+  "test_executed": false,
+  "best_checkpoint": {
+    "episode": 360,
+    "mean_queue": 26.801975308641975,
+    "mean_throughput": 2242.8333333333335,
+    "sha256": "43ecb1527d679cf43d41e793580add14984396b808045555242a4875005f0e91"
+  },
+  "protected_inputs_unchanged": true,
+  "best_table_sha256": "43ecb1527d679cf43d41e793580add14984396b808045555242a4875005f0e91",
+  "finished_at_utc": "2026-12-16T01:12:00.011058+00:00"
+}

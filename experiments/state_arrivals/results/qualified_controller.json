@@ -1,0 +1,40 @@
+{
+  "model_sha256": "eb5c61506a12c15e0886089de5cb1974b4d6ed3625c94153d776db6dbd413116",
+  "one_controller": true,
+  "q_shape": [
+    540,
+    3
+  ],
+  "state_definition": "experiments/state_arrivals/state_definition.json",
+  "state_definition_sha256": "c5d504884dbff193c7bdf088298d9c73d3b54d09aee81ccbd6666999d71ebe71",
+  "inference_agent": "experiments.state_arrivals.state.Agent",
+  "inference_environment": "experiments.state_arrivals.state.Environment",
+  "inference_action_selection": "agent.select_action(state, training=False)",
+  "training": "360-episode conservative fine-tuning of projected incumbent values; training-only conservative policy refinement; selected proposal 11.",
+  "source": {
+    "status": "complete",
+    "one_controller": true,
+    "qualified_replacement": true,
+    "incumbent_retained": false,
+    "review_candidate_label": "qualified_replacement",
+    "trial": "state_arrivals_transfer",
+    "method": "training_only_refinement",
+    "episode": 360,
+    "refinement_proposal": 11,
+    "protected_pass": true,
+    "accepted_checkpoints": 3,
+    "protected_checkpoints": 9,
+    "review_candidate_sha256": "eb5c61506a12c15e0886089de5cb1974b4d6ed3625c94153d776db6dbd413116",
+    "incumbent_model": "E:\\WebFullStack\\CSC 754\\CSC-754-Project\\experiments\\state60_balanced\\results\\best_q_table.npy",
+    "test_performance_evaluation_executed": false
+  },
+  "validation_cases": 45,
+  "protected_groups": [
+    "1200_ns_heavy",
+    "1200_ew_heavy",
+    "3600_ew_heavy"
+  ],
+  "protection_scope": "Mean queue over five validation cases per group versus incumbent. Other requested metrics are reported separately.",
+  "verdict": "All three protected means preserved, two other means improved, four other means unchanged. Five of nine below fixed-time.",
+  "final_test_performance_evaluation_executed": false
+}

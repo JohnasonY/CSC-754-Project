@@ -1,0 +1,47 @@
+Episode 9/360 epsilon=0.0956
+Episode 18/360 epsilon=0.0914
+Episode 27/360 epsilon=0.0873
+Episode 36/360 epsilon=0.0835
+Episode 45/360 epsilon=0.0798
+Episode 54/360 epsilon=0.0763
+Episode 63/360 epsilon=0.0729
+Episode 72/360 epsilon=0.0697
+Episode 81/360 epsilon=0.0666
+Episode 90/360 epsilon=0.0637
+Warning: Vehicle 'flow_S_left_3.18' performs emergency braking on lane ':J1_13_0' with decel=9.00, wished=4.50, severity=1.00, time=2308.00.
+Checkpoint {"worst_queue_change_percent": 10.252188627561411, "mean_queue_change_percent": -8.030389901012846, "improved_scenarios": 5, "all_nine_improved": false, "mean_queue": 16.827166666666667, "mean_throughput": 2342.9333333333334, "protected_pass": false, "other_six_no_regression": false, "at_least_one_other_improved": true, "accepted": false, "protected_violations": 1, "gate_violations": 2, "maximum_regression_vs_incumbent_percent": 10.238390353674516, "worst_other_six_change_percent": 10.252188627561411, "mean_other_six_change_percent": 2.4084874581232216, "episode": 90, "sha256": "5086eb1529ed76a11652173629063bfd5eb10914301eb9093014697b01a442e5"}
+Episode 99/360 epsilon=0.0609
+Episode 108/360 epsilon=0.0582
+Episode 117/360 epsilon=0.0556
+Episode 126/360 epsilon=0.0532
+Episode 135/360 epsilon=0.0508
+Episode 144/360 epsilon=0.0486
+Episode 153/360 epsilon=0.0464
+Episode 162/360 epsilon=0.0444
+Episode 171/360 epsilon=0.0424
+Warning: Vehicle 'flow_N_left_4.2' performs emergency braking on lane ':J1_4_0' with decel=9.00, wished=4.50, severity=1.00, time=2505.00.
+Episode 180/360 epsilon=0.0406
+Checkpoint {"worst_queue_change_percent": 24.048305062306987, "mean_queue_change_percent": -6.44717304880709, "improved_scenarios": 5, "all_nine_improved": false, "mean_queue": 17.19406790123457, "mean_throughput": 2335.911111111111, "protected_pass": true, "other_six_no_regression": false, "at_least_one_other_improved": true, "accepted": false, "protected_violations": 0, "gate_violations": 2, "maximum_regression_vs_incumbent_percent": 24.03278017786014, "worst_other_six_change_percent": 24.048305062306987, "mean_other_six_change_percent": 4.886394333654077, "episode": 180, "sha256": "bee304f1a426e232facfe7719da59c00cac1542dbfc6804bb8cad52f88bfef88"}
+Episode 189/360 epsilon=0.0388
+Episode 198/360 epsilon=0.0371
+Episode 207/360 epsilon=0.0354
+Episode 216/360 epsilon=0.0339
+Warning: Vehicle 'flow_S_left_1.13' performs emergency braking on lane ':J1_13_0' with decel=9.00, wished=4.50, severity=1.00, time=1006.00.
+Episode 225/360 epsilon=0.0324
+Episode 234/360 epsilon=0.0309
+Episode 243/360 epsilon=0.0296
+Episode 252/360 epsilon=0.0283
+Episode 261/360 epsilon=0.0270
+Episode 270/360 epsilon=0.0258
+Checkpoint {"worst_queue_change_percent": 7.807479641738154, "mean_queue_change_percent": -8.798985948014982, "improved_scenarios": 5, "all_nine_improved": false, "mean_queue": 16.72559259259259, "mean_throughput": 2343.8888888888887, "protected_pass": true, "other_six_no_regression": false, "at_least_one_other_improved": true, "accepted": false, "protected_violations": 0, "gate_violations": 3, "maximum_regression_vs_incumbent_percent": 6.209942357910441, "worst_other_six_change_percent": 7.807479641738154, "mean_other_six_change_percent": 2.2149756214163157, "episode": 270, "sha256": "c343c2a51866bc23f394a236565e9a8fc851e9fb3c9cd95d9be89f218b07337b"}
+Episode 279/360 epsilon=0.0247
+Episode 288/360 epsilon=0.0236
+Episode 297/360 epsilon=0.0226
+Episode 306/360 epsilon=0.0216
+Episode 315/360 epsilon=0.0206
+Episode 324/360 epsilon=0.0200
+Episode 333/360 epsilon=0.0200
+Episode 342/360 epsilon=0.0200
+Episode 351/360 epsilon=0.0200
+Episode 360/360 epsilon=0.0200
+Checkpoint {"worst_queue_change_percent": 10.891024761519626, "mean_queue_change_percent": -8.260018917507413, "improved_scenarios": 5, "all_nine_improved": false, "mean_queue": 16.840796296296297, "mean_throughput": 2344.1111111111113, "protected_pass": true, "other_six_no_regression": false, "at_least_one_other_improved": true, "accepted": false, "protected_violations": 0, "gate_violations": 2, "maximum_regression_vs_incumbent_percent": 10.877146536059389, "worst_other_six_change_percent": 10.891024761519626, "mean_other_six_change_percent": 2.845552283249096, "episode": 360, "sha256": "b20c6ff57592b16f1ecb57c90fee661db80fe4ae5b2b3fb255ae8d45d07ac165"}

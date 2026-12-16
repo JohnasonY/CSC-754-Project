@@ -1,0 +1,17 @@
+{
+  "status": "complete",
+  "one_controller": true,
+  "qualified_replacement": true,
+  "incumbent_retained": false,
+  "review_candidate_label": "qualified_replacement",
+  "trial": "state_fine_actions",
+  "method": "training_only_refinement",
+  "episode": 900,
+  "refinement_proposal": 4,
+  "protected_pass": true,
+  "accepted_checkpoints": 1,
+  "protected_checkpoints": 11,
+  "review_candidate_sha256": "50b499a5668b520d114fc2841181b10eb9836f3f16055ac4f54bdb8eb87d7c4b",
+  "incumbent_model": "E:\\WebFullStack\\CSC 754\\CSC-754-Project\\experiments\\state_arrivals\\results\\qualified_controller.npy",
+  "test_performance_evaluation_executed": false
+}

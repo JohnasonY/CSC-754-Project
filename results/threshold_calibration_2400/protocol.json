@@ -1,0 +1,87 @@
+{
+  "status": "complete",
+  "started_at_utc": "2026-12-15T05:46:13.229535+00:00",
+  "purpose": "Validate candidate state bins offline. No agent or Q-table loaded; no learning or production configuration change.",
+  "demand": 2400,
+  "seeds": [
+    4200,
+    4201,
+    4202
+  ],
+  "runs_requested": 27,
+  "runs_completed": 27,
+  "scenarios": [
+    "balanced",
+    "ns_heavy",
+    "ew_heavy"
+  ],
+  "timing_plans": {
+    "0": [
+      10,
+      30,
+      10,
+      30
+    ],
+    "1": [
+      10,
+      40,
+      10,
+      20
+    ],
+    "2": [
+      10,
+      20,
+      10,
+      40
+    ]
+  },
+  "candidate_thresholds": [
+    1.5,
+    3.0,
+    5.0
+  ],
+  "active_thresholds_unchanged": [
+    1.5,
+    2.2
+  ],
+  "raw_state_column": "Uses unchanged active thresholds. Candidate states must be computed from queue_north/south/east/west columns.",
+  "episode_seconds": 3600,
+  "cycle_seconds": 100,
+  "step_seconds": 1,
+  "initial_conditions": "Empty network, phase 0, time 0; no excluded warm-up for full-hour metrics.",
+  "teleport_recovery": "Automatic jam recovery disabled with --time-to-teleport -1; teleport starts measured each second.",
+  "analysis_policy": "Compare full-hour and post-900-second cycles; include all fixed plans and examine pattern-matched plans separately. Calibration is not a learned-policy performance test.",
+  "protected_inputs_before": {
+    "E:\\WebFullStack\\CSC 754\\CSC-754-Project\\config.py": "9e81bd8dda94a7ff1ddf3c22b31f15e23be16b066e070031effeb97fe40de168",
+    "E:\\WebFullStack\\CSC 754\\CSC-754-Project\\models\\networks\\intersection_fixed_trafficLight.net.xml": "6f2ea3d8328cf9619630b19cef470a0239fa943c83e1098939beeb34fd40ca95",
+    "E:\\WebFullStack\\CSC 754\\CSC-754-Project\\models\\routes\\balanced.rou.xml": "7a89c5165bb249773cfb54cf9dda454b4f7e04efd6b2cc36eec774a38c5b7540",
+    "E:\\WebFullStack\\CSC 754\\CSC-754-Project\\models\\routes\\ns_heavy.rou.xml": "e0d56ad0f82c3e21e0c240c84a0f8fd893c1b5888f0517b4980af557087b8dac",
+    "E:\\WebFullStack\\CSC 754\\CSC-754-Project\\models\\routes\\ew_heavy.rou.xml": "c7806af91e548ee6bd819310eafdb8df15333d1335eac927ab409e76c977c3a3",
+    "E:\\WebFullStack\\CSC 754\\CSC-754-Project\\Q-tables\\q_table.npy": "133f7ba45103d19f094ee4da9dd1e5ff016404b3d25ff7ce45b4189cc20c5898",
+    "E:\\WebFullStack\\CSC 754\\CSC-754-Project\\Q-tables\\q_table_200_episodes.npy": "133f7ba45103d19f094ee4da9dd1e5ff016404b3d25ff7ce45b4189cc20c5898",
+    "E:\\WebFullStack\\CSC 754\\CSC-754-Project\\Q-tables\\q_table_400_episodes.npy": "890d2aec58d616b8c0db1fa94e5fd64ef2c9141d392026c39b504c91b8006d06",
+    "E:\\WebFullStack\\CSC 754\\CSC-754-Project\\Q-tables\\q_table_600_episodes.npy": "d1936c904ed2fb3a5875e9717d6f9f16eade52783f050a9813eb20588079ddd9"
+  },
+  "routes": {
+    "balanced_2400.rou.xml": "fbc2c76e42545297ed2efbb777b5f25eaecb55fb32f5b008230dc107c8f8f3b7",
+    "ns_heavy_2400.rou.xml": "eae280aa5e154be02e14b6230fb9d2803247c74af80cb4efe85e022cf45c6a5f",
+    "ew_heavy_2400.rou.xml": "96e99e675b6a79c053947bd8b1db06c1ed29a302ee90e7b3736c3e80df0cee5b"
+  },
+  "workers": 4,
+  "sumo_version": "Eclipse SUMO sumo 1.28.0\n Build features: Windows-10.0.17763 AMD64 MSVC 19.51.36256.0 Release FMI Proj GUI FMT Intl SWIG Parquet Eigen\n Copyright (C) 2001-2026 German Aerospace Center (DLR) and others; https://sumo.dlr.de\n\nEclipse SUMO sumo 1.28.0 is part of SUMO.\nThis program and the accompanying materials\nare made available under the terms of the Eclipse Public License v2.0\nwhich accompanies this distribution, and is available at\nhttp://www.eclipse.org/legal/epl-v20.html\nThis program may also be made available under the following Secondary\nLicenses when the conditions for such availability set forth in the Eclipse\nPublic License 2.0 are satisfied: GNU General Public License, version 2\nor later which is available at\nhttps://www.gnu.org/licenses/old-licenses/gpl-2.0-standalone.html\nSPDX-License-Identifier: EPL-2.0 OR GPL-2.0-or-later",
+  "script_sha256": "03352576f3629111a79966495a842b74756f201b288523c3204b2fa72a0eb4ab",
+  "runner_sha256": "19eaea53a4d6b2aa431255b191da75997231ec06b43bff875939a651bf937fff",
+  "protected_inputs_after": {
+    "E:\\WebFullStack\\CSC 754\\CSC-754-Project\\config.py": "9e81bd8dda94a7ff1ddf3c22b31f15e23be16b066e070031effeb97fe40de168",
+    "E:\\WebFullStack\\CSC 754\\CSC-754-Project\\models\\networks\\intersection_fixed_trafficLight.net.xml": "6f2ea3d8328cf9619630b19cef470a0239fa943c83e1098939beeb34fd40ca95",
+    "E:\\WebFullStack\\CSC 754\\CSC-754-Project\\models\\routes\\balanced.rou.xml": "7a89c5165bb249773cfb54cf9dda454b4f7e04efd6b2cc36eec774a38c5b7540",
+    "E:\\WebFullStack\\CSC 754\\CSC-754-Project\\models\\routes\\ns_heavy.rou.xml": "e0d56ad0f82c3e21e0c240c84a0f8fd893c1b5888f0517b4980af557087b8dac",
+    "E:\\WebFullStack\\CSC 754\\CSC-754-Project\\models\\routes\\ew_heavy.rou.xml": "c7806af91e548ee6bd819310eafdb8df15333d1335eac927ab409e76c977c3a3",
+    "E:\\WebFullStack\\CSC 754\\CSC-754-Project\\Q-tables\\q_table.npy": "133f7ba45103d19f094ee4da9dd1e5ff016404b3d25ff7ce45b4189cc20c5898",
+    "E:\\WebFullStack\\CSC 754\\CSC-754-Project\\Q-tables\\q_table_200_episodes.npy": "133f7ba45103d19f094ee4da9dd1e5ff016404b3d25ff7ce45b4189cc20c5898",
+    "E:\\WebFullStack\\CSC 754\\CSC-754-Project\\Q-tables\\q_table_400_episodes.npy": "890d2aec58d616b8c0db1fa94e5fd64ef2c9141d392026c39b504c91b8006d06",
+    "E:\\WebFullStack\\CSC 754\\CSC-754-Project\\Q-tables\\q_table_600_episodes.npy": "d1936c904ed2fb3a5875e9717d6f9f16eade52783f050a9813eb20588079ddd9"
+  },
+  "protected_inputs_unchanged": true,
+  "finished_at_utc": "2026-12-15T05:49:23.396266+00:00"
+}

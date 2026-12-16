@@ -1,0 +1,18 @@
+{
+  "status": "passed",
+  "tests": 46,
+  "episodes": 360,
+  "checkpoints": 4,
+  "validation_cases": 45,
+  "selected_candidate_episode": 270,
+  "replacement_accepted": false,
+  "incumbent_retained": true,
+  "protected_pass": true,
+  "protected_violations": 0,
+  "gate_violations": 3,
+  "all_nine_below_fixed_time": false,
+  "one_controller": true,
+  "test_performance_evaluation_executed": false,
+  "original_models_unchanged": true,
+  "model_sha256": "c343c2a51866bc23f394a236565e9a8fc851e9fb3c9cd95d9be89f218b07337b"
+}

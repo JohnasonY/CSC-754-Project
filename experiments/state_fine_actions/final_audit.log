@@ -1,0 +1,17 @@
+{
+  "worst_queue_change_percent": 3.85745041587853,
+  "mean_queue_change_percent": -10.02534699415797,
+  "improved_scenarios": 5,
+  "all_nine_improved": false,
+  "mean_queue": 16.47079012345679,
+  "mean_throughput": 2344.8888888888887,
+  "protected_pass": true,
+  "other_four_no_regression": true,
+  "at_least_one_other_improved": true,
+  "accepted": true,
+  "protected_violations": 0,
+  "gate_violations": 0,
+  "maximum_regression_vs_incumbent_percent": 0.0,
+  "worst_other_four_change_percent": 3.85745041587853,
+  "mean_other_four_change_percent": 1.9096372799334278
+}

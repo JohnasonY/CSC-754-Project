@@ -1,0 +1,61 @@
+Warning: Vehicle 'flow_S_left_5.13' performs emergency braking on lane ':J1_13_0' with decel=9.00, wished=4.50, severity=1.00, time=3505.00.
+Warning: Vehicle 'flow_S_left_5.13' performs emergency braking on lane ':J1_13_0' with decel=9.00, wished=4.50, severity=1.00, time=3505.00.
+Refinement 1 / 30 state 836 commit True validation accepted False
+Warning: Vehicle 'flow_S_left_5.13' performs emergency braking on lane ':J1_13_0' with decel=9.00, wished=4.50, severity=1.00, time=3505.00.
+Refinement 2 / 30 state 572 commit True validation accepted False
+Warning: Vehicle 'flow_S_left_5.13' performs emergency braking on lane ':J1_13_0' with decel=9.00, wished=4.50, severity=1.00, time=3505.00.
+Refinement 3 / 30 state 445 commit False validation accepted not evaluated
+Warning: Vehicle 'flow_S_left_5.13' performs emergency braking on lane ':J1_13_0' with decel=9.00, wished=4.50, severity=1.00, time=3505.00.
+Refinement 4 / 30 state 318 commit True validation accepted True
+Warning: Vehicle 'flow_S_left_5.13' performs emergency braking on lane ':J1_13_0' with decel=9.00, wished=4.50, severity=1.00, time=3505.00.
+Refinement 5 / 30 state 890 commit False validation accepted not evaluated
+Warning: Vehicle 'flow_S_left_5.13' performs emergency braking on lane ':J1_13_0' with decel=9.00, wished=4.50, severity=1.00, time=3505.00.
+Refinement 6 / 30 state 208 commit True validation accepted False
+Warning: Vehicle 'flow_S_left_5.13' performs emergency braking on lane ':J1_13_0' with decel=9.00, wished=4.50, severity=1.00, time=3505.00.
+Refinement 7 / 30 state 327 commit False validation accepted not evaluated
+Warning: Vehicle 'flow_S_left_5.13' performs emergency braking on lane ':J1_13_0' with decel=9.00, wished=4.50, severity=1.00, time=3505.00.
+Refinement 8 / 30 state 642 commit True validation accepted False
+Warning: Vehicle 'flow_S_left_5.13' performs emergency braking on lane ':J1_13_0' with decel=9.00, wished=4.50, severity=1.00, time=3505.00.
+Refinement 9 / 30 state 271 commit True validation accepted False
+Warning: Vehicle 'flow_S_left_5.13' performs emergency braking on lane ':J1_13_0' with decel=9.00, wished=4.50, severity=1.00, time=3505.00.
+Refinement 10 / 30 state 781 commit False validation accepted not evaluated
+Warning: Vehicle 'flow_S_left_5.13' performs emergency braking on lane ':J1_13_0' with decel=9.00, wished=4.50, severity=1.00, time=3505.00.
+Refinement 11 / 30 state 399 commit False validation accepted not evaluated
+Warning: Vehicle 'flow_S_left_5.13' performs emergency braking on lane ':J1_13_0' with decel=9.00, wished=4.50, severity=1.00, time=3505.00.
+Refinement 12 / 30 state 207 commit True validation accepted False
+Warning: Vehicle 'flow_S_left_5.13' performs emergency braking on lane ':J1_13_0' with decel=9.00, wished=4.50, severity=1.00, time=3505.00.
+Refinement 13 / 30 state 763 commit False validation accepted not evaluated
+Warning: Vehicle 'flow_S_left_5.13' performs emergency braking on lane ':J1_13_0' with decel=9.00, wished=4.50, severity=1.00, time=3505.00.
+Refinement 14 / 30 state 9 commit True validation accepted False
+Warning: Vehicle 'flow_S_left_5.13' performs emergency braking on lane ':J1_13_0' with decel=9.00, wished=4.50, severity=1.00, time=3505.00.
+Refinement 15 / 30 state 844 commit False validation accepted not evaluated
+Warning: Vehicle 'flow_S_left_5.13' performs emergency braking on lane ':J1_13_0' with decel=9.00, wished=4.50, severity=1.00, time=3505.00.
+Refinement 16 / 30 state 458 commit False validation accepted not evaluated
+Warning: Vehicle 'flow_S_left_5.13' performs emergency braking on lane ':J1_13_0' with decel=9.00, wished=4.50, severity=1.00, time=3505.00.
+Refinement 17 / 30 state 331 commit True validation accepted False
+Warning: Vehicle 'flow_S_left_5.13' performs emergency braking on lane ':J1_13_0' with decel=9.00, wished=4.50, severity=1.00, time=3505.00.
+Refinement 18 / 30 state 899 commit True validation accepted False
+Warning: Vehicle 'flow_S_left_5.13' performs emergency braking on lane ':J1_13_0' with decel=9.00, wished=4.50, severity=1.00, time=3505.00.
+Refinement 19 / 30 state 633 commit False validation accepted not evaluated
+Warning: Vehicle 'flow_S_left_5.13' performs emergency braking on lane ':J1_13_0' with decel=9.00, wished=4.50, severity=1.00, time=3505.00.
+Refinement 20 / 30 state 700 commit False validation accepted not evaluated
+Warning: Vehicle 'flow_S_left_5.13' performs emergency braking on lane ':J1_13_0' with decel=9.00, wished=4.50, severity=1.00, time=3505.00.
+Refinement 21 / 30 state 908 commit False validation accepted not evaluated
+Warning: Vehicle 'flow_S_left_5.13' performs emergency braking on lane ':J1_13_0' with decel=9.00, wished=4.50, severity=1.00, time=3505.00.
+Refinement 22 / 30 state 336 commit False validation accepted not evaluated
+Warning: Vehicle 'flow_S_left_5.13' performs emergency braking on lane ':J1_13_0' with decel=9.00, wished=4.50, severity=1.00, time=3505.00.
+Refinement 23 / 30 state 907 commit False validation accepted not evaluated
+Warning: Vehicle 'flow_S_left_5.13' performs emergency braking on lane ':J1_13_0' with decel=9.00, wished=4.50, severity=1.00, time=3505.00.
+Refinement 24 / 30 state 324 commit False validation accepted not evaluated
+Warning: Vehicle 'flow_S_left_5.13' performs emergency braking on lane ':J1_13_0' with decel=9.00, wished=4.50, severity=1.00, time=3505.00.
+Refinement 25 / 30 state 509 commit False validation accepted not evaluated
+Warning: Vehicle 'flow_S_left_5.13' performs emergency braking on lane ':J1_13_0' with decel=9.00, wished=4.50, severity=1.00, time=3505.00.
+Refinement 26 / 30 state 1023 commit False validation accepted not evaluated
+Warning: Vehicle 'flow_S_left_5.13' performs emergency braking on lane ':J1_13_0' with decel=9.00, wished=4.50, severity=1.00, time=3505.00.
+Refinement 27 / 30 state 1033 commit False validation accepted not evaluated
+Warning: Vehicle 'flow_S_left_5.13' performs emergency braking on lane ':J1_13_0' with decel=9.00, wished=4.50, severity=1.00, time=3505.00.
+Refinement 28 / 30 state 508 commit False validation accepted not evaluated
+Warning: Vehicle 'flow_S_left_5.13' performs emergency braking on lane ':J1_13_0' with decel=9.00, wished=4.50, severity=1.00, time=3505.00.
+Refinement 29 / 30 state 462 commit False validation accepted not evaluated
+Warning: Vehicle 'flow_S_left_5.13' performs emergency braking on lane ':J1_13_0' with decel=9.00, wished=4.50, severity=1.00, time=3505.00.
+Refinement 30 / 30 state 63 commit False validation accepted not evaluated

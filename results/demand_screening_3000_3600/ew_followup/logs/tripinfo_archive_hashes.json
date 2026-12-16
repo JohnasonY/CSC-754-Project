@@ -1,0 +1,42 @@
+{
+  "3000_ew_heavy_plan2_seed4103.tripinfo.xml.gz": {
+    "uncompressed_sha256": "955bfb9692027c39a3f6c8f4bbf1222b5692bbe019a0618e17832483492ccd02",
+    "compressed_sha256": "639fb972483c202d17ce82a67597acf692359d576fa278c6b58982e21b0c1c43"
+  },
+  "3000_ew_heavy_plan2_seed4104.tripinfo.xml.gz": {
+    "uncompressed_sha256": "e7962faa1744abbdc9e0d7133a4e93798d6d15c20736290472172b854956bffa",
+    "compressed_sha256": "f2501c20b18890292c567bc8e8a1ea9e5216414dd38fd77a934cf8f4c197fd21"
+  },
+  "3000_ew_heavy_plan2_seed4105.tripinfo.xml.gz": {
+    "uncompressed_sha256": "bde4956ca771b9ad6f76bdf08cc950b422deaf9305f30303a21994935d86175c",
+    "compressed_sha256": "98b2c722dd852cba8cd26c322146f39f4e1b35400ec02f3979d01d7a8c98c6b4"
+  },
+  "3000_ew_heavy_plan2_seed4106.tripinfo.xml.gz": {
+    "uncompressed_sha256": "379befbc5601c0908ca06d80836421db2e7e5fcd897a78d28060ef3208ecf6ac",
+    "compressed_sha256": "e5efb788a464089ada60fb35e7aa1f50b5fbec912775a5be5dde29d40d47d535"
+  },
+  "3000_ew_heavy_plan2_seed4107.tripinfo.xml.gz": {
+    "uncompressed_sha256": "07752587ac7795e90a82e8ad36bd2aa941e50df65be717ef55f9d9c42d157433",
+    "compressed_sha256": "f7696d51c12a5cbef60260d2bc65668ad3c2cbd5d0f2ee95384774a7b3689d27"
+  },
+  "3600_ew_heavy_plan2_seed4103.tripinfo.xml.gz": {
+    "uncompressed_sha256": "eb562ebce9075232b0aa0006e0fd502aee6bba11796bcfbeb8b6819f9a652f3c",
+    "compressed_sha256": "2900f80cef453930593477f60953ec52953c137fe2defed1a1c40cf8a4b7f38b"
+  },
+  "3600_ew_heavy_plan2_seed4104.tripinfo.xml.gz": {
+    "uncompressed_sha256": "610e298771dd1ea30e64571dc8a0aba6a4406cb634fd944c08e9397ef63199ef",
+    "compressed_sha256": "8f261946d8a7af3cc47e3eb47b2dee4f0dad1f32b0cdbc90465349eaa7951d5c"
+  },
+  "3600_ew_heavy_plan2_seed4105.tripinfo.xml.gz": {
+    "uncompressed_sha256": "e7152d654b9bd9efd0bc9e9a939ab819fc5fd61fa8a0a1a05864363bf6127135",
+    "compressed_sha256": "ea82fe45da2c40a38fc578b636c9a0165fd18c1b0d32c57257766f8c3629724c"
+  },
+  "3600_ew_heavy_plan2_seed4106.tripinfo.xml.gz": {
+    "uncompressed_sha256": "f2ed4641305a3ad0c0718afa13bef5bee5b54e0f0828c258c786e9057c1c6959",
+    "compressed_sha256": "7b1de93ba8cd43979a3a7a4d25d19e43bd1d8fe7878c8e671052f5b5f5c28c31"
+  },
+  "3600_ew_heavy_plan2_seed4107.tripinfo.xml.gz": {
+    "uncompressed_sha256": "f7fcbfeba15e02de985e0824a020dbce632b8e0740988794a67a540148b3a6fb",
+    "compressed_sha256": "89e5ebe91e57406d6876d4a07ab33a66f724d2bb2b53c79d22c142289fd9e9e4"
+  }
+}

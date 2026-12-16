@@ -1,0 +1,39 @@
+{
+  "status": "recommended_for_fresh_training_pilot",
+  "thresholds": [
+    1.5,
+    3.5,
+    5.5
+  ],
+  "levels_per_approach": 4,
+  "approach_order": [
+    "north",
+    "south",
+    "east",
+    "west"
+  ],
+  "measurement": "Mean stopped vehicles across all incoming lanes of each approach during preceding 100-second cycle; not an end-of-cycle count or per-lane average.",
+  "categories": {
+    "0": "q < 1.5",
+    "1": "1.5 <= q < 3.5",
+    "2": "3.5 <= q < 5.5",
+    "3": "q >= 5.5"
+  },
+  "state_index": "64*north + 16*south + 4*east + west",
+  "q_table_shape": [
+    256,
+    3
+  ],
+  "initial_q_values": 0,
+  "compatibility": "Fresh table required; legacy 81-row checkpoints use different meanings.",
+  "training_started": false,
+  "active_configuration_changed": false,
+  "selection_basis": "27 new medium-demand fixed-plan runs plus existing low/high development cycles; multiple candidate cutoffs compared offline.",
+  "source_files_sha256": {
+    "results\\state_validation\\cycles.csv": "56ba7d1fb9079c8902a7c86dd535565be7b4e6865c6f3ad3cc24dc409eadacf3",
+    "results\\threshold_calibration_2400\\cycles.csv": "3b0d7b84fcb4fc34574f1b6e6250e41388bef39c26a85f0e11dc858b07336bfd",
+    "results\\demand_screening_3000_3600\\cycles.csv": "80cf7f47900dafc1ca8320554f08c72585cc4ab8e1bb8e36d38e92bc496ce07f",
+    "results\\demand_screening_3000_3600\\ew_followup\\cycles.csv": "512544e0284b699a00e58ea0f944311ccd5cb6c65e34590d67073180de789cbe"
+  },
+  "analysis_sha256": "adacc5e612dded3f49e3856035af53e2648a1da51a3bd86525de9f45c56ce2ef"
+}

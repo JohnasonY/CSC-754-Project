@@ -1,0 +1,10 @@
+demand,scenario,action_0,action_1,action_2,action_3,action_4,action_5,action_6
+1200,balanced,61,61,58,0,0,0,0
+1200,ns_heavy,9,162,9,0,0,0,0
+1200,ew_heavy,10,5,165,0,0,0,0
+2400,balanced,166,5,9,0,0,0,0
+2400,ns_heavy,82,7,12,79,0,0,0
+2400,ew_heavy,44,43,52,41,0,0,0
+3600,balanced,175,5,0,0,0,0,0
+3600,ns_heavy,12,90,5,73,0,0,0
+3600,ew_heavy,10,10,160,0,0,0,0

@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "episodes": 1800,
+  "checkpoints": 10,
+  "validation_cases": 45,
+  "selected_episode": 1260,
+  "improved_scenarios": 3,
+  "all_nine_improved": false,
+  "worst_queue_change_percent": 5.726453215026076,
+  "tests": 38,
+  "earlier_models_unchanged": true,
+  "test_performance_evaluation_executed": false,
+  "model_sha256": "a0e2396585abbe04ea023fa2e583f6a192c5b30e8483db945cc410b8f90962b4"
+}

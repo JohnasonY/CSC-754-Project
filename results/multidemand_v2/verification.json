@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "episodes": 360,
+  "checkpoints": 4,
+  "validation_cases": 18,
+  "tests": 31,
+  "selected_episode": 360,
+  "old_inputs_unchanged": true,
+  "model_sha256": "43ecb1527d679cf43d41e793580add14984396b808045555242a4875005f0e91",
+  "baseline_mean_queue": 24.321003086419754,
+  "agent_mean_queue": 26.801975308641975,
+  "baseline_mean_completed": 2269.5555555555557,
+  "agent_mean_completed": 2242.8333333333335
+}

@@ -1,0 +1,29 @@
+{
+  "status": "passed",
+  "cases": 45,
+  "one_q_table": true,
+  "all_requested_metrics_reproduced": true,
+  "protected_groups_preserved": true,
+  "other_six_no_regression": true,
+  "other_groups_improved": 2,
+  "all_nine_below_fixed_time": false,
+  "score": {
+    "worst_queue_change_percent": 5.726453215026076,
+    "mean_queue_change_percent": -9.63436496970961,
+    "improved_scenarios": 5,
+    "all_nine_improved": false,
+    "mean_queue": 16.53806790123457,
+    "mean_throughput": 2344.1111111111113,
+    "protected_pass": true,
+    "other_six_no_regression": true,
+    "at_least_one_other_improved": true,
+    "accepted": true,
+    "protected_violations": 0,
+    "gate_violations": 0,
+    "maximum_regression_vs_incumbent_percent": 0.0,
+    "worst_other_six_change_percent": 5.726453215026076,
+    "mean_other_six_change_percent": 0.8136142648002985
+  },
+  "model_sha256": "eb5c61506a12c15e0886089de5cb1974b4d6ed3625c94153d776db6dbd413116",
+  "test_performance_evaluation_executed": false
+}

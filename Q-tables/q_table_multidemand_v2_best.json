@@ -1,0 +1,15 @@
+{
+  "episode": 360,
+  "thresholds": [
+    1.5,
+    3.5,
+    5.5
+  ],
+  "shape": [
+    256,
+    3
+  ],
+  "sha256": "43ecb1527d679cf43d41e793580add14984396b808045555242a4875005f0e91",
+  "settings": "E:\\WebFullStack\\CSC 754\\CSC-754-Project\\results\\multidemand_v2\\settings.json",
+  "validation_csv": "E:\\WebFullStack\\CSC 754\\CSC-754-Project\\results\\multidemand_v2\\best_checkpoint_validation.csv"
+}

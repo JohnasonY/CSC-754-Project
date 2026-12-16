@@ -1,0 +1,52 @@
+{
+  "status": "complete",
+  "episodes_requested": 1800,
+  "episodes_completed": 1800,
+  "state_definition_sha256": "89db44293ee5c648cb2ac8dacd08d9b273d551d2c62e831d8b56fbe24011783c",
+  "manifest_sha256": "ac71452da5e8a7b393de9ed9cece3549ec30f7231d9c3f3e3431ed3470082524",
+  "protected_inputs": {
+    "E:\\WebFullStack\\CSC 754\\CSC-754-Project\\models\\networks\\intersection_fixed_trafficLight.net.xml": "6f2ea3d8328cf9619630b19cef470a0239fa943c83e1098939beeb34fd40ca95",
+    "E:\\WebFullStack\\CSC 754\\CSC-754-Project\\config.py": "9e81bd8dda94a7ff1ddf3c22b31f15e23be16b066e070031effeb97fe40de168",
+    "E:\\WebFullStack\\CSC 754\\CSC-754-Project\\experiments\\state60\\results\\best_q_table.npy": "f1ab25e1685a6e6924654db6c3462c35c08ef01318354f349b7dd6e10664dac6",
+    "E:\\WebFullStack\\CSC 754\\CSC-754-Project\\results\\multidemand_v2\\best_q_table.npy": "43ecb1527d679cf43d41e793580add14984396b808045555242a4875005f0e91",
+    "E:\\WebFullStack\\CSC 754\\CSC-754-Project\\Q-tables\\q_table.npy": "133f7ba45103d19f094ee4da9dd1e5ff016404b3d25ff7ce45b4189cc20c5898",
+    "E:\\WebFullStack\\CSC 754\\CSC-754-Project\\Q-tables\\q_table_200_episodes.npy": "133f7ba45103d19f094ee4da9dd1e5ff016404b3d25ff7ce45b4189cc20c5898",
+    "E:\\WebFullStack\\CSC 754\\CSC-754-Project\\Q-tables\\q_table_400_episodes.npy": "890d2aec58d616b8c0db1fa94e5fd64ef2c9141d392026c39b504c91b8006d06",
+    "E:\\WebFullStack\\CSC 754\\CSC-754-Project\\Q-tables\\q_table_600_episodes.npy": "d1936c904ed2fb3a5875e9717d6f9f16eade52783f050a9813eb20588079ddd9",
+    "E:\\WebFullStack\\CSC 754\\CSC-754-Project\\Q-tables\\q_table_multidemand_v2_best.npy": "43ecb1527d679cf43d41e793580add14984396b808045555242a4875005f0e91"
+  },
+  "training_seed": 20261216,
+  "learning_rate": 0.1,
+  "discount_factor": 0.95,
+  "epsilon_start": 1.0,
+  "epsilon_min": 0.05,
+  "epsilon_decay": 0.997,
+  "q_shape": [
+    60,
+    3
+  ],
+  "sumo_version": [
+    22,
+    "SUMO 1.28.0"
+  ],
+  "reward": "Negative cycle mean queue divided by fixed-time mean queue for the corresponding demand/pattern group. Scales use only 45 training demand files with representative seeds, never validation outcomes.",
+  "selection": "Minimize worst scenario percentage queue change relative to fixed-time; ties: mean scenario change, higher throughput, earlier episode. Negative changes are improvements.",
+  "script_sha256": "899e9c1ce998b057078f470adbfb43390d0f92196b7f2963da9b3abb1a2e62fe",
+  "state_source_sha256": "b304a4b52a49114044789c58a7a640d9521f9d5d452df5f32d732f93fe1a4001",
+  "started_at_utc": "2026-12-16T02:01:53.867388+00:00",
+  "test_executed": false,
+  "best_checkpoint": {
+    "worst_queue_change_percent": 5.726453215026076,
+    "mean_queue_change_percent": -8.553811779763814,
+    "improved_scenarios": 3,
+    "all_nine_improved": false,
+    "mean_queue": 16.70598148148148,
+    "mean_throughput": 2343.9777777777776,
+    "episode": 1260,
+    "sha256": "a0e2396585abbe04ea023fa2e583f6a192c5b30e8483db945cc410b8f90962b4"
+  },
+  "best_table_sha256": "a0e2396585abbe04ea023fa2e583f6a192c5b30e8483db945cc410b8f90962b4",
+  "protected_inputs_unchanged": true,
+  "all_nine_improved": false,
+  "finished_at_utc": "2026-12-16T02:29:47.404141+00:00"
+}

@@ -1,0 +1,1735 @@
+{
+  "cases": [
+    {
+      "id": "training_1200_balanced_01",
+      "split": "training",
+      "demand": 1200,
+      "scenario": "balanced",
+      "seed": 5000,
+      "route": "experiments\\state_fine_actions\\data\\training\\1200_balanced_01.rou.xml",
+      "route_sha256": "1a2f81c648b0b0654734692617c23c7ee502ce90b40b2563e48926f19a42255a",
+      "sumocfg": "experiments\\state_fine_actions\\data\\training\\1200_balanced_01.sumocfg",
+      "approach_counts": [
+        293,
+        301,
+        314,
+        292
+      ]
+    },
+    {
+      "id": "training_1200_balanced_02",
+      "split": "training",
+      "demand": 1200,
+      "scenario": "balanced",
+      "seed": 5001,
+      "route": "experiments\\state_fine_actions\\data\\training\\1200_balanced_02.rou.xml",
+      "route_sha256": "24e635dc0eb71844a31fbaf75f28256745a776b9ba6fe54f78f1749597a1daa1",
+      "sumocfg": "experiments\\state_fine_actions\\data\\training\\1200_balanced_02.sumocfg",
+      "approach_counts": [
+        295,
+        310,
+        290,
+        305
+      ]
+    },
+    {
+      "id": "training_1200_balanced_03",
+      "split": "training",
+      "demand": 1200,
+      "scenario": "balanced",
+      "seed": 5002,
+      "route": "experiments\\state_fine_actions\\data\\training\\1200_balanced_03.rou.xml",
+      "route_sha256": "fa7da00fea8340e7759a65d2eb94afd994a09c7d32a0acbb4a2084010b7fe5bc",
+      "sumocfg": "experiments\\state_fine_actions\\data\\training\\1200_balanced_03.sumocfg",
+      "approach_counts": [
+        301,
+        310,
+        296,
+        293
+      ]
+    },
+    {
+      "id": "training_1200_balanced_04",
+      "split": "training",
+      "demand": 1200,
+      "scenario": "balanced",
+      "seed": 5003,
+      "route": "experiments\\state_fine_actions\\data\\training\\1200_balanced_04.rou.xml",
+      "route_sha256": "1c3ac7fb2b7f53f2181affff30e0e7a2ffe72de045c932e777082b2a6be6c278",
+      "sumocfg": "experiments\\state_fine_actions\\data\\training\\1200_balanced_04.sumocfg",
+      "approach_counts": [
+        302,
+        294,
+        305,
+        299
+      ]
+    },
+    {
+      "id": "training_1200_balanced_05",
+      "split": "training",
+      "demand": 1200,
+      "scenario": "balanced",
+      "seed": 5004,
+      "route": "experiments\\state_fine_actions\\data\\training\\1200_balanced_05.rou.xml",
+      "route_sha256": "64d2a194d6c0fbeeb97cc6aad6727fd028fc3e67b581fa686d7dfa3864d110b6",
+      "sumocfg": "experiments\\state_fine_actions\\data\\training\\1200_balanced_05.sumocfg",
+      "approach_counts": [
+        292,
+        304,
+        295,
+        309
+      ]
+    },
+    {
+      "id": "training_1200_ns_heavy_01",
+      "split": "training",
+      "demand": 1200,
+      "scenario": "ns_heavy",
+      "seed": 5005,
+      "route": "experiments\\state_fine_actions\\data\\training\\1200_ns_heavy_01.rou.xml",
+      "route_sha256": "44d65bcef0f5fa5decde1bc344a726e041f1276b85efa4b42ce88c451c60b7c6",
+      "sumocfg": "experiments\\state_fine_actions\\data\\training\\1200_ns_heavy_01.sumocfg",
+      "approach_counts": [
+        416,
+        425,
+        175,
+        184
+      ]
+    },
+    {
+      "id": "training_1200_ns_heavy_02",
+      "split": "training",
+      "demand": 1200,
+      "scenario": "ns_heavy",
+      "seed": 5006,
+      "route": "experiments\\state_fine_actions\\data\\training\\1200_ns_heavy_02.rou.xml",
+      "route_sha256": "02b746cce9526ed37a0cc2eb2141e6fbd6e58b44dd287d82afb4f3a48f050590",
+      "sumocfg": "experiments\\state_fine_actions\\data\\training\\1200_ns_heavy_02.sumocfg",
+      "approach_counts": [
+        428,
+        416,
+        179,
+        177
+      ]
+    },
+    {
+      "id": "training_1200_ns_heavy_03",
+      "split": "training",
+      "demand": 1200,
+      "scenario": "ns_heavy",
+      "seed": 5007,
+      "route": "experiments\\state_fine_actions\\data\\training\\1200_ns_heavy_03.rou.xml",
+      "route_sha256": "194f8b44dd008541d6ebafcd4add0935bd26f6fe17dbf5f7e6851fd59af5ece7",
+      "sumocfg": "experiments\\state_fine_actions\\data\\training\\1200_ns_heavy_03.sumocfg",
+      "approach_counts": [
+        436,
+        410,
+        171,
+        183
+      ]
+    },
+    {
+      "id": "training_1200_ns_heavy_04",
+      "split": "training",
+      "demand": 1200,
+      "scenario": "ns_heavy",
+      "seed": 5008,
+      "route": "experiments\\state_fine_actions\\data\\training\\1200_ns_heavy_04.rou.xml",
+      "route_sha256": "f58bc15c935cb8fc23cb2a8507885082b3a4f87e0ccb6b994f4a05be50e760c0",
+      "sumocfg": "experiments\\state_fine_actions\\data\\training\\1200_ns_heavy_04.sumocfg",
+      "approach_counts": [
+        420,
+        410,
+        186,
+        184
+      ]
+    },
+    {
+      "id": "training_1200_ns_heavy_05",
+      "split": "training",
+      "demand": 1200,
+      "scenario": "ns_heavy",
+      "seed": 5009,
+      "route": "experiments\\state_fine_actions\\data\\training\\1200_ns_heavy_05.rou.xml",
+      "route_sha256": "705060e5e1ac9db8d045deeed40bd6c29027e0d1fe7caa7125813d49dca0447a",
+      "sumocfg": "experiments\\state_fine_actions\\data\\training\\1200_ns_heavy_05.sumocfg",
+      "approach_counts": [
+        414,
+        427,
+        184,
+        175
+      ]
+    },
+    {
+      "id": "training_1200_ew_heavy_01",
+      "split": "training",
+      "demand": 1200,
+      "scenario": "ew_heavy",
+      "seed": 5010,
+      "route": "experiments\\state_fine_actions\\data\\training\\1200_ew_heavy_01.rou.xml",
+      "route_sha256": "80bf6826c70163a04a0c115ef709b8834c2b3338e602fb9101fd558f4d9a6536",
+      "sumocfg": "experiments\\state_fine_actions\\data\\training\\1200_ew_heavy_01.sumocfg",
+      "approach_counts": [
+        180,
+        169,
+        436,
+        415
+      ]
+    },
+    {
+      "id": "training_1200_ew_heavy_02",
+      "split": "training",
+      "demand": 1200,
+      "scenario": "ew_heavy",
+      "seed": 5011,
+      "route": "experiments\\state_fine_actions\\data\\training\\1200_ew_heavy_02.rou.xml",
+      "route_sha256": "251436e0017a0bb7922204f55144fc680f326f99c5a7917204a1c4f2a803a857",
+      "sumocfg": "experiments\\state_fine_actions\\data\\training\\1200_ew_heavy_02.sumocfg",
+      "approach_counts": [
+        183,
+        177,
+        424,
+        416
+      ]
+    },
+    {
+      "id": "training_1200_ew_heavy_03",
+      "split": "training",
+      "demand": 1200,
+      "scenario": "ew_heavy",
+      "seed": 5012,
+      "route": "experiments\\state_fine_actions\\data\\training\\1200_ew_heavy_03.rou.xml",
+      "route_sha256": "02fa7030e79801cae4bfc6f3cbd565c15d5d2e549276860dc6c2a8eb274d810a",
+      "sumocfg": "experiments\\state_fine_actions\\data\\training\\1200_ew_heavy_03.sumocfg",
+      "approach_counts": [
+        188,
+        191,
+        408,
+        413
+      ]
+    },
+    {
+      "id": "training_1200_ew_heavy_04",
+      "split": "training",
+      "demand": 1200,
+      "scenario": "ew_heavy",
+      "seed": 5013,
+      "route": "experiments\\state_fine_actions\\data\\training\\1200_ew_heavy_04.rou.xml",
+      "route_sha256": "43ee4f3a60464537153b526b51e0440711dc0696fd7f6968f0765d2abdb31cc8",
+      "sumocfg": "experiments\\state_fine_actions\\data\\training\\1200_ew_heavy_04.sumocfg",
+      "approach_counts": [
+        188,
+        187,
+        414,
+        411
+      ]
+    },
+    {
+      "id": "training_1200_ew_heavy_05",
+      "split": "training",
+      "demand": 1200,
+      "scenario": "ew_heavy",
+      "seed": 5014,
+      "route": "experiments\\state_fine_actions\\data\\training\\1200_ew_heavy_05.rou.xml",
+      "route_sha256": "a9b5ae74b9650d9a716386cc21a94631db83c31b1f2bb1e310862d99fc859512",
+      "sumocfg": "experiments\\state_fine_actions\\data\\training\\1200_ew_heavy_05.sumocfg",
+      "approach_counts": [
+        181,
+        185,
+        419,
+        415
+      ]
+    },
+    {
+      "id": "training_2400_balanced_01",
+      "split": "training",
+      "demand": 2400,
+      "scenario": "balanced",
+      "seed": 5015,
+      "route": "experiments\\state_fine_actions\\data\\training\\2400_balanced_01.rou.xml",
+      "route_sha256": "04891720ebbfce2bd5a0e4a9799709f96409de55347a1a8e52d8520f7fb33dd3",
+      "sumocfg": "experiments\\state_fine_actions\\data\\training\\2400_balanced_01.sumocfg",
+      "approach_counts": [
+        604,
+        587,
+        599,
+        610
+      ]
+    },
+    {
+      "id": "training_2400_balanced_02",
+      "split": "training",
+      "demand": 2400,
+      "scenario": "balanced",
+      "seed": 5016,
+      "route": "experiments\\state_fine_actions\\data\\training\\2400_balanced_02.rou.xml",
+      "route_sha256": "5c0d659c4b711a3844e7ceb4305ae0cbc6fb1f97bb9246fe57c2d66043b5b35b",
+      "sumocfg": "experiments\\state_fine_actions\\data\\training\\2400_balanced_02.sumocfg",
+      "approach_counts": [
+        605,
+        616,
+        578,
+        601
+      ]
+    },
+    {
+      "id": "training_2400_balanced_03",
+      "split": "training",
+      "demand": 2400,
+      "scenario": "balanced",
+      "seed": 5017,
+      "route": "experiments\\state_fine_actions\\data\\training\\2400_balanced_03.rou.xml",
+      "route_sha256": "3ffba5034874f375ea6b92396091f4dee0c32c49b4387d8f5f47d4027d21f746",
+      "sumocfg": "experiments\\state_fine_actions\\data\\training\\2400_balanced_03.sumocfg",
+      "approach_counts": [
+        572,
+        618,
+        603,
+        607
+      ]
+    },
+    {
+      "id": "training_2400_balanced_04",
+      "split": "training",
+      "demand": 2400,
+      "scenario": "balanced",
+      "seed": 5018,
+      "route": "experiments\\state_fine_actions\\data\\training\\2400_balanced_04.rou.xml",
+      "route_sha256": "9919289d7bfa395e1c237128280642790e774b955494b6bd0b4c59714fa177b9",
+      "sumocfg": "experiments\\state_fine_actions\\data\\training\\2400_balanced_04.sumocfg",
+      "approach_counts": [
+        593,
+        594,
+        621,
+        592
+      ]
+    },
+    {
+      "id": "training_2400_balanced_05",
+      "split": "training",
+      "demand": 2400,
+      "scenario": "balanced",
+      "seed": 5019,
+      "route": "experiments\\state_fine_actions\\data\\training\\2400_balanced_05.rou.xml",
+      "route_sha256": "804e5a8b95b068eb5cd493a9d789613d4b8caad9242784b44b113d0a5c0cd029",
+      "sumocfg": "experiments\\state_fine_actions\\data\\training\\2400_balanced_05.sumocfg",
+      "approach_counts": [
+        621,
+        583,
+        588,
+        608
+      ]
+    },
+    {
+      "id": "training_2400_ns_heavy_01",
+      "split": "training",
+      "demand": 2400,
+      "scenario": "ns_heavy",
+      "seed": 5020,
+      "route": "experiments\\state_fine_actions\\data\\training\\2400_ns_heavy_01.rou.xml",
+      "route_sha256": "da4dd97eaad1ff64cca1113ea98c605914b9a573175531d162f63f1bf9ed5666",
+      "sumocfg": "experiments\\state_fine_actions\\data\\training\\2400_ns_heavy_01.sumocfg",
+      "approach_counts": [
+        844,
+        816,
+        382,
+        358
+      ]
+    },
+    {
+      "id": "training_2400_ns_heavy_02",
+      "split": "training",
+      "demand": 2400,
+      "scenario": "ns_heavy",
+      "seed": 5021,
+      "route": "experiments\\state_fine_actions\\data\\training\\2400_ns_heavy_02.rou.xml",
+      "route_sha256": "070af0a2fc602b039deb20589462c1fd986c75d7d2bfeb97630a7552c4399e74",
+      "sumocfg": "experiments\\state_fine_actions\\data\\training\\2400_ns_heavy_02.sumocfg",
+      "approach_counts": [
+        840,
+        843,
+        344,
+        373
+      ]
+    },
+    {
+      "id": "training_2400_ns_heavy_03",
+      "split": "training",
+      "demand": 2400,
+      "scenario": "ns_heavy",
+      "seed": 5022,
+      "route": "experiments\\state_fine_actions\\data\\training\\2400_ns_heavy_03.rou.xml",
+      "route_sha256": "aebfa01b5770e824b89bddb273e8333f68ca34a0e2443feb5e88451403c94b7e",
+      "sumocfg": "experiments\\state_fine_actions\\data\\training\\2400_ns_heavy_03.sumocfg",
+      "approach_counts": [
+        852,
+        839,
+        353,
+        356
+      ]
+    },
+    {
+      "id": "training_2400_ns_heavy_04",
+      "split": "training",
+      "demand": 2400,
+      "scenario": "ns_heavy",
+      "seed": 5023,
+      "route": "experiments\\state_fine_actions\\data\\training\\2400_ns_heavy_04.rou.xml",
+      "route_sha256": "b82a94b54c12ad2a6fa3d38faa368d20527705551ee140af8a67a188c93f4831",
+      "sumocfg": "experiments\\state_fine_actions\\data\\training\\2400_ns_heavy_04.sumocfg",
+      "approach_counts": [
+        872,
+        835,
+        336,
+        357
+      ]
+    },
+    {
+      "id": "training_2400_ns_heavy_05",
+      "split": "training",
+      "demand": 2400,
+      "scenario": "ns_heavy",
+      "seed": 5024,
+      "route": "experiments\\state_fine_actions\\data\\training\\2400_ns_heavy_05.rou.xml",
+      "route_sha256": "ad1e402d9460df81a16478373dd5fcfa061423cdfee00c60a1565e30a7658eaa",
+      "sumocfg": "experiments\\state_fine_actions\\data\\training\\2400_ns_heavy_05.sumocfg",
+      "approach_counts": [
+        861,
+        834,
+        352,
+        353
+      ]
+    },
+    {
+      "id": "training_2400_ew_heavy_01",
+      "split": "training",
+      "demand": 2400,
+      "scenario": "ew_heavy",
+      "seed": 5025,
+      "route": "experiments\\state_fine_actions\\data\\training\\2400_ew_heavy_01.rou.xml",
+      "route_sha256": "f0e23532818c59ed25515912bb7937fbedc980ad0ca1a71d675907ce31a1d9b0",
+      "sumocfg": "experiments\\state_fine_actions\\data\\training\\2400_ew_heavy_01.sumocfg",
+      "approach_counts": [
+        372,
+        361,
+        844,
+        823
+      ]
+    },
+    {
+      "id": "training_2400_ew_heavy_02",
+      "split": "training",
+      "demand": 2400,
+      "scenario": "ew_heavy",
+      "seed": 5026,
+      "route": "experiments\\state_fine_actions\\data\\training\\2400_ew_heavy_02.rou.xml",
+      "route_sha256": "be9b75e30c2be167718417e5f7dff037a3f0b1feb36d83b3da3866170247462e",
+      "sumocfg": "experiments\\state_fine_actions\\data\\training\\2400_ew_heavy_02.sumocfg",
+      "approach_counts": [
+        366,
+        332,
+        859,
+        843
+      ]
+    },
+    {
+      "id": "training_2400_ew_heavy_03",
+      "split": "training",
+      "demand": 2400,
+      "scenario": "ew_heavy",
+      "seed": 5027,
+      "route": "experiments\\state_fine_actions\\data\\training\\2400_ew_heavy_03.rou.xml",
+      "route_sha256": "a1b221e0cb8a5b7a5a9a8509c980d778435f05688b0f0d4bd67b7df3db0d1c2b",
+      "sumocfg": "experiments\\state_fine_actions\\data\\training\\2400_ew_heavy_03.sumocfg",
+      "approach_counts": [
+        362,
+        365,
+        835,
+        838
+      ]
+    },
+    {
+      "id": "training_2400_ew_heavy_04",
+      "split": "training",
+      "demand": 2400,
+      "scenario": "ew_heavy",
+      "seed": 5028,
+      "route": "experiments\\state_fine_actions\\data\\training\\2400_ew_heavy_04.rou.xml",
+      "route_sha256": "e7305cf07847159f937ba05d9cc5e0949ebc39a406668bb6ecd5dfcbc1ef720f",
+      "sumocfg": "experiments\\state_fine_actions\\data\\training\\2400_ew_heavy_04.sumocfg",
+      "approach_counts": [
+        368,
+        369,
+        839,
+        824
+      ]
+    },
+    {
+      "id": "training_2400_ew_heavy_05",
+      "split": "training",
+      "demand": 2400,
+      "scenario": "ew_heavy",
+      "seed": 5029,
+      "route": "experiments\\state_fine_actions\\data\\training\\2400_ew_heavy_05.rou.xml",
+      "route_sha256": "6ee84044339962c16f27424c540d07cee5aa4b1164b20e25728a68d969ca8e3d",
+      "sumocfg": "experiments\\state_fine_actions\\data\\training\\2400_ew_heavy_05.sumocfg",
+      "approach_counts": [
+        352,
+        363,
+        842,
+        843
+      ]
+    },
+    {
+      "id": "training_3600_balanced_01",
+      "split": "training",
+      "demand": 3600,
+      "scenario": "balanced",
+      "seed": 5030,
+      "route": "experiments\\state_fine_actions\\data\\training\\3600_balanced_01.rou.xml",
+      "route_sha256": "b19f64f49cac0968187a38ae9d79e01dfa272beedc2e90f24d5677783d35ec32",
+      "sumocfg": "experiments\\state_fine_actions\\data\\training\\3600_balanced_01.sumocfg",
+      "approach_counts": [
+        886,
+        861,
+        925,
+        928
+      ]
+    },
+    {
+      "id": "training_3600_balanced_02",
+      "split": "training",
+      "demand": 3600,
+      "scenario": "balanced",
+      "seed": 5031,
+      "route": "experiments\\state_fine_actions\\data\\training\\3600_balanced_02.rou.xml",
+      "route_sha256": "9f7611c569c4472aa104f2636b7db84d400d2029bf0f2c25f2fe1728ad1a313a",
+      "sumocfg": "experiments\\state_fine_actions\\data\\training\\3600_balanced_02.sumocfg",
+      "approach_counts": [
+        885,
+        930,
+        923,
+        862
+      ]
+    },
+    {
+      "id": "training_3600_balanced_03",
+      "split": "training",
+      "demand": 3600,
+      "scenario": "balanced",
+      "seed": 5032,
+      "route": "experiments\\state_fine_actions\\data\\training\\3600_balanced_03.rou.xml",
+      "route_sha256": "7bf33548528970750ee590d1c5ad2b51ab7386ab3382734ff5c97750a0138450",
+      "sumocfg": "experiments\\state_fine_actions\\data\\training\\3600_balanced_03.sumocfg",
+      "approach_counts": [
+        911,
+        891,
+        886,
+        912
+      ]
+    },
+    {
+      "id": "training_3600_balanced_04",
+      "split": "training",
+      "demand": 3600,
+      "scenario": "balanced",
+      "seed": 5033,
+      "route": "experiments\\state_fine_actions\\data\\training\\3600_balanced_04.rou.xml",
+      "route_sha256": "fbfc8dfdcbf7f722c9c874bd5f53dd0bb4c81982de894cea88d65d0e655ded35",
+      "sumocfg": "experiments\\state_fine_actions\\data\\training\\3600_balanced_04.sumocfg",
+      "approach_counts": [
+        893,
+        948,
+        873,
+        886
+      ]
+    },
+    {
+      "id": "training_3600_balanced_05",
+      "split": "training",
+      "demand": 3600,
+      "scenario": "balanced",
+      "seed": 5034,
+      "route": "experiments\\state_fine_actions\\data\\training\\3600_balanced_05.rou.xml",
+      "route_sha256": "3c62f607056bb61143a3fdd9a49176f88ac00391707dd4eaadd67997e42080d4",
+      "sumocfg": "experiments\\state_fine_actions\\data\\training\\3600_balanced_05.sumocfg",
+      "approach_counts": [
+        893,
+        873,
+        942,
+        892
+      ]
+    },
+    {
+      "id": "training_3600_ns_heavy_01",
+      "split": "training",
+      "demand": 3600,
+      "scenario": "ns_heavy",
+      "seed": 5035,
+      "route": "experiments\\state_fine_actions\\data\\training\\3600_ns_heavy_01.rou.xml",
+      "route_sha256": "f0946f13d37a63472c0b9e313a90a67e50776c83ed31de315a546dabae9cc632",
+      "sumocfg": "experiments\\state_fine_actions\\data\\training\\3600_ns_heavy_01.sumocfg",
+      "approach_counts": [
+        1289,
+        1286,
+        507,
+        518
+      ]
+    },
+    {
+      "id": "training_3600_ns_heavy_02",
+      "split": "training",
+      "demand": 3600,
+      "scenario": "ns_heavy",
+      "seed": 5036,
+      "route": "experiments\\state_fine_actions\\data\\training\\3600_ns_heavy_02.rou.xml",
+      "route_sha256": "5a76f2e5cf91b01867af132d302d29de4d349a123c16b85ab33cb12eced7aed9",
+      "sumocfg": "experiments\\state_fine_actions\\data\\training\\3600_ns_heavy_02.sumocfg",
+      "approach_counts": [
+        1259,
+        1282,
+        504,
+        555
+      ]
+    },
+    {
+      "id": "training_3600_ns_heavy_03",
+      "split": "training",
+      "demand": 3600,
+      "scenario": "ns_heavy",
+      "seed": 5037,
+      "route": "experiments\\state_fine_actions\\data\\training\\3600_ns_heavy_03.rou.xml",
+      "route_sha256": "85b5db20dfc34a8a6f751d13fb8b71c003f8d5bfc5f23d168347edf2860e086d",
+      "sumocfg": "experiments\\state_fine_actions\\data\\training\\3600_ns_heavy_03.sumocfg",
+      "approach_counts": [
+        1302,
+        1224,
+        545,
+        529
+      ]
+    },
+    {
+      "id": "training_3600_ns_heavy_04",
+      "split": "training",
+      "demand": 3600,
+      "scenario": "ns_heavy",
+      "seed": 5038,
+      "route": "experiments\\state_fine_actions\\data\\training\\3600_ns_heavy_04.rou.xml",
+      "route_sha256": "9bddb9098c01711f30fb0299f5bb9edfc14e9d872124a06bd584986a1ea90ed7",
+      "sumocfg": "experiments\\state_fine_actions\\data\\training\\3600_ns_heavy_04.sumocfg",
+      "approach_counts": [
+        1275,
+        1270,
+        563,
+        492
+      ]
+    },
+    {
+      "id": "training_3600_ns_heavy_05",
+      "split": "training",
+      "demand": 3600,
+      "scenario": "ns_heavy",
+      "seed": 5039,
+      "route": "experiments\\state_fine_actions\\data\\training\\3600_ns_heavy_05.rou.xml",
+      "route_sha256": "8016402147844aa543f8b2dad57338392b09f928a6fb2f32e77dc6d64cc38eac",
+      "sumocfg": "experiments\\state_fine_actions\\data\\training\\3600_ns_heavy_05.sumocfg",
+      "approach_counts": [
+        1275,
+        1301,
+        512,
+        512
+      ]
+    },
+    {
+      "id": "training_3600_ew_heavy_01",
+      "split": "training",
+      "demand": 3600,
+      "scenario": "ew_heavy",
+      "seed": 5040,
+      "route": "experiments\\state_fine_actions\\data\\training\\3600_ew_heavy_01.rou.xml",
+      "route_sha256": "c85335196711e4200576a8f9da263fa2fd25f464563de4b3be231cdafc927e30",
+      "sumocfg": "experiments\\state_fine_actions\\data\\training\\3600_ew_heavy_01.sumocfg",
+      "approach_counts": [
+        511,
+        562,
+        1240,
+        1287
+      ]
+    },
+    {
+      "id": "training_3600_ew_heavy_02",
+      "split": "training",
+      "demand": 3600,
+      "scenario": "ew_heavy",
+      "seed": 5041,
+      "route": "experiments\\state_fine_actions\\data\\training\\3600_ew_heavy_02.rou.xml",
+      "route_sha256": "bf80212f34507fcbfe0398f0be36296b750ce80f66d4329e6585388884041e73",
+      "sumocfg": "experiments\\state_fine_actions\\data\\training\\3600_ew_heavy_02.sumocfg",
+      "approach_counts": [
+        512,
+        526,
+        1304,
+        1258
+      ]
+    },
+    {
+      "id": "training_3600_ew_heavy_03",
+      "split": "training",
+      "demand": 3600,
+      "scenario": "ew_heavy",
+      "seed": 5042,
+      "route": "experiments\\state_fine_actions\\data\\training\\3600_ew_heavy_03.rou.xml",
+      "route_sha256": "560548f10627cac562b341eb69f4a8db5b17bf36c1ebcc263b48ce9efb839948",
+      "sumocfg": "experiments\\state_fine_actions\\data\\training\\3600_ew_heavy_03.sumocfg",
+      "approach_counts": [
+        513,
+        548,
+        1267,
+        1272
+      ]
+    },
+    {
+      "id": "training_3600_ew_heavy_04",
+      "split": "training",
+      "demand": 3600,
+      "scenario": "ew_heavy",
+      "seed": 5043,
+      "route": "experiments\\state_fine_actions\\data\\training\\3600_ew_heavy_04.rou.xml",
+      "route_sha256": "2241ac328e69bfabc78260e100614234b9825c896bfb91ceea7e76cc1d54de66",
+      "sumocfg": "experiments\\state_fine_actions\\data\\training\\3600_ew_heavy_04.sumocfg",
+      "approach_counts": [
+        527,
+        566,
+        1249,
+        1258
+      ]
+    },
+    {
+      "id": "training_3600_ew_heavy_05",
+      "split": "training",
+      "demand": 3600,
+      "scenario": "ew_heavy",
+      "seed": 5044,
+      "route": "experiments\\state_fine_actions\\data\\training\\3600_ew_heavy_05.rou.xml",
+      "route_sha256": "c8041ac6d297b4e44a5edc0f86f8702f0ec621f5b29fe8ea0dd6c605bb690f1e",
+      "sumocfg": "experiments\\state_fine_actions\\data\\training\\3600_ew_heavy_05.sumocfg",
+      "approach_counts": [
+        525,
+        565,
+        1241,
+        1269
+      ]
+    },
+    {
+      "id": "validation_1200_balanced_01",
+      "split": "validation",
+      "demand": 1200,
+      "scenario": "balanced",
+      "seed": 6000,
+      "route": "experiments\\state_fine_actions\\data\\validation\\1200_balanced_01.rou.xml",
+      "route_sha256": "4fdae6f1197e8acf2d52b68d7113a542aee2f8819798e61b9434eb2b6f62a9a6",
+      "sumocfg": "experiments\\state_fine_actions\\data\\validation\\1200_balanced_01.sumocfg",
+      "approach_counts": [
+        301,
+        311,
+        297,
+        291
+      ]
+    },
+    {
+      "id": "validation_1200_balanced_02",
+      "split": "validation",
+      "demand": 1200,
+      "scenario": "balanced",
+      "seed": 6001,
+      "route": "experiments\\state_fine_actions\\data\\validation\\1200_balanced_02.rou.xml",
+      "route_sha256": "7e4517a16c4de103dc63ad753d590bc6cb614575615416a7caed4876c39e479f",
+      "sumocfg": "experiments\\state_fine_actions\\data\\validation\\1200_balanced_02.sumocfg",
+      "approach_counts": [
+        306,
+        305,
+        297,
+        292
+      ]
+    },
+    {
+      "id": "validation_1200_ns_heavy_01",
+      "split": "validation",
+      "demand": 1200,
+      "scenario": "ns_heavy",
+      "seed": 6002,
+      "route": "experiments\\state_fine_actions\\data\\validation\\1200_ns_heavy_01.rou.xml",
+      "route_sha256": "24c70400cff76d548953e62e907235aea6cb0b5ca082bb2fa1f669030df8447e",
+      "sumocfg": "experiments\\state_fine_actions\\data\\validation\\1200_ns_heavy_01.sumocfg",
+      "approach_counts": [
+        425,
+        418,
+        174,
+        183
+      ]
+    },
+    {
+      "id": "validation_1200_ns_heavy_02",
+      "split": "validation",
+      "demand": 1200,
+      "scenario": "ns_heavy",
+      "seed": 6003,
+      "route": "experiments\\state_fine_actions\\data\\validation\\1200_ns_heavy_02.rou.xml",
+      "route_sha256": "59fc55160cd1ef2d3dbdb04cfc11cc0ef8253b407d311988d21e428f6e1b7c16",
+      "sumocfg": "experiments\\state_fine_actions\\data\\validation\\1200_ns_heavy_02.sumocfg",
+      "approach_counts": [
+        409,
+        421,
+        183,
+        187
+      ]
+    },
+    {
+      "id": "validation_1200_ew_heavy_01",
+      "split": "validation",
+      "demand": 1200,
+      "scenario": "ew_heavy",
+      "seed": 6004,
+      "route": "experiments\\state_fine_actions\\data\\validation\\1200_ew_heavy_01.rou.xml",
+      "route_sha256": "d15c28b1484125d73608bd17ca0dea757951d907cbabcf8169a00ccee5f36f16",
+      "sumocfg": "experiments\\state_fine_actions\\data\\validation\\1200_ew_heavy_01.sumocfg",
+      "approach_counts": [
+        175,
+        176,
+        425,
+        424
+      ]
+    },
+    {
+      "id": "validation_1200_ew_heavy_02",
+      "split": "validation",
+      "demand": 1200,
+      "scenario": "ew_heavy",
+      "seed": 6005,
+      "route": "experiments\\state_fine_actions\\data\\validation\\1200_ew_heavy_02.rou.xml",
+      "route_sha256": "333fc1880412cced55509e8ef0826f53ea8de535d8ac591ce93939b15ff17208",
+      "sumocfg": "experiments\\state_fine_actions\\data\\validation\\1200_ew_heavy_02.sumocfg",
+      "approach_counts": [
+        185,
+        168,
+        428,
+        419
+      ]
+    },
+    {
+      "id": "validation_2400_balanced_01",
+      "split": "validation",
+      "demand": 2400,
+      "scenario": "balanced",
+      "seed": 6006,
+      "route": "experiments\\state_fine_actions\\data\\validation\\2400_balanced_01.rou.xml",
+      "route_sha256": "6b3ac1f422b7cdad97f1d61f498b17d5c849665f4363dc0f2c1b6c09ae079a3e",
+      "sumocfg": "experiments\\state_fine_actions\\data\\validation\\2400_balanced_01.sumocfg",
+      "approach_counts": [
+        594,
+        610,
+        603,
+        593
+      ]
+    },
+    {
+      "id": "validation_2400_balanced_02",
+      "split": "validation",
+      "demand": 2400,
+      "scenario": "balanced",
+      "seed": 6007,
+      "route": "experiments\\state_fine_actions\\data\\validation\\2400_balanced_02.rou.xml",
+      "route_sha256": "bb1e2cf060dd4ba5758e87406c7b7a9e11437a0b2c09000ab20729114426069e",
+      "sumocfg": "experiments\\state_fine_actions\\data\\validation\\2400_balanced_02.sumocfg",
+      "approach_counts": [
+        619,
+        590,
+        603,
+        588
+      ]
+    },
+    {
+      "id": "validation_2400_ns_heavy_01",
+      "split": "validation",
+      "demand": 2400,
+      "scenario": "ns_heavy",
+      "seed": 6008,
+      "route": "experiments\\state_fine_actions\\data\\validation\\2400_ns_heavy_01.rou.xml",
+      "route_sha256": "d7f44615a3e81e0c06d73ce6e94a8e0483b3a077cb662b1a7cfbe5da2405dafb",
+      "sumocfg": "experiments\\state_fine_actions\\data\\validation\\2400_ns_heavy_01.sumocfg",
+      "approach_counts": [
+        842,
+        821,
+        368,
+        369
+      ]
+    },
+    {
+      "id": "validation_2400_ns_heavy_02",
+      "split": "validation",
+      "demand": 2400,
+      "scenario": "ns_heavy",
+      "seed": 6009,
+      "route": "experiments\\state_fine_actions\\data\\validation\\2400_ns_heavy_02.rou.xml",
+      "route_sha256": "c1f6ae7727d61fe07f72c5760bbca892d50b575cb2bedd45502d20d8dc8e4079",
+      "sumocfg": "experiments\\state_fine_actions\\data\\validation\\2400_ns_heavy_02.sumocfg",
+      "approach_counts": [
+        824,
+        839,
+        358,
+        379
+      ]
+    },
+    {
+      "id": "validation_2400_ew_heavy_01",
+      "split": "validation",
+      "demand": 2400,
+      "scenario": "ew_heavy",
+      "seed": 6010,
+      "route": "experiments\\state_fine_actions\\data\\validation\\2400_ew_heavy_01.rou.xml",
+      "route_sha256": "aedd11ea91934d31c0335442bd0784326cfc0116e2d04096c98618378d0bca57",
+      "sumocfg": "experiments\\state_fine_actions\\data\\validation\\2400_ew_heavy_01.sumocfg",
+      "approach_counts": [
+        353,
+        372,
+        850,
+        825
+      ]
+    },
+    {
+      "id": "validation_2400_ew_heavy_02",
+      "split": "validation",
+      "demand": 2400,
+      "scenario": "ew_heavy",
+      "seed": 6011,
+      "route": "experiments\\state_fine_actions\\data\\validation\\2400_ew_heavy_02.rou.xml",
+      "route_sha256": "e9c8cf7ef50442e089c9354777d7f32c7864fe4c36a3ade3deb01a5691f2b49c",
+      "sumocfg": "experiments\\state_fine_actions\\data\\validation\\2400_ew_heavy_02.sumocfg",
+      "approach_counts": [
+        381,
+        365,
+        837,
+        817
+      ]
+    },
+    {
+      "id": "validation_3600_balanced_01",
+      "split": "validation",
+      "demand": 3600,
+      "scenario": "balanced",
+      "seed": 6012,
+      "route": "experiments\\state_fine_actions\\data\\validation\\3600_balanced_01.rou.xml",
+      "route_sha256": "a98e4863ad8539a6672a34acd0e9154003c4ce254bcbd87ffef71b1b5158baad",
+      "sumocfg": "experiments\\state_fine_actions\\data\\validation\\3600_balanced_01.sumocfg",
+      "approach_counts": [
+        917,
+        912,
+        885,
+        886
+      ]
+    },
+    {
+      "id": "validation_3600_balanced_02",
+      "split": "validation",
+      "demand": 3600,
+      "scenario": "balanced",
+      "seed": 6013,
+      "route": "experiments\\state_fine_actions\\data\\validation\\3600_balanced_02.rou.xml",
+      "route_sha256": "937a2ca94e05872868e5405e7afe924c4a5813a349f59c9df13e5871a3fadf80",
+      "sumocfg": "experiments\\state_fine_actions\\data\\validation\\3600_balanced_02.sumocfg",
+      "approach_counts": [
+        889,
+        913,
+        921,
+        877
+      ]
+    },
+    {
+      "id": "validation_3600_ns_heavy_01",
+      "split": "validation",
+      "demand": 3600,
+      "scenario": "ns_heavy",
+      "seed": 6014,
+      "route": "experiments\\state_fine_actions\\data\\validation\\3600_ns_heavy_01.rou.xml",
+      "route_sha256": "22c558cf2a5c5c0ce0b8923bda4e9ae4d7c3f9ebafda06bde963ddd7acd41843",
+      "sumocfg": "experiments\\state_fine_actions\\data\\validation\\3600_ns_heavy_01.sumocfg",
+      "approach_counts": [
+        1286,
+        1283,
+        524,
+        507
+      ]
+    },
+    {
+      "id": "validation_3600_ns_heavy_02",
+      "split": "validation",
+      "demand": 3600,
+      "scenario": "ns_heavy",
+      "seed": 6015,
+      "route": "experiments\\state_fine_actions\\data\\validation\\3600_ns_heavy_02.rou.xml",
+      "route_sha256": "b3243aa124b5eb36b6a30444b43111466642eac2c4edc1f303780c6620459d29",
+      "sumocfg": "experiments\\state_fine_actions\\data\\validation\\3600_ns_heavy_02.sumocfg",
+      "approach_counts": [
+        1295,
+        1272,
+        507,
+        526
+      ]
+    },
+    {
+      "id": "validation_3600_ew_heavy_01",
+      "split": "validation",
+      "demand": 3600,
+      "scenario": "ew_heavy",
+      "seed": 6016,
+      "route": "experiments\\state_fine_actions\\data\\validation\\3600_ew_heavy_01.rou.xml",
+      "route_sha256": "ed21a62c4c0bf631b55a00e427fc5b03924131830b0dc379ebd7a2954bb2ea17",
+      "sumocfg": "experiments\\state_fine_actions\\data\\validation\\3600_ew_heavy_01.sumocfg",
+      "approach_counts": [
+        524,
+        525,
+        1270,
+        1281
+      ]
+    },
+    {
+      "id": "validation_3600_ew_heavy_02",
+      "split": "validation",
+      "demand": 3600,
+      "scenario": "ew_heavy",
+      "seed": 6017,
+      "route": "experiments\\state_fine_actions\\data\\validation\\3600_ew_heavy_02.rou.xml",
+      "route_sha256": "7f89be7ce54ebe85425b9303d2e390c99e7ce54edc8f77e7e02952e55761bb94",
+      "sumocfg": "experiments\\state_fine_actions\\data\\validation\\3600_ew_heavy_02.sumocfg",
+      "approach_counts": [
+        565,
+        552,
+        1265,
+        1218
+      ]
+    },
+    {
+      "id": "test_1200_balanced_01",
+      "split": "test",
+      "demand": 1200,
+      "scenario": "balanced",
+      "seed": 7000,
+      "route": "experiments\\state_fine_actions\\data\\test\\1200_balanced_01.rou.xml",
+      "route_sha256": "b4dbcab1f88c4216aa305a734d23bc7baed87e725a7b2e104427a50dd92421d2",
+      "sumocfg": "experiments\\state_fine_actions\\data\\test\\1200_balanced_01.sumocfg",
+      "approach_counts": [
+        296,
+        306,
+        308,
+        290
+      ]
+    },
+    {
+      "id": "test_1200_balanced_02",
+      "split": "test",
+      "demand": 1200,
+      "scenario": "balanced",
+      "seed": 7001,
+      "route": "experiments\\state_fine_actions\\data\\test\\1200_balanced_02.rou.xml",
+      "route_sha256": "c9f70752e88f998b3363c8be19597835d68afe443fd0f4461afefd0c3a4b0016",
+      "sumocfg": "experiments\\state_fine_actions\\data\\test\\1200_balanced_02.sumocfg",
+      "approach_counts": [
+        303,
+        302,
+        298,
+        297
+      ]
+    },
+    {
+      "id": "test_1200_ns_heavy_01",
+      "split": "test",
+      "demand": 1200,
+      "scenario": "ns_heavy",
+      "seed": 7002,
+      "route": "experiments\\state_fine_actions\\data\\test\\1200_ns_heavy_01.rou.xml",
+      "route_sha256": "ac9fabc626ce0cb5acbf25c85ddd6cad60f54f85b59aa907d3a7a9343fed2be5",
+      "sumocfg": "experiments\\state_fine_actions\\data\\test\\1200_ns_heavy_01.sumocfg",
+      "approach_counts": [
+        420,
+        425,
+        169,
+        186
+      ]
+    },
+    {
+      "id": "test_1200_ns_heavy_02",
+      "split": "test",
+      "demand": 1200,
+      "scenario": "ns_heavy",
+      "seed": 7003,
+      "route": "experiments\\state_fine_actions\\data\\test\\1200_ns_heavy_02.rou.xml",
+      "route_sha256": "b003185e0b8f4a030e4977009bee02e78234f675dab6a02ed04810e92d7aa7f2",
+      "sumocfg": "experiments\\state_fine_actions\\data\\test\\1200_ns_heavy_02.sumocfg",
+      "approach_counts": [
+        427,
+        417,
+        187,
+        169
+      ]
+    },
+    {
+      "id": "test_1200_ew_heavy_01",
+      "split": "test",
+      "demand": 1200,
+      "scenario": "ew_heavy",
+      "seed": 7004,
+      "route": "experiments\\state_fine_actions\\data\\test\\1200_ew_heavy_01.rou.xml",
+      "route_sha256": "431858644b525f97dc8da2fc4e19ac654d797ca3b9134608cab61c68448868bb",
+      "sumocfg": "experiments\\state_fine_actions\\data\\test\\1200_ew_heavy_01.sumocfg",
+      "approach_counts": [
+        185,
+        175,
+        430,
+        410
+      ]
+    },
+    {
+      "id": "test_1200_ew_heavy_02",
+      "split": "test",
+      "demand": 1200,
+      "scenario": "ew_heavy",
+      "seed": 7005,
+      "route": "experiments\\state_fine_actions\\data\\test\\1200_ew_heavy_02.rou.xml",
+      "route_sha256": "230c6476823c0a16ac6ab943b7bc5c533f3e46bd71ed2f21bddd1594f8f1c7e5",
+      "sumocfg": "experiments\\state_fine_actions\\data\\test\\1200_ew_heavy_02.sumocfg",
+      "approach_counts": [
+        170,
+        190,
+        418,
+        422
+      ]
+    },
+    {
+      "id": "test_2400_balanced_01",
+      "split": "test",
+      "demand": 2400,
+      "scenario": "balanced",
+      "seed": 7006,
+      "route": "experiments\\state_fine_actions\\data\\test\\2400_balanced_01.rou.xml",
+      "route_sha256": "ea59c8311acb6a645b84d44c63917655501c05fcad9dd6a01032500a1d4b828d",
+      "sumocfg": "experiments\\state_fine_actions\\data\\test\\2400_balanced_01.sumocfg",
+      "approach_counts": [
+        591,
+        612,
+        577,
+        620
+      ]
+    },
+    {
+      "id": "test_2400_balanced_02",
+      "split": "test",
+      "demand": 2400,
+      "scenario": "balanced",
+      "seed": 7007,
+      "route": "experiments\\state_fine_actions\\data\\test\\2400_balanced_02.rou.xml",
+      "route_sha256": "5e7716ad2d01451f0515c148b01168d4c3ccbacf9999cc9810c29c3f687a6936",
+      "sumocfg": "experiments\\state_fine_actions\\data\\test\\2400_balanced_02.sumocfg",
+      "approach_counts": [
+        572,
+        613,
+        600,
+        615
+      ]
+    },
+    {
+      "id": "test_2400_ns_heavy_01",
+      "split": "test",
+      "demand": 2400,
+      "scenario": "ns_heavy",
+      "seed": 7008,
+      "route": "experiments\\state_fine_actions\\data\\test\\2400_ns_heavy_01.rou.xml",
+      "route_sha256": "c4b677d6917954bf48c51109097a22719f716f74cd19dfffb063e76e3498d2c3",
+      "sumocfg": "experiments\\state_fine_actions\\data\\test\\2400_ns_heavy_01.sumocfg",
+      "approach_counts": [
+        848,
+        852,
+        354,
+        346
+      ]
+    },
+    {
+      "id": "test_2400_ns_heavy_02",
+      "split": "test",
+      "demand": 2400,
+      "scenario": "ns_heavy",
+      "seed": 7009,
+      "route": "experiments\\state_fine_actions\\data\\test\\2400_ns_heavy_02.rou.xml",
+      "route_sha256": "0cff18e8b6a40ea15dab61dee3ef42e80195497c2b70fe6ca4dd7e7a66efc2f4",
+      "sumocfg": "experiments\\state_fine_actions\\data\\test\\2400_ns_heavy_02.sumocfg",
+      "approach_counts": [
+        841,
+        839,
+        355,
+        365
+      ]
+    },
+    {
+      "id": "test_2400_ew_heavy_01",
+      "split": "test",
+      "demand": 2400,
+      "scenario": "ew_heavy",
+      "seed": 7010,
+      "route": "experiments\\state_fine_actions\\data\\test\\2400_ew_heavy_01.rou.xml",
+      "route_sha256": "bd4cda6540dae2e47c8ca31642a055e6ac95e65fc1a62a92cc94880ba91c3d85",
+      "sumocfg": "experiments\\state_fine_actions\\data\\test\\2400_ew_heavy_01.sumocfg",
+      "approach_counts": [
+        344,
+        350,
+        857,
+        849
+      ]
+    },
+    {
+      "id": "test_2400_ew_heavy_02",
+      "split": "test",
+      "demand": 2400,
+      "scenario": "ew_heavy",
+      "seed": 7011,
+      "route": "experiments\\state_fine_actions\\data\\test\\2400_ew_heavy_02.rou.xml",
+      "route_sha256": "eb284bc2062eb1f914039c194c36d212c8cef2f8b472f323fc9f50b590557b53",
+      "sumocfg": "experiments\\state_fine_actions\\data\\test\\2400_ew_heavy_02.sumocfg",
+      "approach_counts": [
+        379,
+        358,
+        837,
+        826
+      ]
+    },
+    {
+      "id": "test_3600_balanced_01",
+      "split": "test",
+      "demand": 3600,
+      "scenario": "balanced",
+      "seed": 7012,
+      "route": "experiments\\state_fine_actions\\data\\test\\3600_balanced_01.rou.xml",
+      "route_sha256": "4e051e164762c716995e265cb8194a66783f5099f380cd84f457f1ddbabd78f7",
+      "sumocfg": "experiments\\state_fine_actions\\data\\test\\3600_balanced_01.sumocfg",
+      "approach_counts": [
+        905,
+        922,
+        902,
+        871
+      ]
+    },
+    {
+      "id": "test_3600_balanced_02",
+      "split": "test",
+      "demand": 3600,
+      "scenario": "balanced",
+      "seed": 7013,
+      "route": "experiments\\state_fine_actions\\data\\test\\3600_balanced_02.rou.xml",
+      "route_sha256": "91e5c9657aa8135dfac8ebe6014a14fa171d24014dad59dfdaad434b746f5554",
+      "sumocfg": "experiments\\state_fine_actions\\data\\test\\3600_balanced_02.sumocfg",
+      "approach_counts": [
+        916,
+        929,
+        870,
+        885
+      ]
+    },
+    {
+      "id": "test_3600_ns_heavy_01",
+      "split": "test",
+      "demand": 3600,
+      "scenario": "ns_heavy",
+      "seed": 7014,
+      "route": "experiments\\state_fine_actions\\data\\test\\3600_ns_heavy_01.rou.xml",
+      "route_sha256": "eb2dc40e7de271a829009b22e42a81fe0028d70e43ca84ad40b6f1f021e7159c",
+      "sumocfg": "experiments\\state_fine_actions\\data\\test\\3600_ns_heavy_01.sumocfg",
+      "approach_counts": [
+        1262,
+        1277,
+        531,
+        530
+      ]
+    },
+    {
+      "id": "test_3600_ns_heavy_02",
+      "split": "test",
+      "demand": 3600,
+      "scenario": "ns_heavy",
+      "seed": 7015,
+      "route": "experiments\\state_fine_actions\\data\\test\\3600_ns_heavy_02.rou.xml",
+      "route_sha256": "e9726eb84e2725983dbfc0d1d6817b23ff7fee229aae1b5ba34db4734220c404",
+      "sumocfg": "experiments\\state_fine_actions\\data\\test\\3600_ns_heavy_02.sumocfg",
+      "approach_counts": [
+        1251,
+        1301,
+        535,
+        513
+      ]
+    },
+    {
+      "id": "test_3600_ew_heavy_01",
+      "split": "test",
+      "demand": 3600,
+      "scenario": "ew_heavy",
+      "seed": 7016,
+      "route": "experiments\\state_fine_actions\\data\\test\\3600_ew_heavy_01.rou.xml",
+      "route_sha256": "58af4e06eeb0c28a6d95942b4feb253f388582ff8ac035d3726f29e8d0784c0f",
+      "sumocfg": "experiments\\state_fine_actions\\data\\test\\3600_ew_heavy_01.sumocfg",
+      "approach_counts": [
+        546,
+        526,
+        1286,
+        1242
+      ]
+    },
+    {
+      "id": "test_3600_ew_heavy_02",
+      "split": "test",
+      "demand": 3600,
+      "scenario": "ew_heavy",
+      "seed": 7017,
+      "route": "experiments\\state_fine_actions\\data\\test\\3600_ew_heavy_02.rou.xml",
+      "route_sha256": "ad242df6a45e12d246dea4d34721695628c32047cf1dec63b70612f613328665",
+      "sumocfg": "experiments\\state_fine_actions\\data\\test\\3600_ew_heavy_02.sumocfg",
+      "approach_counts": [
+        534,
+        520,
+        1246,
+        1300
+      ]
+    },
+    {
+      "id": "validation_1200_balanced_03",
+      "split": "validation",
+      "demand": 1200,
+      "scenario": "balanced",
+      "seed": 6118,
+      "route": "experiments\\state_fine_actions\\data\\validation\\1200_balanced_03.rou.xml",
+      "route_sha256": "5bbc277789e9fa4a3a3be4546456a4c3e889ba5727d026825d68aac8a10d3406",
+      "sumocfg": "experiments\\state_fine_actions\\data\\validation\\1200_balanced_03.sumocfg",
+      "approach_counts": [
+        293,
+        310,
+        305,
+        292
+      ]
+    },
+    {
+      "id": "validation_1200_balanced_04",
+      "split": "validation",
+      "demand": 1200,
+      "scenario": "balanced",
+      "seed": 6119,
+      "route": "experiments\\state_fine_actions\\data\\validation\\1200_balanced_04.rou.xml",
+      "route_sha256": "a08d526bbb417d3723b49df77475befa67356d7a2d031b5040bed9a2e0bd2cef",
+      "sumocfg": "experiments\\state_fine_actions\\data\\validation\\1200_balanced_04.sumocfg",
+      "approach_counts": [
+        307,
+        290,
+        312,
+        291
+      ]
+    },
+    {
+      "id": "validation_1200_balanced_05",
+      "split": "validation",
+      "demand": 1200,
+      "scenario": "balanced",
+      "seed": 6120,
+      "route": "experiments\\state_fine_actions\\data\\validation\\1200_balanced_05.rou.xml",
+      "route_sha256": "8a4bcdecb26939c8bfe201697dd572c7308dd5c6a1e4b34bf90c7a00c0eaa013",
+      "sumocfg": "experiments\\state_fine_actions\\data\\validation\\1200_balanced_05.sumocfg",
+      "approach_counts": [
+        290,
+        299,
+        302,
+        309
+      ]
+    },
+    {
+      "id": "validation_1200_ns_heavy_03",
+      "split": "validation",
+      "demand": 1200,
+      "scenario": "ns_heavy",
+      "seed": 6121,
+      "route": "experiments\\state_fine_actions\\data\\validation\\1200_ns_heavy_03.rou.xml",
+      "route_sha256": "d5797b0cd2a4d6dbd43dce6fa1e7b38255e088790d8289d496029417b133f5ba",
+      "sumocfg": "experiments\\state_fine_actions\\data\\validation\\1200_ns_heavy_03.sumocfg",
+      "approach_counts": [
+        423,
+        424,
+        168,
+        185
+      ]
+    },
+    {
+      "id": "validation_1200_ns_heavy_04",
+      "split": "validation",
+      "demand": 1200,
+      "scenario": "ns_heavy",
+      "seed": 6122,
+      "route": "experiments\\state_fine_actions\\data\\validation\\1200_ns_heavy_04.rou.xml",
+      "route_sha256": "f37f49ffd5e92eaac5b23da978e6fd14bfb55ef73ccfb4d26df33b718cc6b0ba",
+      "sumocfg": "experiments\\state_fine_actions\\data\\validation\\1200_ns_heavy_04.sumocfg",
+      "approach_counts": [
+        414,
+        423,
+        176,
+        187
+      ]
+    },
+    {
+      "id": "validation_1200_ns_heavy_05",
+      "split": "validation",
+      "demand": 1200,
+      "scenario": "ns_heavy",
+      "seed": 6123,
+      "route": "experiments\\state_fine_actions\\data\\validation\\1200_ns_heavy_05.rou.xml",
+      "route_sha256": "6159a6c8cb256f4bccf1e38dde344f7b8f645bd4695add333a0a52ae71dab355",
+      "sumocfg": "experiments\\state_fine_actions\\data\\validation\\1200_ns_heavy_05.sumocfg",
+      "approach_counts": [
+        421,
+        403,
+        187,
+        189
+      ]
+    },
+    {
+      "id": "validation_1200_ew_heavy_03",
+      "split": "validation",
+      "demand": 1200,
+      "scenario": "ew_heavy",
+      "seed": 6124,
+      "route": "experiments\\state_fine_actions\\data\\validation\\1200_ew_heavy_03.rou.xml",
+      "route_sha256": "47cc9b97f206740f77ef9870d145c2bfccf0613b55a0dcd36ba9b50bb103b125",
+      "sumocfg": "experiments\\state_fine_actions\\data\\validation\\1200_ew_heavy_03.sumocfg",
+      "approach_counts": [
+        173,
+        177,
+        417,
+        433
+      ]
+    },
+    {
+      "id": "validation_1200_ew_heavy_04",
+      "split": "validation",
+      "demand": 1200,
+      "scenario": "ew_heavy",
+      "seed": 6125,
+      "route": "experiments\\state_fine_actions\\data\\validation\\1200_ew_heavy_04.rou.xml",
+      "route_sha256": "9729e788ebccf90c97db4ccac57c4c1531a72083424b19e30ce90d1a708c6c59",
+      "sumocfg": "experiments\\state_fine_actions\\data\\validation\\1200_ew_heavy_04.sumocfg",
+      "approach_counts": [
+        182,
+        183,
+        417,
+        418
+      ]
+    },
+    {
+      "id": "validation_1200_ew_heavy_05",
+      "split": "validation",
+      "demand": 1200,
+      "scenario": "ew_heavy",
+      "seed": 6126,
+      "route": "experiments\\state_fine_actions\\data\\validation\\1200_ew_heavy_05.rou.xml",
+      "route_sha256": "c4f671953ff7cbda23e124976c554f6f75599ab5d369705e61bc97e0a2f85f7c",
+      "sumocfg": "experiments\\state_fine_actions\\data\\validation\\1200_ew_heavy_05.sumocfg",
+      "approach_counts": [
+        173,
+        181,
+        424,
+        422
+      ]
+    },
+    {
+      "id": "validation_2400_balanced_03",
+      "split": "validation",
+      "demand": 2400,
+      "scenario": "balanced",
+      "seed": 6127,
+      "route": "experiments\\state_fine_actions\\data\\validation\\2400_balanced_03.rou.xml",
+      "route_sha256": "fa0e416ed1811bf2785448e5cb16c1009131d490fff88b1ed4003294cc023dc0",
+      "sumocfg": "experiments\\state_fine_actions\\data\\validation\\2400_balanced_03.sumocfg",
+      "approach_counts": [
+        602,
+        589,
+        612,
+        597
+      ]
+    },
+    {
+      "id": "validation_2400_balanced_04",
+      "split": "validation",
+      "demand": 2400,
+      "scenario": "balanced",
+      "seed": 6128,
+      "route": "experiments\\state_fine_actions\\data\\validation\\2400_balanced_04.rou.xml",
+      "route_sha256": "91027e5c4c5a297924c52bfec978d4620337fc8eb03fce3a463b8cf7ff675ecd",
+      "sumocfg": "experiments\\state_fine_actions\\data\\validation\\2400_balanced_04.sumocfg",
+      "approach_counts": [
+        620,
+        582,
+        584,
+        614
+      ]
+    },
+    {
+      "id": "validation_2400_balanced_05",
+      "split": "validation",
+      "demand": 2400,
+      "scenario": "balanced",
+      "seed": 6129,
+      "route": "experiments\\state_fine_actions\\data\\validation\\2400_balanced_05.rou.xml",
+      "route_sha256": "f8d3c88d2392bf3416d3d91eee48cf5f9befd8274855f8e1dba36519b09c1c91",
+      "sumocfg": "experiments\\state_fine_actions\\data\\validation\\2400_balanced_05.sumocfg",
+      "approach_counts": [
+        616,
+        618,
+        591,
+        575
+      ]
+    },
+    {
+      "id": "validation_2400_ns_heavy_03",
+      "split": "validation",
+      "demand": 2400,
+      "scenario": "ns_heavy",
+      "seed": 6130,
+      "route": "experiments\\state_fine_actions\\data\\validation\\2400_ns_heavy_03.rou.xml",
+      "route_sha256": "345d870ad7acf336c0473d597e4fc7d0992a8f51fc524c759916dea5c9a0da67",
+      "sumocfg": "experiments\\state_fine_actions\\data\\validation\\2400_ns_heavy_03.sumocfg",
+      "approach_counts": [
+        819,
+        843,
+        375,
+        363
+      ]
+    },
+    {
+      "id": "validation_2400_ns_heavy_04",
+      "split": "validation",
+      "demand": 2400,
+      "scenario": "ns_heavy",
+      "seed": 6131,
+      "route": "experiments\\state_fine_actions\\data\\validation\\2400_ns_heavy_04.rou.xml",
+      "route_sha256": "cecf570d1b94e6f1894ee64f5484e59b9f397c266419b3dda3fa7195bb63ee2b",
+      "sumocfg": "experiments\\state_fine_actions\\data\\validation\\2400_ns_heavy_04.sumocfg",
+      "approach_counts": [
+        836,
+        852,
+        371,
+        341
+      ]
+    },
+    {
+      "id": "validation_2400_ns_heavy_05",
+      "split": "validation",
+      "demand": 2400,
+      "scenario": "ns_heavy",
+      "seed": 6132,
+      "route": "experiments\\state_fine_actions\\data\\validation\\2400_ns_heavy_05.rou.xml",
+      "route_sha256": "11e378ca0223dff11687ea9ebc696e3ee63ea47932d9bd13c8d97430c248448d",
+      "sumocfg": "experiments\\state_fine_actions\\data\\validation\\2400_ns_heavy_05.sumocfg",
+      "approach_counts": [
+        822,
+        841,
+        387,
+        350
+      ]
+    },
+    {
+      "id": "validation_2400_ew_heavy_03",
+      "split": "validation",
+      "demand": 2400,
+      "scenario": "ew_heavy",
+      "seed": 6133,
+      "route": "experiments\\state_fine_actions\\data\\validation\\2400_ew_heavy_03.rou.xml",
+      "route_sha256": "7183c8c782528aeb6aa146e3d6c4b6cab3e60ea94de29f017bddf070ce21a546",
+      "sumocfg": "experiments\\state_fine_actions\\data\\validation\\2400_ew_heavy_03.sumocfg",
+      "approach_counts": [
+        344,
+        377,
+        831,
+        848
+      ]
+    },
+    {
+      "id": "validation_2400_ew_heavy_04",
+      "split": "validation",
+      "demand": 2400,
+      "scenario": "ew_heavy",
+      "seed": 6134,
+      "route": "experiments\\state_fine_actions\\data\\validation\\2400_ew_heavy_04.rou.xml",
+      "route_sha256": "57f5ea6767e50753de4a2e58f10a2573869162a21774c94cc70f1d9e6ef3188b",
+      "sumocfg": "experiments\\state_fine_actions\\data\\validation\\2400_ew_heavy_04.sumocfg",
+      "approach_counts": [
+        355,
+        344,
+        841,
+        860
+      ]
+    },
+    {
+      "id": "validation_2400_ew_heavy_05",
+      "split": "validation",
+      "demand": 2400,
+      "scenario": "ew_heavy",
+      "seed": 6135,
+      "route": "experiments\\state_fine_actions\\data\\validation\\2400_ew_heavy_05.rou.xml",
+      "route_sha256": "8e167249f3ff9b3fb8e758431a6fc69cea6b11eb94674e7b0459fffe7450bde8",
+      "sumocfg": "experiments\\state_fine_actions\\data\\validation\\2400_ew_heavy_05.sumocfg",
+      "approach_counts": [
+        384,
+        337,
+        840,
+        839
+      ]
+    },
+    {
+      "id": "validation_3600_balanced_03",
+      "split": "validation",
+      "demand": 3600,
+      "scenario": "balanced",
+      "seed": 6136,
+      "route": "experiments\\state_fine_actions\\data\\validation\\3600_balanced_03.rou.xml",
+      "route_sha256": "1774994fcd30702d5999433af44fb5b3145567dba27baff6d3634da7687efa2e",
+      "sumocfg": "experiments\\state_fine_actions\\data\\validation\\3600_balanced_03.sumocfg",
+      "approach_counts": [
+        885,
+        895,
+        882,
+        938
+      ]
+    },
+    {
+      "id": "validation_3600_balanced_04",
+      "split": "validation",
+      "demand": 3600,
+      "scenario": "balanced",
+      "seed": 6137,
+      "route": "experiments\\state_fine_actions\\data\\validation\\3600_balanced_04.rou.xml",
+      "route_sha256": "bd5bc1cfa0254943a54c9cd1198a62c9946c1476a54c2f6a79cf62e500c0c3ca",
+      "sumocfg": "experiments\\state_fine_actions\\data\\validation\\3600_balanced_04.sumocfg",
+      "approach_counts": [
+        917,
+        909,
+        876,
+        898
+      ]
+    },
+    {
+      "id": "validation_3600_balanced_05",
+      "split": "validation",
+      "demand": 3600,
+      "scenario": "balanced",
+      "seed": 6138,
+      "route": "experiments\\state_fine_actions\\data\\validation\\3600_balanced_05.rou.xml",
+      "route_sha256": "5a9420ad09a3e50b003a0dd8aba12d490e45d86d8b04975b91c9ec7ff071d426",
+      "sumocfg": "experiments\\state_fine_actions\\data\\validation\\3600_balanced_05.sumocfg",
+      "approach_counts": [
+        869,
+        908,
+        928,
+        895
+      ]
+    },
+    {
+      "id": "validation_3600_ns_heavy_03",
+      "split": "validation",
+      "demand": 3600,
+      "scenario": "ns_heavy",
+      "seed": 6139,
+      "route": "experiments\\state_fine_actions\\data\\validation\\3600_ns_heavy_03.rou.xml",
+      "route_sha256": "19bac14c83aef2f6144f788d86c3df067b804fc4e88f048e0c5448609f66e87f",
+      "sumocfg": "experiments\\state_fine_actions\\data\\validation\\3600_ns_heavy_03.sumocfg",
+      "approach_counts": [
+        1245,
+        1227,
+        563,
+        565
+      ]
+    },
+    {
+      "id": "validation_3600_ns_heavy_04",
+      "split": "validation",
+      "demand": 3600,
+      "scenario": "ns_heavy",
+      "seed": 6140,
+      "route": "experiments\\state_fine_actions\\data\\validation\\3600_ns_heavy_04.rou.xml",
+      "route_sha256": "722d4f7ba8eae9dd6752c40d7493ac28a09994387e1c519e82375976ffcd7709",
+      "sumocfg": "experiments\\state_fine_actions\\data\\validation\\3600_ns_heavy_04.sumocfg",
+      "approach_counts": [
+        1269,
+        1251,
+        523,
+        557
+      ]
+    },
+    {
+      "id": "validation_3600_ns_heavy_05",
+      "split": "validation",
+      "demand": 3600,
+      "scenario": "ns_heavy",
+      "seed": 6141,
+      "route": "experiments\\state_fine_actions\\data\\validation\\3600_ns_heavy_05.rou.xml",
+      "route_sha256": "b9c2b1bf2d4a64c58ba0b1dde4c83a9718ee906945d7dfb150b8a0cc736fa7ca",
+      "sumocfg": "experiments\\state_fine_actions\\data\\validation\\3600_ns_heavy_05.sumocfg",
+      "approach_counts": [
+        1244,
+        1269,
+        559,
+        528
+      ]
+    },
+    {
+      "id": "validation_3600_ew_heavy_03",
+      "split": "validation",
+      "demand": 3600,
+      "scenario": "ew_heavy",
+      "seed": 6142,
+      "route": "experiments\\state_fine_actions\\data\\validation\\3600_ew_heavy_03.rou.xml",
+      "route_sha256": "ca6ad49c1672c1873b069d4c50ea195b247c9e9fc2d29e9f1800c61e63c67e51",
+      "sumocfg": "experiments\\state_fine_actions\\data\\validation\\3600_ew_heavy_03.sumocfg",
+      "approach_counts": [
+        558,
+        538,
+        1260,
+        1244
+      ]
+    },
+    {
+      "id": "validation_3600_ew_heavy_04",
+      "split": "validation",
+      "demand": 3600,
+      "scenario": "ew_heavy",
+      "seed": 6143,
+      "route": "experiments\\state_fine_actions\\data\\validation\\3600_ew_heavy_04.rou.xml",
+      "route_sha256": "eb4c42dfb4b545153d979d9f335c073416636e20606ead75442bfe08f976404d",
+      "sumocfg": "experiments\\state_fine_actions\\data\\validation\\3600_ew_heavy_04.sumocfg",
+      "approach_counts": [
+        531,
+        522,
+        1294,
+        1253
+      ]
+    },
+    {
+      "id": "validation_3600_ew_heavy_05",
+      "split": "validation",
+      "demand": 3600,
+      "scenario": "ew_heavy",
+      "seed": 6144,
+      "route": "experiments\\state_fine_actions\\data\\validation\\3600_ew_heavy_05.rou.xml",
+      "route_sha256": "a8527c8058500f1626d0fef2500a7c2c4a19b3d0620201ee0d5cbbbccc2d83f6",
+      "sumocfg": "experiments\\state_fine_actions\\data\\validation\\3600_ew_heavy_05.sumocfg",
+      "approach_counts": [
+        533,
+        537,
+        1227,
+        1303
+      ]
+    }
+  ],
+  "network_sha256": "6f2ea3d8328cf9619630b19cef470a0239fa943c83e1098939beeb34fd40ca95",
+  "source_manifest_sha256": "39429a896ce92ac64329b32b06ab4326d85821b30c8a3797d04b3dace28fa9d0",
+  "test_executed": false
+}

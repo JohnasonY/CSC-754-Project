@@ -1,0 +1,27 @@
+{
+  "episode": 90,
+  "thresholds": {
+    "total_queue": [
+      10.0,
+      18.0,
+      30.0
+    ],
+    "relative_imbalance": [
+      -0.3,
+      -0.1,
+      0.1,
+      0.3
+    ]
+  },
+  "epsilon": 0.4047319726783239,
+  "rng_state": {
+    "bit_generator": "PCG64",
+    "state": {
+      "state": 162809909512724783887552758118318178209,
+      "inc": 52438131650696570866968121996265743549
+    },
+    "has_uint32": 1,
+    "uinteger": 2713403489
+  },
+  "sha256": "c56ada81c3a3b47ba1a3a294195c36b6d24167cdb0d83b513b8fe1afeb673183"
+}

@@ -1,0 +1,23 @@
+{
+  "status": "passed",
+  "tests": 35,
+  "episodes": 360,
+  "selected_checkpoint": 360,
+  "validation_cases": 18,
+  "q_shape": [
+    60,
+    3
+  ],
+  "mean_queue_baseline": 24.321003086419754,
+  "mean_queue_old256": 26.801975308641975,
+  "mean_queue_new60": 15.88520061728395,
+  "reduction_vs_baseline_percent": 34.685257179405355,
+  "reduction_vs_old256_percent": 40.7312318052843,
+  "mean_throughput_baseline": 2269.5555555555557,
+  "mean_throughput_new60": 2365.777777777778,
+  "original_tables_unchanged": true,
+  "controlled_training_schedule_verified": true,
+  "baseline_reproduction_verified": true,
+  "test_cases_executed": false,
+  "model_sha256": "f1ab25e1685a6e6924654db6c3462c35c08ef01318354f349b7dd6e10664dac6"
+}

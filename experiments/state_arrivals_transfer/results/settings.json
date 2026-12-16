@@ -1,0 +1,71 @@
+{
+  "status": "complete",
+  "episodes_requested": 360,
+  "episodes_completed": 360,
+  "state_definition_sha256": "c5d504884dbff193c7bdf088298d9c73d3b54d09aee81ccbd6666999d71ebe71",
+  "manifest_sha256": "e46a8001e6494de20b2f3d699d3bc5a8fc6dc48eb22474e09e7636b7f8feee0a",
+  "protected_inputs": {
+    "E:\\WebFullStack\\CSC 754\\CSC-754-Project\\models\\networks\\intersection_fixed_trafficLight.net.xml": "6f2ea3d8328cf9619630b19cef470a0239fa943c83e1098939beeb34fd40ca95",
+    "E:\\WebFullStack\\CSC 754\\CSC-754-Project\\config.py": "9e81bd8dda94a7ff1ddf3c22b31f15e23be16b066e070031effeb97fe40de168",
+    "E:\\WebFullStack\\CSC 754\\CSC-754-Project\\experiments\\state60\\results\\best_q_table.npy": "f1ab25e1685a6e6924654db6c3462c35c08ef01318354f349b7dd6e10664dac6",
+    "E:\\WebFullStack\\CSC 754\\CSC-754-Project\\results\\multidemand_v2\\best_q_table.npy": "43ecb1527d679cf43d41e793580add14984396b808045555242a4875005f0e91",
+    "E:\\WebFullStack\\CSC 754\\CSC-754-Project\\experiments\\state60_balanced\\results\\best_q_table.npy": "a0e2396585abbe04ea023fa2e583f6a192c5b30e8483db945cc410b8f90962b4",
+    "E:\\WebFullStack\\CSC 754\\CSC-754-Project\\Q-tables\\q_table.npy": "133f7ba45103d19f094ee4da9dd1e5ff016404b3d25ff7ce45b4189cc20c5898",
+    "E:\\WebFullStack\\CSC 754\\CSC-754-Project\\Q-tables\\q_table_200_episodes.npy": "133f7ba45103d19f094ee4da9dd1e5ff016404b3d25ff7ce45b4189cc20c5898",
+    "E:\\WebFullStack\\CSC 754\\CSC-754-Project\\Q-tables\\q_table_400_episodes.npy": "890d2aec58d616b8c0db1fa94e5fd64ef2c9141d392026c39b504c91b8006d06",
+    "E:\\WebFullStack\\CSC 754\\CSC-754-Project\\Q-tables\\q_table_600_episodes.npy": "d1936c904ed2fb3a5875e9717d6f9f16eade52783f050a9813eb20588079ddd9",
+    "E:\\WebFullStack\\CSC 754\\CSC-754-Project\\Q-tables\\q_table_multidemand_v2_best.npy": "43ecb1527d679cf43d41e793580add14984396b808045555242a4875005f0e91"
+  },
+  "training_seed": 20261219,
+  "learning_rate": "max(0.002, 0.01/sqrt(1+state_action_visits/50))",
+  "discount_factor": 0.95,
+  "epsilon_start": 0.1,
+  "epsilon_min": 0.02,
+  "epsilon_decay": 0.995,
+  "q_shape": [
+    540,
+    3
+  ],
+  "sumo_version": [
+    22,
+    "SUMO 1.28.0"
+  ],
+  "reward": "Negative cycle mean queue divided by fixed-time mean queue for the corresponding demand/pattern group. Scales use only 45 training demand files with representative seeds, never validation outcomes.",
+  "selection": "Hard gate: all three protected groups and all other six have mean queue no higher than incumbent (1e-9 numerical tolerance), with at least one other group strictly improved. Among accepted candidates minimize worst other-six baseline regression. Rejected diagnostic candidates minimize largest incumbent regression; they are never published as accepted replacements.",
+  "incumbent_table_sha256": "a0e2396585abbe04ea023fa2e583f6a192c5b30e8483db945cc410b8f90962b4",
+  "script_sha256": "f948c1482d1fc906df7443387f8dd662713b8d31efc35fb7cf99bedb8bfa9aba",
+  "state_source_sha256": "538c6bf20045efa7b2732c041765fe2c6958b82e4d14b7e7c13d9b7b89ee3b93",
+  "started_at_utc": "2026-12-16T03:17:19.319342+00:00",
+  "test_executed": false,
+  "baseline_cache_sha256": {
+    "E:\\WebFullStack\\CSC 754\\CSC-754-Project\\experiments\\state60_balanced\\results\\training\\baseline_references.csv": "03c52308b3687c4ffdf1308d9118ae0f160dad513e7debc7ecd27bf69e1612f4",
+    "E:\\WebFullStack\\CSC 754\\CSC-754-Project\\experiments\\state60_balanced\\results\\validation\\fixed_time.csv": "8efbd58025f08f5750a63858de1ce2c513222a3a941f72f205750df7484dce6e"
+  },
+  "initialization": "Each incumbent 60-state Q row is copied to its nine arrival substates; exactly the same initial greedy policy, not an RNG-exact resume.",
+  "initial_projected_sha256": "0ffe559d437611d56ae83199d5ea83015001945b60ffeefc8461c71047f225da",
+  "best_checkpoint": {
+    "worst_queue_change_percent": 7.807479641738154,
+    "mean_queue_change_percent": -8.798985948014982,
+    "improved_scenarios": 5,
+    "all_nine_improved": false,
+    "mean_queue": 16.72559259259259,
+    "mean_throughput": 2343.8888888888887,
+    "protected_pass": true,
+    "other_six_no_regression": false,
+    "at_least_one_other_improved": true,
+    "accepted": false,
+    "protected_violations": 0,
+    "gate_violations": 3,
+    "maximum_regression_vs_incumbent_percent": 6.209942357910441,
+    "worst_other_six_change_percent": 7.807479641738154,
+    "mean_other_six_change_percent": 2.2149756214163157,
+    "episode": 270,
+    "sha256": "c343c2a51866bc23f394a236565e9a8fc851e9fb3c9cd95d9be89f218b07337b"
+  },
+  "candidate_sha256": "c343c2a51866bc23f394a236565e9a8fc851e9fb3c9cd95d9be89f218b07337b",
+  "protected_inputs_unchanged": true,
+  "replacement_accepted": false,
+  "incumbent_retained": true,
+  "all_nine_improved": false,
+  "finished_at_utc": "2026-12-16T03:24:37.650227+00:00"
+}

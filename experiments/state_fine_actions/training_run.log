@@ -1,0 +1,122 @@
+Episode 9/900 epsilon=0.1460
+Episode 18/900 epsilon=0.1421
+Warning: Vehicle 'flow_E_left_1.16' performs emergency braking on lane ':J1_8_0' with decel=9.00, wished=4.50, severity=1.00, time=1097.00.
+Episode 27/900 epsilon=0.1383
+Episode 36/900 epsilon=0.1346
+Episode 45/900 epsilon=0.1310
+Episode 54/900 epsilon=0.1275
+Episode 63/900 epsilon=0.1241
+Episode 72/900 epsilon=0.1208
+Episode 81/900 epsilon=0.1176
+Episode 90/900 epsilon=0.1145
+Warning: Vehicle 'flow_W_left_1.1' performs emergency braking on lane ':J1_17_0' with decel=9.00, wished=4.50, severity=1.00, time=665.00.
+Checkpoint {"worst_queue_change_percent": 205.86169462477397, "mean_queue_change_percent": 13.159318296499539, "improved_scenarios": 5, "all_nine_improved": false, "mean_queue": 21.80053086419753, "mean_throughput": 2282.9333333333334, "protected_pass": false, "other_four_no_regression": false, "at_least_one_other_improved": true, "accepted": false, "protected_violations": 1, "gate_violations": 3, "maximum_regression_vs_incumbent_percent": 205.8234154442291, "worst_other_four_change_percent": 205.86169462477397, "mean_other_four_change_percent": 53.80046463525236, "episode": 90, "sha256": "03ce6d1686e054d5e10ec4869938dac7f3161a82045274998ed4684711fbcc6f"}
+Episode 99/900 epsilon=0.1114
+Episode 108/900 epsilon=0.1084
+Episode 117/900 epsilon=0.1055
+Episode 126/900 epsilon=0.1027
+Episode 135/900 epsilon=0.1000
+Episode 144/900 epsilon=0.0973
+Episode 153/900 epsilon=0.0947
+Episode 162/900 epsilon=0.0922
+Episode 171/900 epsilon=0.0897
+Episode 180/900 epsilon=0.0873
+Checkpoint {"worst_queue_change_percent": 206.6324381443423, "mean_queue_change_percent": 13.459692163728727, "improved_scenarios": 6, "all_nine_improved": false, "mean_queue": 21.850376543209876, "mean_throughput": 2282.0666666666666, "protected_pass": false, "other_four_no_regression": false, "at_least_one_other_improved": true, "accepted": false, "protected_violations": 1, "gate_violations": 4, "maximum_regression_vs_incumbent_percent": 206.59406250376057, "worst_other_four_change_percent": 206.6324381443423, "mean_other_four_change_percent": 54.71322424278834, "episode": 180, "sha256": "5b2ce0c8009a40f32be26a86fc0605db755e40ba1a5738db3845463b79f8022b"}
+Episode 189/900 epsilon=0.0850
+Episode 198/900 epsilon=0.0827
+Episode 207/900 epsilon=0.0805
+Episode 216/900 epsilon=0.0784
+Episode 225/900 epsilon=0.0763
+Episode 234/900 epsilon=0.0743
+Episode 243/900 epsilon=0.0723
+Episode 252/900 epsilon=0.0704
+Episode 261/900 epsilon=0.0685
+Warning: Vehicle 'flow_N_left_4.3' performs emergency braking on lane ':J1_4_0' with decel=9.00, wished=4.50, severity=1.00, time=2505.00.
+Episode 270/900 epsilon=0.0666
+Checkpoint {"worst_queue_change_percent": 204.58498518448982, "mean_queue_change_percent": 13.221409052183317, "improved_scenarios": 6, "all_nine_improved": false, "mean_queue": 21.805104938271604, "mean_throughput": 2282.688888888889, "protected_pass": false, "other_four_no_regression": false, "at_least_one_other_improved": true, "accepted": false, "protected_violations": 1, "gate_violations": 4, "maximum_regression_vs_incumbent_percent": 204.5468657865919, "worst_other_four_change_percent": 204.58498518448982, "mean_other_four_change_percent": 54.105451486311395, "episode": 270, "sha256": "23aba91313fdce5fe288d458ae9ba4162b9e5274ecba801f8321fb1cddaec7c6"}
+Episode 279/900 epsilon=0.0649
+Episode 288/900 epsilon=0.0631
+Episode 297/900 epsilon=0.0615
+Episode 306/900 epsilon=0.0598
+Episode 315/900 epsilon=0.0582
+Episode 324/900 epsilon=0.0567
+Episode 333/900 epsilon=0.0552
+Episode 342/900 epsilon=0.0537
+Episode 351/900 epsilon=0.0523
+Episode 360/900 epsilon=0.0509
+Checkpoint {"worst_queue_change_percent": 208.76943407398846, "mean_queue_change_percent": 13.492313150971206, "improved_scenarios": 5, "all_nine_improved": false, "mean_queue": 21.88730864197531, "mean_throughput": 2282.1111111111113, "protected_pass": false, "other_four_no_regression": false, "at_least_one_other_improved": false, "accepted": false, "protected_violations": 2, "gate_violations": 6, "maximum_regression_vs_incumbent_percent": 208.73079098424768, "worst_other_four_change_percent": 208.76943407398846, "mean_other_four_change_percent": 54.89271128584311, "episode": 360, "sha256": "93e0908e9ca9b15306b542a79c248afcddc5f49529515f29cb7333674eeaf729"}
+Episode 369/900 epsilon=0.0495
+Episode 378/900 epsilon=0.0482
+Episode 387/900 epsilon=0.0469
+Episode 396/900 epsilon=0.0456
+Episode 405/900 epsilon=0.0444
+Warning: Vehicle 'flow_E_straight_3.11' performs emergency braking on lane ':J1_6_1' with decel=9.00, wished=4.50, severity=1.00, time=1897.00.
+Episode 414/900 epsilon=0.0432
+Episode 423/900 epsilon=0.0421
+Warning: Vehicle 'flow_E_left_2.3' performs emergency braking on lane ':J1_8_0' with decel=9.00, wished=4.50, severity=1.00, time=1296.00.
+Episode 432/900 epsilon=0.0410
+Episode 441/900 epsilon=0.0399
+Episode 450/900 epsilon=0.0388
+Checkpoint {"worst_queue_change_percent": 8.676761914390182, "mean_queue_change_percent": -8.900685233969234, "improved_scenarios": 5, "all_nine_improved": false, "mean_queue": 16.730876543209877, "mean_throughput": 2344.1111111111113, "protected_pass": false, "other_four_no_regression": false, "at_least_one_other_improved": true, "accepted": false, "protected_violations": 1, "gate_violations": 4, "maximum_regression_vs_incumbent_percent": 8.663160808192632, "worst_other_four_change_percent": 8.676761914390182, "mean_other_four_change_percent": 4.595623455242972, "episode": 450, "sha256": "e847bb5b2ba25be37874fe456aa64cd3b4bfa536c025cb521b47d40a41a0f88c"}
+Episode 459/900 epsilon=0.0378
+Episode 468/900 epsilon=0.0368
+Episode 477/900 epsilon=0.0358
+Episode 486/900 epsilon=0.0348
+Episode 495/900 epsilon=0.0339
+Episode 504/900 epsilon=0.0330
+Episode 513/900 epsilon=0.0321
+Episode 522/900 epsilon=0.0313
+Episode 531/900 epsilon=0.0304
+Episode 540/900 epsilon=0.0300
+Checkpoint {"worst_queue_change_percent": 8.56989337099415, "mean_queue_change_percent": -9.081186454062347, "improved_scenarios": 5, "all_nine_improved": false, "mean_queue": 16.657537037037038, "mean_throughput": 2344.488888888889, "protected_pass": true, "other_four_no_regression": false, "at_least_one_other_improved": false, "accepted": false, "protected_violations": 0, "gate_violations": 4, "maximum_regression_vs_incumbent_percent": 4.420029121890743, "worst_other_four_change_percent": 8.56989337099415, "mean_other_four_change_percent": 4.477005723263605, "episode": 540, "sha256": "5ae7fb0568a9d178275f295cb587cdef88e8a2aa90dd46ed3053c1cf1bd9436b"}
+Warning: Vehicle 'flow_N_left_3.7' performs emergency braking on lane ':J1_4_0' with decel=9.00, wished=4.50, severity=1.00, time=2007.00.
+Episode 549/900 epsilon=0.0300
+Episode 558/900 epsilon=0.0300
+Episode 567/900 epsilon=0.0300
+Warning: Vehicle 'flow_S_left_0.2' performs emergency braking on lane ':J1_13_0' with decel=9.00, wished=4.50, severity=1.00, time=106.00.
+Episode 576/900 epsilon=0.0300
+Warning: Vehicle 'flow_S_left_1.13' performs emergency braking on lane ':J1_13_0' with decel=9.00, wished=4.50, severity=1.00, time=1007.00.
+Episode 585/900 epsilon=0.0300
+Episode 594/900 epsilon=0.0300
+Episode 603/900 epsilon=0.0300
+Episode 612/900 epsilon=0.0300
+Episode 621/900 epsilon=0.0300
+Episode 630/900 epsilon=0.0300
+Checkpoint {"worst_queue_change_percent": 9.382045519730173, "mean_queue_change_percent": -8.947800290051575, "improved_scenarios": 6, "all_nine_improved": false, "mean_queue": 16.707950617283952, "mean_throughput": 2343.711111111111, "protected_pass": false, "other_four_no_regression": false, "at_least_one_other_improved": true, "accepted": false, "protected_violations": 1, "gate_violations": 3, "maximum_regression_vs_incumbent_percent": 6.406334612931554, "worst_other_four_change_percent": 9.382045519730173, "mean_other_four_change_percent": 4.6789187138421475, "episode": 630, "sha256": "cd9cec2e89fb18576f38953cec6ab71df2f7bb08e61e4445f23ba75f7c2d79d7"}
+Episode 639/900 epsilon=0.0300
+Episode 648/900 epsilon=0.0300
+Warning: Vehicle 'flow_N_left_5.2' performs emergency braking on lane ':J1_4_0' with decel=9.00, wished=4.50, severity=1.00, time=3105.00.
+Episode 657/900 epsilon=0.0300
+Episode 666/900 epsilon=0.0300
+Episode 675/900 epsilon=0.0300
+Episode 684/900 epsilon=0.0300
+Warning: Vehicle 'flow_W_left_5.7' performs emergency braking on lane ':J1_17_0' with decel=9.00, wished=4.50, severity=1.00, time=3297.00.
+Episode 693/900 epsilon=0.0300
+Episode 702/900 epsilon=0.0300
+Episode 711/900 epsilon=0.0300
+Episode 720/900 epsilon=0.0300
+Checkpoint {"worst_queue_change_percent": 6.057870754832785, "mean_queue_change_percent": -9.415706050588854, "improved_scenarios": 5, "all_nine_improved": false, "mean_queue": 16.658623456790124, "mean_throughput": 2345.6444444444446, "protected_pass": false, "other_four_no_regression": false, "at_least_one_other_improved": true, "accepted": false, "protected_violations": 1, "gate_violations": 3, "maximum_regression_vs_incumbent_percent": 6.0445974079110325, "worst_other_four_change_percent": 6.057870754832785, "mean_other_four_change_percent": 3.2522561161679198, "episode": 720, "sha256": "d828f3b99e02f47f7559146af7609bf41f0a32f9ed9292a56460c4503584deb4"}
+Episode 729/900 epsilon=0.0300
+Episode 738/900 epsilon=0.0300
+Episode 747/900 epsilon=0.0300
+Episode 756/900 epsilon=0.0300
+Warning: Vehicle 'flow_W_left_2.1' performs emergency braking on lane ':J1_17_0' with decel=9.00, wished=4.50, severity=1.00, time=1296.00.
+Episode 765/900 epsilon=0.0300
+Episode 774/900 epsilon=0.0300
+Episode 783/900 epsilon=0.0300
+Episode 792/900 epsilon=0.0300
+Episode 801/900 epsilon=0.0300
+Episode 810/900 epsilon=0.0300
+Warning: Vehicle 'flow_E_left_5.21' performs emergency braking on lane ':J1_8_0' with decel=9.00, wished=4.50, severity=1.00, time=3563.00.
+Checkpoint {"worst_queue_change_percent": 7.723977185676781, "mean_queue_change_percent": -9.195829290803665, "improved_scenarios": 6, "all_nine_improved": false, "mean_queue": 16.65712962962963, "mean_throughput": 2344.4666666666667, "protected_pass": false, "other_four_no_regression": false, "at_least_one_other_improved": true, "accepted": false, "protected_violations": 1, "gate_violations": 3, "maximum_regression_vs_incumbent_percent": 4.772861285936049, "worst_other_four_change_percent": 7.723977185676781, "mean_other_four_change_percent": 3.8653155727414164, "episode": 810, "sha256": "7d136c2cbc51b448643d1cb9908f2356a29a0a05ba7fbe7ff4165d14e6761360"}
+Episode 819/900 epsilon=0.0300
+Episode 828/900 epsilon=0.0300
+Episode 837/900 epsilon=0.0300
+Episode 846/900 epsilon=0.0300
+Episode 855/900 epsilon=0.0300
+Episode 864/900 epsilon=0.0300
+Episode 873/900 epsilon=0.0300
+Episode 882/900 epsilon=0.0300
+Episode 891/900 epsilon=0.0300
+Episode 900/900 epsilon=0.0300
+Checkpoint {"worst_queue_change_percent": 8.334271223238364, "mean_queue_change_percent": -9.21221855793355, "improved_scenarios": 6, "all_nine_improved": false, "mean_queue": 16.646895061728394, "mean_throughput": 2344.822222222222, "protected_pass": false, "other_four_no_regression": false, "at_least_one_other_improved": true, "accepted": false, "protected_violations": 1, "gate_violations": 3, "maximum_regression_vs_incumbent_percent": 4.084766363012787, "worst_other_four_change_percent": 8.334271223238364, "mean_other_four_change_percent": 3.8572681899306787, "episode": 900, "sha256": "6a3e4b058d809678a7a258e58dcf3698847e1b3dc41a56c17f87c38ff3672096"}

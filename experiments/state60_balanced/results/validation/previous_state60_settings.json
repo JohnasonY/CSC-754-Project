@@ -1,0 +1,8 @@
+{
+  "status": "complete",
+  "checkpoint_sha256": "f1ab25e1685a6e6924654db6c3462c35c08ef01318354f349b7dd6e10664dac6",
+  "manifest_sha256": "ac71452da5e8a7b393de9ed9cece3549ec30f7231d9c3f3e3431ed3470082524",
+  "cases": 45,
+  "learning": false,
+  "epsilon": 0
+}

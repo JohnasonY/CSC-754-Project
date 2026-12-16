@@ -1,0 +1,52 @@
+{
+  "q_shape": [
+    540,
+    3
+  ],
+  "state_shape": [
+    4,
+    5,
+    3,
+    3,
+    3
+  ],
+  "features": [
+    "queue_congestion",
+    "queue_imbalance",
+    "previous_plan",
+    "arrival_volume",
+    "arrival_imbalance"
+  ],
+  "queue_congestion_edges": [
+    10,
+    18,
+    30
+  ],
+  "queue_imbalance_edges": [
+    -0.3,
+    -0.1,
+    0.1,
+    0.3
+  ],
+  "arrival_window_seconds": 300,
+  "arrival_volume_edges_vehicles_per_hour": [
+    1800,
+    3000
+  ],
+  "arrival_imbalance_edges": [
+    -0.15,
+    0.15
+  ],
+  "initial_state": [
+    0,
+    2,
+    0,
+    0,
+    1
+  ],
+  "arrival_measure": "Vehicles actually inserted onto incoming edges, counted once via simulation departed IDs and current road IDs. Previous three completed cycles; first two cycles use their shorter observed duration.",
+  "arrival_limits": "Insertion backlog is not counted as an observed arrival until the vehicle enters. No future route-file demand, scenario label, validation identity or planned departures are passed to the policy.",
+  "calibration": "Arrival volume cutoffs are midpoints of training demand levels 1200/2400/3600. Balanced arrivals have near-zero relative imbalance; heavy-direction design ratios are near +/-0.4, separated by +/-0.15.",
+  "one_controller": true,
+  "protection_metric": "Scenario mean queue versus the incumbent balanced 60-state model on the same 45 validation cases. Other metrics are reported separately."
+}

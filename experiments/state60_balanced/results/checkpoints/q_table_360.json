@@ -1,0 +1,15 @@
+{
+  "episode": 360,
+  "epsilon": 0.3390447252858265,
+  "rng_state": {
+    "bit_generator": "PCG64",
+    "state": {
+      "state": 31842924173368224004142450243258239636,
+      "inc": 308694725210482049273380977307964030235
+    },
+    "has_uint32": 0,
+    "uinteger": 940086665
+  },
+  "sha256": "3b6d3935b4c313104fd118748b77bdb0ada527d456d5784ceca43a7a088491ad",
+  "state_definition": "89db44293ee5c648cb2ac8dacd08d9b273d551d2c62e831d8b56fbe24011783c"
+}
