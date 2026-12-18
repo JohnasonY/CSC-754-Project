@@ -1,45 +1,25 @@
-# Independent comparison cases
+# Simulation inputs
 
-`evaluation_cases.json` is the authoritative list of case IDs, splits,
-scenario labels, SUMO seeds, demand hashes, directional vehicle counts, and
-file paths. Each split contains five variants per scenario (15 cases).
+The [main README](../README.md) summarizes the final report.
+Use the [final manifest](../experiments/state_fine_actions/data/manifest.json) for its traffic cases.
 
-- `validation/`: run these to compare model versions or training settings.
-- `evaluation/`: reserve these until the final model and settings are fixed.
-- The three top-level SUMO configurations load the original training demands.
+| Dataset | Purpose and status |
+| --- | --- |
+| experiments/state_fine_actions/data/training | 45 cases used for final training and row refinement |
+| experiments/state_fine_actions/data/validation | 45 matched cases used for selection and replay |
+| experiments/state_fine_actions/data/test | 18 reserved cases, not performance-tested |
+| simulations/multidemand_v2 | Earlier mixed-demand experiment with 18 validation cases |
+| evaluation_cases.json and validation/evaluation here | Legacy 1200-vehicle/hour protocol |
+| evaluation_scaled | Legacy 2400/4800 demand evaluation |
 
-Each new case has a native `.netecfg` NETEDIT project and a `.sumocfg` SUMO
-configuration. For example, from the repository root in PowerShell:
+The legacy evaluation split was used in the completed 400-episode evaluation.
+It is not the unused final test set for the current report.
 
-```powershell
-& "$env:SUMO_HOME\bin\netedit.exe" -c simulations/validation/balanced_01.netecfg
-```
+Final traffic covers three demand levels and three directional patterns.
+Road shares vary slightly around their targets; arrivals vary across six 600-second periods.
+All final runs start empty, last one hour, and disable jam teleport recovery.
 
-This opens the existing network and the matching `.rou.xml` demand. Switch to
-demand mode to inspect the 12 flows (four approaches, three movements each).
-Flow counts describe vehicles over the whole 3600-second interval, not vehicles
-per second. Editing/saving a demand changes its hash; update the manifest's hash
-and expected counts deliberately before rerunning comparisons. If a final case
-is used for tuning, it is no longer a held-out final assessment case.
-
-All variants keep the same network, vehicle type, 1200 total vehicles, duration,
-and 70/15/15 movement proportions. Only directional allocations vary. Example:
-
-| Case | North | South | East | West | Seed |
-| --- | ---: | ---: | ---: | ---: | ---: |
-| validation_balanced_01 | 280 | 320 | 300 | 300 | 2000 |
-| validation_ns_heavy_01 | 400 | 400 | 200 | 200 | 2005 |
-| validation_ew_heavy_01 | 200 | 200 | 400 | 400 | 2010 |
-
-These numbered deterministic flows yield different planned departures from
-training; they do not change demand partway through an episode. The seeds in
-`.sumocfg` files and the seeds explicitly passed by `evaluate.py` agree. A file
-name alone does not set a seed.
-
-`prepare_evaluation_cases.py` authors these native XML inputs reproducibly and
-refuses to overwrite them. NETEDIT was used in configuration-save mode to
-parse/export all 30 `.netecfg` projects. SUMO parsed all 30 `.sumocfg` inputs
-with XML validation and a zero-length horizon; no final evaluation traffic
-was simulated by these structural checks. Actual controller comparisons use
-the shared Python environment for both controllers. Opening `.sumocfg` alone
-runs the network's original automatic signal program, not the Q-learning policy.
+Native .sumocfg files open in SUMO-GUI with fixed-time control.
+The Python controller must be used to run the learned policy.
+Manifests record IDs, routes, seeds, and hashes so both controllers receive matching inputs.
+See the [final experiment guide](../experiments/state_fine_actions/README.md) for a frozen comparison.

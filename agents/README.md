@@ -1,33 +1,20 @@
-# Agents
+# Q-learning agents
 
-Contains the Q-learning traffic signal agent.
+The project uses Q-tables, not neural networks.
+An agent chooses the action with the highest Q-value, with random exploration during training.
+The update is Q(s,a) += alpha × (reward + gamma × max Q(next_state) - Q(s,a)).
+At the final cycle, the target is reward only.
 
-`q_learning.py` implements `QLearningAgent` using an initially zero NumPy
-Q-table of shape `(81, 3)`. No neural network is used.
+[q_learning.py](q_learning.py) is the original **81 × 3** implementation.
+Its states are four approach queue categories, and its actions are balanced, NS-priority, or EW-priority.
+The original defaults are alpha 0.1, gamma 0.95, and epsilon 1.0 decaying by 0.99 to 0.05.
 
-- States are `(north, south, east, west)` queue categories, each in `0..2`.
-  The row is `27*north + 9*south + 3*east + west`.
-- Actions are `0` balanced, `1` north-south priority, `2` east-west priority.
-- `select_action(state)` uses epsilon-greedy exploration. Pass a `seed` to
-  the constructor for reproducible random choices. Greedy ties always choose
-  the lowest action index, including action 0 when all values are zero.
-- `update(state, action, reward, next_state, done)` uses
-  `Q += alpha * (reward + gamma * max(Q[next_state]) - Q)` when nonterminal.
-  When `done=True`, the target is only `reward`, including the final cycle
-  at the finite episode's time limit.
-- Call `decay_epsilon()` exactly once after each completed training episode.
-  Epsilon stays constant within the episode and becomes
-  `max(epsilon_min, epsilon * epsilon_decay)` afterward. Initial settings
-  come from `config.py`: alpha 0.1, gamma 0.95, epsilon 1.0, minimum 0.05,
-  decay 0.99.
-- `save()` and `load()` default to `Q-tables/q_table.npy`. Loading checks shape
-  and finite numeric values. Only Q-values are saved, not epsilon or RNG state.
+The [final agent](../experiments/state_fine_actions/state.py) extends this base to **1260 × 7**.
+It adds arrival information, previous-plan history, finer actions, and a visit-based learning rate.
+Its model is [qualified_controller.npy](../experiments/state_fine_actions/results/qualified_controller.npy).
 
-For evaluation, use `select_action(state, training=False)` and do not call
-`update()` or `decay_epsilon()`. Action selection itself never updates Q-values.
+For frozen inference, call select_action(state, training=False) and do not update values.
+Greedy ties choose the lowest action index.
+Use the matching experiment class for each saved table; the original loader expects 81 × 3.
 
-`train.py` trains one shared agent across the three training scenarios and
-saves the Q-table and per-episode diagnostics. `plot_training.py` plots the
-learning curves and action frequencies. `evaluate.py` loads a read-only saved
-table and compares greedy control against action 0 on paired independent cases.
-Run the agent checks without SUMO using `python -m unittest discover -s tests -v`.
+See the [main README](../README.md) for the final results and limitations.

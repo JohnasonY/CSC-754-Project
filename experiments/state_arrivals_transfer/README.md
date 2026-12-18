@@ -1,30 +1,22 @@
-# Conservative arrival-aware transfer trial
+# Earlier arrival-aware transfer trial
 
-This is a second, separate trial of the same single 540-state controller. It is
-not a controller bank or a runtime mixture. It uses the exact same traffic and
-offline acceptance gate as `experiments/state_arrivals`.
+This is a separate 540-state, three-action trial using the same traffic and acceptance rule as
+[the arrival experiment](../state_arrivals/README.md).
+It expands each earlier 60-state Q-table row over the nine arrival substates,
+keeping the initial greedy behavior.
 
-Initialization repeats each incumbent 60x3 Q row across its nine arrival
-substates. For every possible observation, the initial greedy action is therefore
-identical to the incumbent. This is a Q-value prior, not an uninterrupted resume
-or a new claim of improvement. Arrival-specific choices can develop during
-fine-tuning. Scenario names are never inputs to action selection.
+Training runs 360 episodes with validation every 90 episodes.
+Epsilon starts at 0.1, decays by 0.995, and floors at 0.02.
+Alpha is max(0.002, 0.01 / sqrt(1 + visits / 50)); gamma is 0.95.
+The reward uses training-only fixed-time queue references.
 
-The trial runs 360 episodes, validates every 90, starts epsilon at 0.1, decays by
-0.995 to a 0.02 floor, and uses alpha=max(0.002,0.01/sqrt(1+visits/50)). Gamma,
-normalized reward, state boundaries and gate remain unchanged. Seeds are
-20261219 for the learner/schedule and 30001-30360 for episodes.
+A bounded refinement starts from the expanded previous controller and tests up to 20 changed rows learned by episode 360.
+A row is kept only when no training group mean queue rises and at least one falls.
+Validation then checks whole frozen policies against the previous controller.
+Proposal 11 qualified and was independently replayed on all 45 validation cases.
 
-All three protected group mean queues and all other six must be no worse than
-the incumbent, with at least one strict improvement among the other six. Only
-passing checkpoints receive `results/accepted_q_table.npy`. If there are no
-passing checkpoints, the saved `best_candidate_q_table.npy` is diagnostic only.
-
-Folders mirror the fresh trial: data/training, data/validation, data/test,
-results/training, results/validation and results/checkpoints. Settings explicitly
-record the projection and initial table hash. All validation is frozen and uses
-the same 45 cases. The final test set remains outside performance selection.
-
-The two protocols are compared only by the same predeclared acceptance and ranking
-rule. At most one qualified table is recommended globally after selection.
-No per-scenario controller selection and no graphs are used.
+See [refinement/protocol.json](results/refinement/protocol.json) and
+[the consolidated selection](../state_arrivals/results/review/selection.json).
+The accepted 540 × 3 policy is stored in the companion arrival experiment.
+The final report later expands it to [seven timing plans](../state_fine_actions/README.md).
+The 18 reserved test cases remain outside performance selection.

@@ -1,138 +1,77 @@
-# Single-controller finer timing experiment
+# Final seven-plan controller
 
-Run from the project root:
+This is the final experiment in the [simplified report](../../README.md).
+It uses one 1260 × 7 Q-table for all nine traffic groups, with no scenario-label routing.
+The selected policy is [results/qualified_controller.npy](results/qualified_controller.npy).
 
-```powershell
-.\.venv\Scripts\python.exe -m experiments.state_fine_actions.training
+## Model and training
+
+The state combines total queue, NS/EW queue imbalance, previous plan, recent arrival volume, and arrival imbalance.
+Queue cutoffs are 10/18/30; queue-imbalance boundaries are +/-0.1 and +/-0.3.
+Arrivals use the last three completed cycles, with volume cutoffs 1800/3000 and a neutral imbalance band of +/-0.15.
+The [state definition](state_definition.json) records exact boundaries and initialization.
+
+NS/EW normal greens are 30/30, 40/20, 20/40, 32/28, 28/32, 35/25, and 25/35 seconds.
+Every cycle remains 100 seconds, including protected-left greens and clearance stages.
+See [timing_choices.csv](timing_choices.csv).
+
+Training uses 900 episodes, gamma 0.95, epsilon 0.15 decaying by 0.997 to 0.03,
+and alpha = max(0.002, 0.01 / sqrt(1 + visits / 50)).
+It expands the qualified 540 × 3 arrival-aware controller while preserving initial greedy choices.
+The reward divides negative cycle-average queue by a training-only fixed-time reference.
+
+No raw training checkpoint passed the full gate.
+Refinement starts from the expanded previous controller and tests up to 30 row changes learned by episode 900.
+It keeps a row only if no training group mean queue rises and at least one falls.
+Frozen candidates must also avoid regression against the previous controller in all nine validation groups,
+with a strict improvement in at least one of the four remaining target groups.
+The final policy is **refinement proposal 4**.
+
+## Results and limits
+
+All 45 matched validation cases were independently replayed.
+Average queue fell 40.75%, average waiting time fell 54.71%, and completed trips rose 5.56%.
+See the [main results table](../../README.md#average-validation-results) for all eight metrics.
+
+Five groups improved in mean queue; four still exceeded fixed-time control.
+High EW-heavy demand had the strongest gain and a large effect on the averages.
+The largest individual wait increased in eight groups.
+The 32/28 plan was used 193 times; the other new plans were unused.
+These are selection-set validation results. The 18 reserved test cases remain unused.
+
+## Read the evidence
+
+- [review/case_metrics.csv](results/review/case_metrics.csv): all 45 paired cases.
+- [review/controller_review.csv](results/review/controller_review.csv): nine group summaries.
+- [review/selection.json](results/review/selection.json): final selection.
+- [final_audit.json](results/final_audit.json): saved-policy replay checks.
+- [data/manifest.json](data/manifest.json): 45 training, 45 validation, and 18 test cases.
+- [refinement/protocol.json](results/refinement/protocol.json): training-only row update rules.
+
+Case means have equal weight in the report's overall table.
+Waiting times include departed unfinished vehicles but exclude insertion delay.
+Group maximum wait is the largest across five cases; the overall summary averages the 45 case maxima.
+
+## Run one frozen validation case
+
+After the setup in the main README, run this Python code from the project root:
+
+```python
+import json
+from pathlib import Path
+from experiments.state_fine_actions.validation import run_validation
+
+folder = Path("experiments/state_fine_actions")
+manifest = json.loads((folder / "data/manifest.json").read_text())
+case = next(c for c in manifest["cases"] if c["split"] == "validation")
+table = folder / "results/qualified_controller.npy"
+
+print(run_validation((case, table, "q_learning")))
+print(run_validation((case, table, "fixed_time")))
 ```
 
-This experiment uses one Q-table and one policy for all traffic. It adds four
-timing choices to the current qualified arrival-aware controller. The existing
-controller and all earlier results are preserved. No graphs are generated.
+This runs two one-hour simulations with matched inputs, without learning or changing saved results.
+Opening a native .sumocfg alone runs fixed-time control, not this policy.
 
-## Actions and state
-
-`timing_choices.csv` lists all seven plans. NS/EW normal green times are:
-
-| Action | NS green | EW green |
-| ---: | ---: | ---: |
-| 0 | 30 | 30 |
-| 1 | 40 | 20 |
-| 2 | 20 | 40 |
-| 3 | 32 | 28 |
-| 4 | 28 | 32 |
-| 5 | 35 | 25 |
-| 6 | 25 | 35 |
-
-Every plan retains two 10-second protected-left greens, four 3-second yellow
-phases and four 2-second all-red phases. Every complete cycle remains 100 seconds.
-
-Queue congestion, relative queue imbalance, observed arrival volume and arrival
-imbalance retain their previous boundaries and causal 300-second entry window.
-The previous-plan feature now identifies the actual seven-way plan. The state
-space is 4x5x7x3x3 = 1260 states, with seven actions, inside one controller.
-No scenario labels or planned future arrivals are policy inputs.
-
-## Conservative initialization and learning
-
-The incumbent is `experiments/state_arrivals/results/qualified_controller.npy`.
-For original previous-plan states, its three Q-values are copied exactly. New
-previous-plan states use nearby original-plan priors: 32/28 and 28/32 map to
-30/30; 35/25 and 25/35 ties map to their favoring families. This is initialization
-only; the actual seven-way previous plan remains observable during learning.
-
-New action priors interpolate the neighboring old green-time action values, then
-are capped 0.01 below the best original value. Interpolation is a heuristic, not
-a claim that returns are linear in green duration. Initially, no fine action
-can displace an old greedy action. Projection is not an RNG-exact training resume.
-
-Training is 900 episodes, 100 per demand/pattern group, with five training variants
-per group. Gamma=0.95; alpha=max(0.002,0.01/sqrt(1+state-action visits/50)). Epsilon
-starts at 0.15, multiplies by 0.997 each episode and floors at 0.03. Checkpoints
-are saved every 90 episodes. The learner/schedule seed is 20261221; episode SUMO
-seeds are 40001-40900. Normalized queue reward and training-only reference scales
-are retained. Traffic files and validation seeds match the incumbent experiment.
-
-## Acceptance
-
-Protected scenario means are low NS-heavy, low EW-heavy, medium NS-heavy, high
-NS-heavy and high EW-heavy. None may have a higher mean queue than the current
-qualified model on the same 45 validation cases. The other four means must also
-not regress, with at least one strictly improving. The numerical tolerance is
-1e-9 vehicles, not a permitted practical regression. Waiting-time, per-direction
-waiting, maximum individual waiting and throughput are reported separately.
-
-Among accepted candidates, selection minimizes the worst remaining-four queue
-regression against fixed-time control, then their mean change, higher throughput
-and an earlier checkpoint. Rejected candidates are diagnostic only. An accepted
-table is recommended globally; there is no per-scenario controller routing.
-
-## Organization
-
-- `state.py`: seven timing plans, projection, agent, environment and encoder.
-- `selection.py`: five-group protection and remaining-four acceptance.
-- `training.py`, `validation.py`: training and frozen validation.
-- `state_definition.json`, `timing_choices.csv`: exact state/action specification.
-- `data/training`, `data/validation`, `data/test`: native SUMO route/config pairs.
-- `results/training`: history, arrival measurements and reward scales.
-- `results/validation`: checkpoint scores, complete metrics and scenario verdicts.
-- `results/checkpoints`: Q-tables and state-action visit counts.
-- `results/best_candidate_q_table.npy`: best qualified or closest diagnostic table.
-- `results/accepted_q_table.npy`: created only if a trained checkpoint passes.
-
-Native `.sumocfg` files open representative traffic with the fixed-time program;
-the Python controller applies its selected timing during learning/validation.
-The network is unchanged. All simulations run one hour from empty with jam
-teleport recovery disabled. Reserved test scenarios are not used for performance
-selection. Results are validation-selection evidence, not deployment guarantees.
-
-## Training-only conservative refinement
-
-After the fixed 900-episode budget, `refine.py` evaluates at most 30 changed
-Q-table rows. Original previous-plan states are prioritized, then rows are ordered
-by training visit count. Each proposed row comes from the final episode-900
-table, not a validation-selected checkpoint. A row is committed only when all
-nine training group mean queues are no worse than the current policy and at
-least one improves. Validation outcomes never change this order or commit rule.
-Each committed policy is then frozen and checked against the same five-group
-protection and remaining-four gate. `review.py` selects one complete qualified
-table across trained checkpoints and committed refinements; rejected candidates
-remain diagnostics. This procedure cannot guarantee a qualified improvement.
-
-## Completed result
-
-All 900 episodes and ten full 45-case checkpoint evaluations completed. Raw
-checkpoints did not satisfy the full gate. The qualified controller is the
-training-only refinement at proposal 4, using rows learned by episode 900.
-`results/qualified_controller.npy` is one 1260x7 table for every scenario; use
-the Agent and Environment in this folder with epsilon zero for inference.
-The existing controller files remain unchanged.
-
-Compared with the incumbent, average queues fell 0.760% in medium NS-heavy,
-1.768% in medium EW-heavy and 0.933% in high NS-heavy. The other six means
-were identical, preserving all five protected groups and all four targets.
-This does not mean all four targets now beat fixed-time: low balanced, medium
-balanced, medium EW-heavy and high balanced still exceed that baseline.
-
-The selected table was independently replayed over all 45 cases and all eight
-requested metrics matched. It used the new 32/28-second normal-green action
-193 times in 1620 decisions. The other fine actions are available but were not
-chosen by this table on these validation cases. All 51 tests passed.
-
-- `results/review/controller_review.csv`: nine scenario means, protection flags,
-  changes versus incumbent/fixed-time and all requested metrics.
-- `results/review/case_metrics.csv`: all 45 paired validation cases.
-- `results/review/action_usage.csv`: seven-action counts by scenario.
-- `results/review/all_trial_checkpoints.csv`: all evaluated policies and gates.
-- `results/review/selection.json`, `results/final_audit.json`: final acceptance
-  and independent replay evidence. `results/verification.json` covers only raw
-  trained checkpoints, before refinement.
-
-Waiting times are cumulative stopped times per departed vehicle, including
-unfinished vehicles and excluding insertion delay. The overall mean is weighted
-by vehicles across approaches; direction means are reported separately. Scenario
-means average five cases. Scenario maximum waiting time is the maximum observed
-across those cases, and throughput counts trips completed within the one-hour
-simulation. Protection is for queue means on these validation cases, not all
-metrics or unseen traffic. No graphs were produced; reserved tests remain unused
-for performance selection.
+The training, refinement, and review entry points are training.py, refine.py, and review.py.
+They use protected output folders; an existing completed experiment cannot be rerun in place.

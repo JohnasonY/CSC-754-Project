@@ -1,24 +1,18 @@
 # Traffic demand files
 
-The original training demand files are:
+The original balanced.rou.xml, ns_heavy.rou.xml, and ew_heavy.rou.xml files support earlier 1200-vehicle/hour experiments.
+The validation and evaluation folders here also belong to that earlier protocol.
+See [simulations](../../simulations/README.md) before using them.
 
-- `balanced.rou.xml`: similar demand from all four approaches.
-- `ns_heavy.rou.xml`: more north/south demand.
-- `ew_heavy.rou.xml`: more east/west demand.
+The final report uses separate traffic files in
+[experiments/state_fine_actions/data](../../experiments/state_fine_actions/data/manifest.json).
+They cover 1200, 2400, and 3600 vehicles/hour, with balanced, NS-heavy, and EW-heavy patterns.
+There are 45 training, 45 validation, and 18 reserved test cases.
 
-Keep total demand and simulation duration comparable across scenarios.
-Each contains routes and numbered deterministic flows for the configured
-3600-second episode.
+Target shares in north/south/east/west order are 25/25/25/25%, 35/35/15/15%, and 15/15/35/35%.
+Variants change shares slightly and vary arrivals across six 600-second periods.
+Turning shares target 70% straight, 15% left, and 15% right, with rounding.
 
-`validation/` and `evaluation/` contain independent NETEDIT-editable demand
-variants authored by `prepare_evaluation_cases.py`, five per scenario in each
-split. Open the matching native NETEDIT project under `simulations/<split>/`.
-Validation may inform tuning; reserve the evaluation split for the fixed final
-model. All cases are listed in `simulations/evaluation_cases.json`.
-
-Reuse the same demand file for both controllers within each paired comparison,
-and record the SUMO seed for each run. A seed
-in a filename does not configure SUMO. Deterministic flows do not acquire
-random arrival times just because the seed changes. For evaluation on new
-traffic schedules, add distinct demand files or intentionally randomized
-flows and keep evaluation cases separate from training.
+Both controllers use the same traffic file and SUMO seed within each comparison.
+Driving seeds do not create a new planned arrival schedule.
+The final experiment's reserved tests remain unused; older evaluation files have already been run.
