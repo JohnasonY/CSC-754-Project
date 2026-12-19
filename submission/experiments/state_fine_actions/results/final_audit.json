@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "one_controller": true,
+  "replayed_cases": 45,
+  "all_requested_metrics_reproduced": true,
+  "refinement_commits_verified": 10,
+  "qualified_replacement": true,
+  "protected_pass": true,
+  "model_sha256": "50b499a5668b520d114fc2841181b10eb9836f3f16055ac4f54bdb8eb87d7c4b",
+  "fine_action_decisions": 193,
+  "graphs": false,
+  "test_performance_evaluation_executed": false
+}

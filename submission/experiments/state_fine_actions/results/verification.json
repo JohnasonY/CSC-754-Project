@@ -1,0 +1,19 @@
+{
+  "status": "passed",
+  "scope": "Trained checkpoints only; final refinement decision is in review/selection.json and final_audit.json.",
+  "tests": 51,
+  "episodes": 900,
+  "checkpoints": 10,
+  "validation_cases": 45,
+  "selected_candidate_episode": 900,
+  "replacement_accepted": false,
+  "incumbent_retained": true,
+  "protected_pass": false,
+  "protected_violations": 1,
+  "gate_violations": 3,
+  "all_nine_below_fixed_time": false,
+  "one_controller": true,
+  "test_performance_evaluation_executed": false,
+  "original_models_unchanged": true,
+  "model_sha256": "6a3e4b058d809678a7a258e58dcf3698847e1b3dc41a56c17f87c38ff3672096"
+}

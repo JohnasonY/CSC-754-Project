@@ -1,0 +1,46 @@
+{
+  "status": "complete",
+  "started_at_utc": "2026-12-15T04:51:17.892319+00:00",
+  "reason": "EW-favored timing was stable in all initial 3600 seeds but failed in one 3000 seed. Check sensitivity with five additional matched seeds per demand.",
+  "demands": [
+    3000,
+    3600
+  ],
+  "scenario": "ew_heavy",
+  "action": 2,
+  "seeds": [
+    4103,
+    4104,
+    4105,
+    4106,
+    4107
+  ],
+  "runs_requested": 10,
+  "runs_completed": 10,
+  "initial_protocol_sha256": "15d7156549ab2239131043abf44d071b2390aa93f129712f1e11f6393c0a45e9",
+  "script_sha256": "f4dbd64e0295ee028246c388f724cb42c1e0a2aee24c7e515412bda5c7a9c391",
+  "runner_sha256": "19eaea53a4d6b2aa431255b191da75997231ec06b43bff875939a651bf937fff",
+  "teleport_recovery": "Disabled; same one-hour empty-network protocol as the initial screening.",
+  "protected_inputs_before": {
+    "E:\\WebFullStack\\CSC 754\\CSC-754-Project\\models\\routes\\balanced.rou.xml": "7a89c5165bb249773cfb54cf9dda454b4f7e04efd6b2cc36eec774a38c5b7540",
+    "E:\\WebFullStack\\CSC 754\\CSC-754-Project\\models\\routes\\ns_heavy.rou.xml": "e0d56ad0f82c3e21e0c240c84a0f8fd893c1b5888f0517b4980af557087b8dac",
+    "E:\\WebFullStack\\CSC 754\\CSC-754-Project\\models\\routes\\ew_heavy.rou.xml": "c7806af91e548ee6bd819310eafdb8df15333d1335eac927ab409e76c977c3a3",
+    "E:\\WebFullStack\\CSC 754\\CSC-754-Project\\models\\networks\\intersection_fixed_trafficLight.net.xml": "6f2ea3d8328cf9619630b19cef470a0239fa943c83e1098939beeb34fd40ca95",
+    "E:\\WebFullStack\\CSC 754\\CSC-754-Project\\Q-tables\\q_table.npy": "133f7ba45103d19f094ee4da9dd1e5ff016404b3d25ff7ce45b4189cc20c5898",
+    "E:\\WebFullStack\\CSC 754\\CSC-754-Project\\Q-tables\\q_table_200_episodes.npy": "133f7ba45103d19f094ee4da9dd1e5ff016404b3d25ff7ce45b4189cc20c5898",
+    "E:\\WebFullStack\\CSC 754\\CSC-754-Project\\Q-tables\\q_table_400_episodes.npy": "890d2aec58d616b8c0db1fa94e5fd64ef2c9141d392026c39b504c91b8006d06",
+    "E:\\WebFullStack\\CSC 754\\CSC-754-Project\\Q-tables\\q_table_600_episodes.npy": "d1936c904ed2fb3a5875e9717d6f9f16eade52783f050a9813eb20588079ddd9"
+  },
+  "protected_inputs_after": {
+    "E:\\WebFullStack\\CSC 754\\CSC-754-Project\\models\\routes\\balanced.rou.xml": "7a89c5165bb249773cfb54cf9dda454b4f7e04efd6b2cc36eec774a38c5b7540",
+    "E:\\WebFullStack\\CSC 754\\CSC-754-Project\\models\\routes\\ns_heavy.rou.xml": "e0d56ad0f82c3e21e0c240c84a0f8fd893c1b5888f0517b4980af557087b8dac",
+    "E:\\WebFullStack\\CSC 754\\CSC-754-Project\\models\\routes\\ew_heavy.rou.xml": "c7806af91e548ee6bd819310eafdb8df15333d1335eac927ab409e76c977c3a3",
+    "E:\\WebFullStack\\CSC 754\\CSC-754-Project\\models\\networks\\intersection_fixed_trafficLight.net.xml": "6f2ea3d8328cf9619630b19cef470a0239fa943c83e1098939beeb34fd40ca95",
+    "E:\\WebFullStack\\CSC 754\\CSC-754-Project\\Q-tables\\q_table.npy": "133f7ba45103d19f094ee4da9dd1e5ff016404b3d25ff7ce45b4189cc20c5898",
+    "E:\\WebFullStack\\CSC 754\\CSC-754-Project\\Q-tables\\q_table_200_episodes.npy": "133f7ba45103d19f094ee4da9dd1e5ff016404b3d25ff7ce45b4189cc20c5898",
+    "E:\\WebFullStack\\CSC 754\\CSC-754-Project\\Q-tables\\q_table_400_episodes.npy": "890d2aec58d616b8c0db1fa94e5fd64ef2c9141d392026c39b504c91b8006d06",
+    "E:\\WebFullStack\\CSC 754\\CSC-754-Project\\Q-tables\\q_table_600_episodes.npy": "d1936c904ed2fb3a5875e9717d6f9f16eade52783f050a9813eb20588079ddd9"
+  },
+  "protected_inputs_unchanged": true,
+  "finished_at_utc": "2026-12-15T04:52:40.704715+00:00"
+}

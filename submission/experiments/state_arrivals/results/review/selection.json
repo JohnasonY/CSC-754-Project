@@ -1,0 +1,17 @@
+{
+  "status": "complete",
+  "one_controller": true,
+  "qualified_replacement": true,
+  "incumbent_retained": false,
+  "review_candidate_label": "qualified_replacement",
+  "trial": "state_arrivals_transfer",
+  "method": "training_only_refinement",
+  "episode": 360,
+  "refinement_proposal": 11,
+  "protected_pass": true,
+  "accepted_checkpoints": 3,
+  "protected_checkpoints": 9,
+  "review_candidate_sha256": "eb5c61506a12c15e0886089de5cb1974b4d6ed3625c94153d776db6dbd413116",
+  "incumbent_model": "E:\\WebFullStack\\CSC 754\\CSC-754-Project\\experiments\\state60_balanced\\results\\best_q_table.npy",
+  "test_performance_evaluation_executed": false
+}

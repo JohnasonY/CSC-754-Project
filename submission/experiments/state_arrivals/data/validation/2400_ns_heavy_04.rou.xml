@@ -1,0 +1,88 @@
+<?xml version='1.0' encoding='utf-8'?>
+<routes>
+    <vType id="car" vClass="passenger" accel="2.6" decel="4.5" sigma="0.5" length="5" minGap="2.5" maxSpeed="13.89" />
+    <route id="N_straight" edges="E2 E3" />
+    <route id="N_left" edges="E2 E1" />
+    <route id="N_right" edges="E2 -E0" />
+    <route id="S_straight" edges="-E3 -E2" />
+    <route id="S_left" edges="-E3 -E0" />
+    <route id="S_right" edges="-E3 E1" />
+    <route id="E_straight" edges="-E1 -E0" />
+    <route id="E_left" edges="-E1 E3" />
+    <route id="E_right" edges="-E1 -E2" />
+    <route id="W_straight" edges="E0 E1" />
+    <route id="W_left" edges="E0 -E2" />
+    <route id="W_right" edges="E0 E3" />
+    <flow id="flow_N_left_0" type="car" route="N_left" begin="0" end="600" number="19" departLane="best" departSpeed="max" />
+    <flow id="flow_E_straight_0" type="car" route="E_straight" begin="0" end="600" number="40" departLane="best" departSpeed="max" />
+    <flow id="flow_E_right_0" type="car" route="E_right" begin="0" end="600" number="9" departLane="best" departSpeed="max" />
+    <flow id="flow_W_right_0" type="car" route="W_right" begin="0" end="600" number="10" departLane="best" departSpeed="max" />
+    <flow id="flow_W_straight_0" type="car" route="W_straight" begin="1" end="600" number="35" departLane="best" departSpeed="max" />
+    <flow id="flow_N_straight_0" type="car" route="N_straight" begin="2" end="600" number="96" departLane="best" departSpeed="max" />
+    <flow id="flow_E_left_0" type="car" route="E_left" begin="2" end="600" number="10" departLane="best" departSpeed="max" />
+    <flow id="flow_S_straight_0" type="car" route="S_straight" begin="3" end="600" number="97" departLane="best" departSpeed="max" />
+    <flow id="flow_S_left_0" type="car" route="S_left" begin="3" end="600" number="20" departLane="best" departSpeed="max" />
+    <flow id="flow_N_right_0" type="car" route="N_right" begin="4" end="600" number="21" departLane="best" departSpeed="max" />
+    <flow id="flow_S_right_0" type="car" route="S_right" begin="4" end="600" number="19" departLane="best" departSpeed="max" />
+    <flow id="flow_W_left_0" type="car" route="W_left" begin="4" end="600" number="8" departLane="best" departSpeed="max" />
+    <flow id="flow_N_left_1" type="car" route="N_left" begin="600" end="1200" number="22" departLane="best" departSpeed="max" />
+    <flow id="flow_W_straight_1" type="car" route="W_straight" begin="600" end="1200" number="40" departLane="best" departSpeed="max" />
+    <flow id="flow_E_right_1" type="car" route="E_right" begin="602" end="1200" number="9" departLane="best" departSpeed="max" />
+    <flow id="flow_N_right_1" type="car" route="N_right" begin="603" end="1200" number="21" departLane="best" departSpeed="max" />
+    <flow id="flow_S_straight_1" type="car" route="S_straight" begin="603" end="1200" number="101" departLane="best" departSpeed="max" />
+    <flow id="flow_S_right_1" type="car" route="S_right" begin="603" end="1200" number="19" departLane="best" departSpeed="max" />
+    <flow id="flow_E_straight_1" type="car" route="E_straight" begin="603" end="1200" number="40" departLane="best" departSpeed="max" />
+    <flow id="flow_E_left_1" type="car" route="E_left" begin="604" end="1200" number="8" departLane="best" departSpeed="max" />
+    <flow id="flow_W_left_1" type="car" route="W_left" begin="604" end="1200" number="8" departLane="best" departSpeed="max" />
+    <flow id="flow_N_straight_1" type="car" route="N_straight" begin="605" end="1200" number="102" departLane="best" departSpeed="max" />
+    <flow id="flow_S_left_1" type="car" route="S_left" begin="605" end="1200" number="23" departLane="best" departSpeed="max" />
+    <flow id="flow_W_right_1" type="car" route="W_right" begin="605" end="1200" number="8" departLane="best" departSpeed="max" />
+    <flow id="flow_N_left_2" type="car" route="N_left" begin="1200" end="1800" number="21" departLane="best" departSpeed="max" />
+    <flow id="flow_E_left_2" type="car" route="E_left" begin="1200" end="1800" number="9" departLane="best" departSpeed="max" />
+    <flow id="flow_W_left_2" type="car" route="W_left" begin="1200" end="1800" number="9" departLane="best" departSpeed="max" />
+    <flow id="flow_N_straight_2" type="car" route="N_straight" begin="1201" end="1800" number="95" departLane="best" departSpeed="max" />
+    <flow id="flow_S_right_2" type="car" route="S_right" begin="1201" end="1800" number="24" departLane="best" departSpeed="max" />
+    <flow id="flow_N_right_2" type="car" route="N_right" begin="1202" end="1800" number="23" departLane="best" departSpeed="max" />
+    <flow id="flow_E_straight_2" type="car" route="E_straight" begin="1202" end="1800" number="45" departLane="best" departSpeed="max" />
+    <flow id="flow_E_right_2" type="car" route="E_right" begin="1203" end="1800" number="9" departLane="best" departSpeed="max" />
+    <flow id="flow_W_straight_2" type="car" route="W_straight" begin="1204" end="1800" number="41" departLane="best" departSpeed="max" />
+    <flow id="flow_W_right_2" type="car" route="W_right" begin="1204" end="1800" number="8" departLane="best" departSpeed="max" />
+    <flow id="flow_S_straight_2" type="car" route="S_straight" begin="1205" end="1800" number="104" departLane="best" departSpeed="max" />
+    <flow id="flow_S_left_2" type="car" route="S_left" begin="1205" end="1800" number="19" departLane="best" departSpeed="max" />
+    <flow id="flow_N_right_3" type="car" route="N_right" begin="1800" end="2400" number="19" departLane="best" departSpeed="max" />
+    <flow id="flow_E_left_3" type="car" route="E_left" begin="1800" end="2400" number="10" departLane="best" departSpeed="max" />
+    <flow id="flow_W_right_3" type="car" route="W_right" begin="1800" end="2400" number="8" departLane="best" departSpeed="max" />
+    <flow id="flow_S_right_3" type="car" route="S_right" begin="1801" end="2400" number="20" departLane="best" departSpeed="max" />
+    <flow id="flow_E_straight_3" type="car" route="E_straight" begin="1802" end="2400" number="43" departLane="best" departSpeed="max" />
+    <flow id="flow_W_left_3" type="car" route="W_left" begin="1802" end="2400" number="9" departLane="best" departSpeed="max" />
+    <flow id="flow_N_straight_3" type="car" route="N_straight" begin="1803" end="2400" number="91" departLane="best" departSpeed="max" />
+    <flow id="flow_N_left_3" type="car" route="N_left" begin="1803" end="2400" number="18" departLane="best" departSpeed="max" />
+    <flow id="flow_S_straight_3" type="car" route="S_straight" begin="1804" end="2400" number="90" departLane="best" departSpeed="max" />
+    <flow id="flow_S_left_3" type="car" route="S_left" begin="1804" end="2400" number="23" departLane="best" departSpeed="max" />
+    <flow id="flow_E_right_3" type="car" route="E_right" begin="1805" end="2400" number="9" departLane="best" departSpeed="max" />
+    <flow id="flow_W_straight_3" type="car" route="W_straight" begin="1805" end="2400" number="39" departLane="best" departSpeed="max" />
+    <flow id="flow_N_right_4" type="car" route="N_right" begin="2400" end="3000" number="19" departLane="best" departSpeed="max" />
+    <flow id="flow_N_straight_4" type="car" route="N_straight" begin="2401" end="3000" number="98" departLane="best" departSpeed="max" />
+    <flow id="flow_S_straight_4" type="car" route="S_straight" begin="2401" end="3000" number="99" departLane="best" departSpeed="max" />
+    <flow id="flow_E_straight_4" type="car" route="E_straight" begin="2401" end="3000" number="45" departLane="best" departSpeed="max" />
+    <flow id="flow_E_right_4" type="car" route="E_right" begin="2401" end="3000" number="9" departLane="best" departSpeed="max" />
+    <flow id="flow_S_right_4" type="car" route="S_right" begin="2403" end="3000" number="23" departLane="best" departSpeed="max" />
+    <flow id="flow_W_straight_4" type="car" route="W_straight" begin="2403" end="3000" number="42" departLane="best" departSpeed="max" />
+    <flow id="flow_W_right_4" type="car" route="W_right" begin="2403" end="3000" number="8" departLane="best" departSpeed="max" />
+    <flow id="flow_N_left_4" type="car" route="N_left" begin="2404" end="3000" number="22" departLane="best" departSpeed="max" />
+    <flow id="flow_S_left_4" type="car" route="S_left" begin="2404" end="3000" number="19" departLane="best" departSpeed="max" />
+    <flow id="flow_E_left_4" type="car" route="E_left" begin="2404" end="3000" number="9" departLane="best" departSpeed="max" />
+    <flow id="flow_W_left_4" type="car" route="W_left" begin="2404" end="3000" number="8" departLane="best" departSpeed="max" />
+    <flow id="flow_N_right_5" type="car" route="N_right" begin="3000" end="3600" number="22" departLane="best" departSpeed="max" />
+    <flow id="flow_W_straight_5" type="car" route="W_straight" begin="3000" end="3600" number="42" departLane="best" departSpeed="max" />
+    <flow id="flow_N_straight_5" type="car" route="N_straight" begin="3001" end="3600" number="103" departLane="best" departSpeed="max" />
+    <flow id="flow_E_left_5" type="car" route="E_left" begin="3001" end="3600" number="10" departLane="best" departSpeed="max" />
+    <flow id="flow_E_straight_5" type="car" route="E_straight" begin="3002" end="3600" number="47" departLane="best" departSpeed="max" />
+    <flow id="flow_S_right_5" type="car" route="S_right" begin="3003" end="3600" number="23" departLane="best" departSpeed="max" />
+    <flow id="flow_S_straight_5" type="car" route="S_straight" begin="3004" end="3600" number="105" departLane="best" departSpeed="max" />
+    <flow id="flow_E_right_5" type="car" route="E_right" begin="3004" end="3600" number="10" departLane="best" departSpeed="max" />
+    <flow id="flow_N_left_5" type="car" route="N_left" begin="3005" end="3600" number="24" departLane="best" departSpeed="max" />
+    <flow id="flow_S_left_5" type="car" route="S_left" begin="3005" end="3600" number="24" departLane="best" departSpeed="max" />
+    <flow id="flow_W_left_5" type="car" route="W_left" begin="3005" end="3600" number="9" departLane="best" departSpeed="max" />
+    <flow id="flow_W_right_5" type="car" route="W_right" begin="3005" end="3600" number="9" departLane="best" departSpeed="max" />
+</routes>

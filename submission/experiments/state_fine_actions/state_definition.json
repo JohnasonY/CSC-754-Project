@@ -1,0 +1,114 @@
+{
+  "q_shape": [
+    1260,
+    7
+  ],
+  "state_shape": [
+    4,
+    5,
+    7,
+    3,
+    3
+  ],
+  "features": [
+    "queue_congestion",
+    "queue_imbalance",
+    "previous_actual_plan",
+    "arrival_volume",
+    "arrival_imbalance"
+  ],
+  "queue_congestion_edges": [
+    10,
+    18,
+    30
+  ],
+  "queue_imbalance_edges": [
+    -0.3,
+    -0.1,
+    0.1,
+    0.3
+  ],
+  "arrival_window_seconds": 300,
+  "arrival_volume_edges": [
+    1800,
+    3000
+  ],
+  "arrival_imbalance_edges": [
+    -0.15,
+    0.15
+  ],
+  "initial_state": [
+    0,
+    2,
+    0,
+    0,
+    1
+  ],
+  "timing_plans": {
+    "0": [
+      10,
+      30,
+      10,
+      30
+    ],
+    "1": [
+      10,
+      40,
+      10,
+      20
+    ],
+    "2": [
+      10,
+      20,
+      10,
+      40
+    ],
+    "3": [
+      10,
+      32,
+      10,
+      28
+    ],
+    "4": [
+      10,
+      28,
+      10,
+      32
+    ],
+    "5": [
+      10,
+      35,
+      10,
+      25
+    ],
+    "6": [
+      10,
+      25,
+      10,
+      35
+    ]
+  },
+  "previous_plan_initial_prior": [
+    0,
+    1,
+    2,
+    0,
+    0,
+    1,
+    2
+  ],
+  "arrival_measure": "Actual upstream entries over previous three completed cycles; no scenario labels or future demand are policy inputs.",
+  "initialization": "Original action values copied from the qualified 540x3 model. New-action interpolated priors are capped 0.01 below the best original value. Initial greedy behavior is identical; new previous-plan states use nearest-plan priors, with directional ties mapped to the favoring family.",
+  "cycle_seconds": 100,
+  "yellow_seconds": 3,
+  "all_red_seconds": 2,
+  "one_controller": true,
+  "protected_groups": [
+    "1200_ns_heavy",
+    "1200_ew_heavy",
+    "2400_ns_heavy",
+    "3600_ns_heavy",
+    "3600_ew_heavy"
+  ],
+  "protection_metric": "Mean validation queue against the current qualified arrival controller; remaining four must not regress and at least one must improve. Other metrics reported separately."
+}

@@ -1,0 +1,85 @@
+{
+  "status": "complete",
+  "started_at_utc": "2026-12-15T04:42:21.510258+00:00",
+  "purpose": "Demand selection screening only; no Q-table loaded, action selection or learning.",
+  "demands": [
+    3000,
+    3600
+  ],
+  "seeds": [
+    4100,
+    4101,
+    4102
+  ],
+  "scenario_patterns": [
+    "balanced",
+    "ns_heavy",
+    "ew_heavy"
+  ],
+  "timing_plans": {
+    "0": [
+      10,
+      30,
+      10,
+      30
+    ],
+    "1": [
+      10,
+      40,
+      10,
+      20
+    ],
+    "2": [
+      10,
+      20,
+      10,
+      40
+    ]
+  },
+  "runs_requested": 54,
+  "runs_completed": 54,
+  "episode_seconds": 3600,
+  "cycle_seconds": 100,
+  "step_seconds": 1,
+  "initial_conditions": "Empty network; time 0; phase 0; no warm-up excluded from full-hour metrics.",
+  "teleport_recovery": "Disabled explicitly with --time-to-teleport -1; congestion is retained.",
+  "demand_design": "Original training patterns scaled; exact approach totals; largest-remainder turn rounding per approach (at most one vehicle from ideal). Deterministic planned arrivals; seeds vary SUMO driving behavior only.",
+  "queue_metric": "Stopped incoming vehicles sampled each second, averaged over whole cycles and full hour.",
+  "trend_metrics": "Q4 minus Q2 compares means over 2700-3600 and 900-1800 seconds. Slopes are least-squares over final 18 cycles. Backlog is active network vehicles plus pending insertion.",
+  "selection_policy": "Compare all plans per scenario; prefer demand with a low-backlog, low-growth plan across all patterns and seeds. Descriptive screening, not an exact capacity estimate. A poor fixed plan does not prove overload for all plans.",
+  "protected_inputs_before": {
+    "E:\\WebFullStack\\CSC 754\\CSC-754-Project\\models\\routes\\balanced.rou.xml": "7a89c5165bb249773cfb54cf9dda454b4f7e04efd6b2cc36eec774a38c5b7540",
+    "E:\\WebFullStack\\CSC 754\\CSC-754-Project\\models\\routes\\ns_heavy.rou.xml": "e0d56ad0f82c3e21e0c240c84a0f8fd893c1b5888f0517b4980af557087b8dac",
+    "E:\\WebFullStack\\CSC 754\\CSC-754-Project\\models\\routes\\ew_heavy.rou.xml": "c7806af91e548ee6bd819310eafdb8df15333d1335eac927ab409e76c977c3a3",
+    "E:\\WebFullStack\\CSC 754\\CSC-754-Project\\models\\networks\\intersection_fixed_trafficLight.net.xml": "6f2ea3d8328cf9619630b19cef470a0239fa943c83e1098939beeb34fd40ca95",
+    "E:\\WebFullStack\\CSC 754\\CSC-754-Project\\Q-tables\\q_table.npy": "133f7ba45103d19f094ee4da9dd1e5ff016404b3d25ff7ce45b4189cc20c5898",
+    "E:\\WebFullStack\\CSC 754\\CSC-754-Project\\Q-tables\\q_table_200_episodes.npy": "133f7ba45103d19f094ee4da9dd1e5ff016404b3d25ff7ce45b4189cc20c5898",
+    "E:\\WebFullStack\\CSC 754\\CSC-754-Project\\Q-tables\\q_table_400_episodes.npy": "890d2aec58d616b8c0db1fa94e5fd64ef2c9141d392026c39b504c91b8006d06",
+    "E:\\WebFullStack\\CSC 754\\CSC-754-Project\\Q-tables\\q_table_600_episodes.npy": "d1936c904ed2fb3a5875e9717d6f9f16eade52783f050a9813eb20588079ddd9"
+  },
+  "sumo_version": "Eclipse SUMO sumo 1.28.0\n Build features: Windows-10.0.17763 AMD64 MSVC 19.51.36256.0 Release FMI Proj GUI FMT Intl SWIG Parquet Eigen\n Copyright (C) 2001-2026 German Aerospace Center (DLR) and others; https://sumo.dlr.de\n\nEclipse SUMO sumo 1.28.0 is part of SUMO.\nThis program and the accompanying materials\nare made available under the terms of the Eclipse Public License v2.0\nwhich accompanies this distribution, and is available at\nhttp://www.eclipse.org/legal/epl-v20.html\nThis program may also be made available under the following Secondary\nLicenses when the conditions for such availability set forth in the Eclipse\nPublic License 2.0 are satisfied: GNU General Public License, version 2\nor later which is available at\nhttps://www.gnu.org/licenses/old-licenses/gpl-2.0-standalone.html\nSPDX-License-Identifier: EPL-2.0 OR GPL-2.0-or-later",
+  "script_sha256": "19eaea53a4d6b2aa431255b191da75997231ec06b43bff875939a651bf937fff",
+  "route_files": {
+    "balanced_3000.rou.xml": "0f773e3b2ecbd9097418fb47b750ec65dc1fcdd6b617870b10f0229e22679af7",
+    "ns_heavy_3000.rou.xml": "1f46a65ddeb59db46ec589474c6639ac0724ad091c084e2f4d059b6cc519416a",
+    "ew_heavy_3000.rou.xml": "e6323769140de9bda606b9d505e876e15c702b257620fbc2bebecc56bc11e11a",
+    "balanced_3600.rou.xml": "7e2fc9929fef4109894cccb42c38522533c0a2aff732ee0782129d3c734a5e80",
+    "ns_heavy_3600.rou.xml": "aab5b333e41203027b29a809e31ebb84d44beebaf3513c93e7eed2cd68e00e95",
+    "ew_heavy_3600.rou.xml": "a65c5f930e1537c6c3136f518de01b658237c91afb3ffec5b9f46cf5d1513f6c"
+  },
+  "resumed_at_utc": "2026-12-15T04:44:13.102171+00:00",
+  "previous_script_sha256": "9f1bacad75036c1d2be7e523716d986a8444d53bed95edd68a0e7c1cce7b525d",
+  "workers": 4,
+  "protected_inputs_after": {
+    "E:\\WebFullStack\\CSC 754\\CSC-754-Project\\models\\routes\\balanced.rou.xml": "7a89c5165bb249773cfb54cf9dda454b4f7e04efd6b2cc36eec774a38c5b7540",
+    "E:\\WebFullStack\\CSC 754\\CSC-754-Project\\models\\routes\\ns_heavy.rou.xml": "e0d56ad0f82c3e21e0c240c84a0f8fd893c1b5888f0517b4980af557087b8dac",
+    "E:\\WebFullStack\\CSC 754\\CSC-754-Project\\models\\routes\\ew_heavy.rou.xml": "c7806af91e548ee6bd819310eafdb8df15333d1335eac927ab409e76c977c3a3",
+    "E:\\WebFullStack\\CSC 754\\CSC-754-Project\\models\\networks\\intersection_fixed_trafficLight.net.xml": "6f2ea3d8328cf9619630b19cef470a0239fa943c83e1098939beeb34fd40ca95",
+    "E:\\WebFullStack\\CSC 754\\CSC-754-Project\\Q-tables\\q_table.npy": "133f7ba45103d19f094ee4da9dd1e5ff016404b3d25ff7ce45b4189cc20c5898",
+    "E:\\WebFullStack\\CSC 754\\CSC-754-Project\\Q-tables\\q_table_200_episodes.npy": "133f7ba45103d19f094ee4da9dd1e5ff016404b3d25ff7ce45b4189cc20c5898",
+    "E:\\WebFullStack\\CSC 754\\CSC-754-Project\\Q-tables\\q_table_400_episodes.npy": "890d2aec58d616b8c0db1fa94e5fd64ef2c9141d392026c39b504c91b8006d06",
+    "E:\\WebFullStack\\CSC 754\\CSC-754-Project\\Q-tables\\q_table_600_episodes.npy": "d1936c904ed2fb3a5875e9717d6f9f16eade52783f050a9813eb20588079ddd9"
+  },
+  "protected_inputs_unchanged": true,
+  "finished_at_utc": "2026-12-15T04:50:35.712938+00:00"
+}

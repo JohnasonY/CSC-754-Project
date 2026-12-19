@@ -1,0 +1,298 @@
+{
+  "schema_version": 1,
+  "episode_seconds": 3600,
+  "network_file": "models/networks/intersection_fixed_trafficLight.net.xml",
+  "network_sha256": "6f2ea3d8328cf9619630b19cef470a0239fa943c83e1098939beeb34fd40ca95",
+  "design": "Original reserved evaluation cases; all flow counts multiplied by 4; otherwise unchanged.",
+  "split_policy": "Use validation to select training settings. Keep evaluation unrun until the model and settings are fixed.",
+  "cases": [
+    {
+      "id": "evaluation_balanced_01_4800",
+      "split": "evaluation",
+      "scenario": "balanced",
+      "seed": 3000,
+      "route_file": "simulations/evaluation_scaled/4800/balanced_01.rou.xml",
+      "route_sha256": "c99ac770f176cd3198e187315796a3a7c966b10d2acd8f450dd796b4f1455148",
+      "sumo_config": "simulations/evaluation_scaled/4800/balanced_01.sumocfg",
+      "netedit_config": "simulations/evaluation_scaled/4800/balanced_01.netecfg",
+      "expected_vehicles": 4800,
+      "approach_counts_n_s_e_w": [
+        1040,
+        1360,
+        1120,
+        1280
+      ],
+      "source_case_id": "evaluation_balanced_01",
+      "source_route_sha256": "d54257ee614927e2f5036e5f85953c245f5f978bcdd94a6e1ccd03b9e6c0b192"
+    },
+    {
+      "id": "evaluation_balanced_02_4800",
+      "split": "evaluation",
+      "scenario": "balanced",
+      "seed": 3001,
+      "route_file": "simulations/evaluation_scaled/4800/balanced_02.rou.xml",
+      "route_sha256": "ed89776510a118f1c2eb07473170c716330ee7ababfe6d815f6f525ba1b61d7c",
+      "sumo_config": "simulations/evaluation_scaled/4800/balanced_02.sumocfg",
+      "netedit_config": "simulations/evaluation_scaled/4800/balanced_02.netecfg",
+      "expected_vehicles": 4800,
+      "approach_counts_n_s_e_w": [
+        1360,
+        1040,
+        1280,
+        1120
+      ],
+      "source_case_id": "evaluation_balanced_02",
+      "source_route_sha256": "dcc5e019f249af76ca1098474ac735ea54968d90198bcf0628ecd51d1a9941b2"
+    },
+    {
+      "id": "evaluation_balanced_03_4800",
+      "split": "evaluation",
+      "scenario": "balanced",
+      "seed": 3002,
+      "route_file": "simulations/evaluation_scaled/4800/balanced_03.rou.xml",
+      "route_sha256": "b31fb92aa40b24f1358c45bfcd1cb9cf1c72d9d6773111a3f25b904f5b6da9f2",
+      "sumo_config": "simulations/evaluation_scaled/4800/balanced_03.sumocfg",
+      "netedit_config": "simulations/evaluation_scaled/4800/balanced_03.netecfg",
+      "expected_vehicles": 4800,
+      "approach_counts_n_s_e_w": [
+        1120,
+        1200,
+        1200,
+        1280
+      ],
+      "source_case_id": "evaluation_balanced_03",
+      "source_route_sha256": "5fcff3ee80f6b8e4781bf154064b6cb12114952c5f23714a2f814fef1444fc41"
+    },
+    {
+      "id": "evaluation_balanced_04_4800",
+      "split": "evaluation",
+      "scenario": "balanced",
+      "seed": 3003,
+      "route_file": "simulations/evaluation_scaled/4800/balanced_04.rou.xml",
+      "route_sha256": "d636876623cd9e130582cf8e2c063b02344c2e6acef431832c9673b98f5c3b49",
+      "sumo_config": "simulations/evaluation_scaled/4800/balanced_04.sumocfg",
+      "netedit_config": "simulations/evaluation_scaled/4800/balanced_04.netecfg",
+      "expected_vehicles": 4800,
+      "approach_counts_n_s_e_w": [
+        1280,
+        1200,
+        1200,
+        1120
+      ],
+      "source_case_id": "evaluation_balanced_04",
+      "source_route_sha256": "60c4770b09915f106a3c197f7ae39142592b0acc93e097a1d3374f565b26600a"
+    },
+    {
+      "id": "evaluation_balanced_05_4800",
+      "split": "evaluation",
+      "scenario": "balanced",
+      "seed": 3004,
+      "route_file": "simulations/evaluation_scaled/4800/balanced_05.rou.xml",
+      "route_sha256": "b10e53a5bd4eea78ca3829c20eff52c9b31c5d6f2ac0ed4b2035a592ec80f643",
+      "sumo_config": "simulations/evaluation_scaled/4800/balanced_05.sumocfg",
+      "netedit_config": "simulations/evaluation_scaled/4800/balanced_05.netecfg",
+      "expected_vehicles": 4800,
+      "approach_counts_n_s_e_w": [
+        1280,
+        1280,
+        1120,
+        1120
+      ],
+      "source_case_id": "evaluation_balanced_05",
+      "source_route_sha256": "4ef4157471eb15ca59f5a7d47b8d4355b409d0c2ae22f9d59274337948fc0aff"
+    },
+    {
+      "id": "evaluation_ns_heavy_01_4800",
+      "split": "evaluation",
+      "scenario": "ns_heavy",
+      "seed": 3005,
+      "route_file": "simulations/evaluation_scaled/4800/ns_heavy_01.rou.xml",
+      "route_sha256": "c987e734d2b9c4cecb81a01206e144d6dfc24fc118667ca3a6719270fb02dd04",
+      "sumo_config": "simulations/evaluation_scaled/4800/ns_heavy_01.sumocfg",
+      "netedit_config": "simulations/evaluation_scaled/4800/ns_heavy_01.netecfg",
+      "expected_vehicles": 4800,
+      "approach_counts_n_s_e_w": [
+        1520,
+        1680,
+        720,
+        880
+      ],
+      "source_case_id": "evaluation_ns_heavy_01",
+      "source_route_sha256": "d0307d15990883ce98e2e847ec602ff1209367b51b0eea68ba46faea1cca9f3c"
+    },
+    {
+      "id": "evaluation_ns_heavy_02_4800",
+      "split": "evaluation",
+      "scenario": "ns_heavy",
+      "seed": 3006,
+      "route_file": "simulations/evaluation_scaled/4800/ns_heavy_02.rou.xml",
+      "route_sha256": "f9ba80306d6d8cb2573b118de88d50d8eb9a0f1b81eb8eac124fd593a8655d0c",
+      "sumo_config": "simulations/evaluation_scaled/4800/ns_heavy_02.sumocfg",
+      "netedit_config": "simulations/evaluation_scaled/4800/ns_heavy_02.netecfg",
+      "expected_vehicles": 4800,
+      "approach_counts_n_s_e_w": [
+        1680,
+        1760,
+        640,
+        720
+      ],
+      "source_case_id": "evaluation_ns_heavy_02",
+      "source_route_sha256": "21b6987cf635bac14b967518b72e14948368007a5468494cb9bb78e24aecc2d7"
+    },
+    {
+      "id": "evaluation_ns_heavy_03_4800",
+      "split": "evaluation",
+      "scenario": "ns_heavy",
+      "seed": 3007,
+      "route_file": "simulations/evaluation_scaled/4800/ns_heavy_03.rou.xml",
+      "route_sha256": "366872e0ee8ceabdb9ab1554eb8991f7cf8a995c8adc4315c73ebac529639852",
+      "sumo_config": "simulations/evaluation_scaled/4800/ns_heavy_03.sumocfg",
+      "netedit_config": "simulations/evaluation_scaled/4800/ns_heavy_03.netecfg",
+      "expected_vehicles": 4800,
+      "approach_counts_n_s_e_w": [
+        1840,
+        1760,
+        560,
+        640
+      ],
+      "source_case_id": "evaluation_ns_heavy_03",
+      "source_route_sha256": "125fe320863bda5b29e3a7085d9471026e076dff2119027bf29ed56063c124d4"
+    },
+    {
+      "id": "evaluation_ns_heavy_04_4800",
+      "split": "evaluation",
+      "scenario": "ns_heavy",
+      "seed": 3008,
+      "route_file": "simulations/evaluation_scaled/4800/ns_heavy_04.rou.xml",
+      "route_sha256": "69c60ab75d047c905f5bc750cd0c0ece3b04426492956fd3821d921ccca96e3e",
+      "sumo_config": "simulations/evaluation_scaled/4800/ns_heavy_04.sumocfg",
+      "netedit_config": "simulations/evaluation_scaled/4800/ns_heavy_04.netecfg",
+      "expected_vehicles": 4800,
+      "approach_counts_n_s_e_w": [
+        1600,
+        1680,
+        800,
+        720
+      ],
+      "source_case_id": "evaluation_ns_heavy_04",
+      "source_route_sha256": "c5a475b789e77b07da19bfbed4027161ab678515942024e80f2bba34d1253c07"
+    },
+    {
+      "id": "evaluation_ns_heavy_05_4800",
+      "split": "evaluation",
+      "scenario": "ns_heavy",
+      "seed": 3009,
+      "route_file": "simulations/evaluation_scaled/4800/ns_heavy_05.rou.xml",
+      "route_sha256": "4b5204a23cb0238d717bd4574394649d857003896dcb36f14251e99f974e2458",
+      "sumo_config": "simulations/evaluation_scaled/4800/ns_heavy_05.sumocfg",
+      "netedit_config": "simulations/evaluation_scaled/4800/ns_heavy_05.netecfg",
+      "expected_vehicles": 4800,
+      "approach_counts_n_s_e_w": [
+        1760,
+        1680,
+        720,
+        640
+      ],
+      "source_case_id": "evaluation_ns_heavy_05",
+      "source_route_sha256": "7577ada1de4b97ed12b6b7df3965081d57d3b97d325f0faeb5a4bdb32270d9f5"
+    },
+    {
+      "id": "evaluation_ew_heavy_01_4800",
+      "split": "evaluation",
+      "scenario": "ew_heavy",
+      "seed": 3010,
+      "route_file": "simulations/evaluation_scaled/4800/ew_heavy_01.rou.xml",
+      "route_sha256": "b18bd4ac11d7fa6020a030cc0ce2ecdc545b2a7ab5fe03b265e74eb5e6afac97",
+      "sumo_config": "simulations/evaluation_scaled/4800/ew_heavy_01.sumocfg",
+      "netedit_config": "simulations/evaluation_scaled/4800/ew_heavy_01.netecfg",
+      "expected_vehicles": 4800,
+      "approach_counts_n_s_e_w": [
+        720,
+        880,
+        1520,
+        1680
+      ],
+      "source_case_id": "evaluation_ew_heavy_01",
+      "source_route_sha256": "548eda1ed83d0fedebbe32192f19d4d6ac8c8e854a96d0f809c2e5729ca6aa66"
+    },
+    {
+      "id": "evaluation_ew_heavy_02_4800",
+      "split": "evaluation",
+      "scenario": "ew_heavy",
+      "seed": 3011,
+      "route_file": "simulations/evaluation_scaled/4800/ew_heavy_02.rou.xml",
+      "route_sha256": "c20005a188790033c6b594b82dee46672334aca86b80b52cd855e07bd759b653",
+      "sumo_config": "simulations/evaluation_scaled/4800/ew_heavy_02.sumocfg",
+      "netedit_config": "simulations/evaluation_scaled/4800/ew_heavy_02.netecfg",
+      "expected_vehicles": 4800,
+      "approach_counts_n_s_e_w": [
+        640,
+        720,
+        1680,
+        1760
+      ],
+      "source_case_id": "evaluation_ew_heavy_02",
+      "source_route_sha256": "6f66a3646d3c97f24958796b56dbc3ddbd0b1d976138b5ae6792c3be61979918"
+    },
+    {
+      "id": "evaluation_ew_heavy_03_4800",
+      "split": "evaluation",
+      "scenario": "ew_heavy",
+      "seed": 3012,
+      "route_file": "simulations/evaluation_scaled/4800/ew_heavy_03.rou.xml",
+      "route_sha256": "0a953eeaad4f80079deedf1f386891ed982f2787ae08fe32b42cb640e1799b6e",
+      "sumo_config": "simulations/evaluation_scaled/4800/ew_heavy_03.sumocfg",
+      "netedit_config": "simulations/evaluation_scaled/4800/ew_heavy_03.netecfg",
+      "expected_vehicles": 4800,
+      "approach_counts_n_s_e_w": [
+        560,
+        640,
+        1840,
+        1760
+      ],
+      "source_case_id": "evaluation_ew_heavy_03",
+      "source_route_sha256": "94c03b05d72c44953da7d0826fd4d181c93259f8d6504db98e3df745f09bbb24"
+    },
+    {
+      "id": "evaluation_ew_heavy_04_4800",
+      "split": "evaluation",
+      "scenario": "ew_heavy",
+      "seed": 3013,
+      "route_file": "simulations/evaluation_scaled/4800/ew_heavy_04.rou.xml",
+      "route_sha256": "8e9a010d890c458ffe266a35254168778dd9531c0a995beec70d7b7417afa825",
+      "sumo_config": "simulations/evaluation_scaled/4800/ew_heavy_04.sumocfg",
+      "netedit_config": "simulations/evaluation_scaled/4800/ew_heavy_04.netecfg",
+      "expected_vehicles": 4800,
+      "approach_counts_n_s_e_w": [
+        800,
+        720,
+        1600,
+        1680
+      ],
+      "source_case_id": "evaluation_ew_heavy_04",
+      "source_route_sha256": "ff89a352d68cb22f764162442c75a8dc571280d3f0c590d2be01328d4045a446"
+    },
+    {
+      "id": "evaluation_ew_heavy_05_4800",
+      "split": "evaluation",
+      "scenario": "ew_heavy",
+      "seed": 3014,
+      "route_file": "simulations/evaluation_scaled/4800/ew_heavy_05.rou.xml",
+      "route_sha256": "68e97fb128dd9f46b4552c2435695c4b99b673fe83933740a125e8e6f4ff806b",
+      "sumo_config": "simulations/evaluation_scaled/4800/ew_heavy_05.sumocfg",
+      "netedit_config": "simulations/evaluation_scaled/4800/ew_heavy_05.netecfg",
+      "expected_vehicles": 4800,
+      "approach_counts_n_s_e_w": [
+        720,
+        640,
+        1760,
+        1680
+      ],
+      "source_case_id": "evaluation_ew_heavy_05",
+      "source_route_sha256": "9515050cf24a91c1213dc1e7d1b57dd599f9e766dced199c6f3057fcb2acaff4"
+    }
+  ],
+  "source_manifest_sha256": "e233e7f7bd4f2810aba42eb190d0dae87a52f6684dca13370020beb93ee3f7fa",
+  "demand_vehicles_per_hour": 4800,
+  "scale_factor": 4
+}

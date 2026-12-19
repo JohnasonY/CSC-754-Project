@@ -1,0 +1,20 @@
+Submission checks: PASSED
+Packaged files in inventory: 1588
+Final policy shape: 1260 x 7
+Final policy SHA-256: 50b499a5668b520d114fc2841181b10eb9836f3f16055ac4f54bdb8eb87d7c4b
+All 108 final-manifest case inputs exist; route hashes match.
+All packaged SUMO configuration input references resolve.
+Excluded folders and raw log files are absent.
+Frozen evaluation smoke test: PASSED, from this submission folder.
+Case: validation_1200_balanced_01, seed 6000; no learning or exploration.
+Q-learning: average queue 7.052777777777778; waiting 21.221666666666668 seconds; completed trips 1190.
+Fixed-time: average queue 6.924444444444444; waiting 20.858333333333334 seconds; completed trips 1190.
+Both runs: zero teleports; saved table unchanged by the runner.
+This single case is a packaging check; aggregate findings are in README.md.
+The reserved test cases were not run.
+Dependencies supplied by the original project's Python virtual environment for this check.
+Report-only result cleanup: 296 unrelated result files removed from submission.
+All final-experiment result files match the originals.
+Frozen policy runner rerun successfully after cleanup.
+All SUMO input references and 108 final-manifest case inputs rechecked.
+Result scope and predecessor exceptions documented in results/README.md.

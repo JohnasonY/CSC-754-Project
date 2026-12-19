@@ -1,0 +1,5 @@
+numpy
+traci
+sumolib
+matplotlib
+libsumo==1.28.0
